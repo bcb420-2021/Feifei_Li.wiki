@@ -2,4 +2,7 @@
 Feifei Li <br>
 ff.li@mail.utoronto.ca <br>
 4th year student of Bioinformatics and Computational Biology specialist, <br>
-Majoring in Statistics
+Majoring in Statistics <br>
+<br>
+
+The Wiki page of this repository is dedicated to documenting activities along the course. See the panel on the right.
