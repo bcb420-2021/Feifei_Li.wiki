@@ -9,15 +9,24 @@ Date started: 2021-01-12; completed: 2021-01-12 <br/>
 
 == Progress ==
 
-;Click ''New Page'' top left on the repo wiki page
+;Click ''New Page'' top right on the repo wiki page
 : Documenting this activity right now
 
-;Save
+;Save the page
 : Put down meaningful edit message
+
+;Add links to my wiki and repo to the [ https://github.com/bcb420-2021/Student_Wiki/wiki  main Student Wiki page ]
+: Click ''Edit'' top right and add the following lines at the end
+```MediaWiki
+|-
+| Feifei Li
+| https://github.com/bcb420-2021/Feifei_Li/wiki
+| https://github.com/bcb420-2021/Feifei_Li
+```
 
 == Conclusion and outlook ==
 
-A refreshing exercise on MediaWiki syntax. GitHub only supports the most basic markup commands for formatting. Not sure if it is good news or bad news.
+A refreshing exercise on MediaWiki syntax. GitHub only supports the most basic markup commands for formatting; not sure if it is good news or bad news. However I do find that the GitHub flavoured markdown syntax still works under the MediaWiki edit mode, curious. 
 
 <!-- ==================== END of template for one entry ==================== -->
 
