@@ -1,0 +1,45 @@
+<!-- =================== BEGIN of template for one entry of phase =================== -->
+= 1. General Course Prep =
+
+<!-- =================== BEGIN of template for one entry of event =================== -->
+== 1.1 Creating Journal Page  ==
+
+;Objective
+: Start a new page for BCB420 course journal.
+
+<br>
+Time estimated: 0.5 h; taken 0.5 h;<br/>
+Date started: 2021-01-12; completed: 2021-01-12 <br/>
+<br/>
+
+'''Progress'''
+----
+
+;Click ''New Page'' top left on the repo wiki page
+: Documenting this activity right now
+
+;Save
+: Put down meaningful edit message
+
+----
+'''Conclusion and outlook'''
+----
+A refreshing exercise on MediaWiki syntax. GitHub only supports the most basic markup commands for formatting. Not sure if it is good news or bad news.
+
+<!-- ==================== END of template for one entry ==================== -->
+
+<!-- ==================== END of template for one phase ==================== -->
+
+----
+
+= Notes and References =
+
+== Notes ==
+<references group="footnotes" />
+
+== References ==
+<references />
+
+<!-- Category and Footer -->
+
+----
