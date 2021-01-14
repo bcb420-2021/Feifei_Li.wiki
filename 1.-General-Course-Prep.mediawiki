@@ -47,7 +47,7 @@ Date started: 2021-01-13; completed: 2021-01-13 <br/>
 ;Error: VM feature not enabled
 [[https://github.com/bcb420-2021/Feifei_Li/blob/main/journal/1/docker_error.PNG]]
 
-;Restart the PC and go to the BIOS setting
+;Troubleshooting: Restart the PC and go to the BIOS setting
 : Switch the <code>SVM Mode</code> option to <code>enabled</code> (this only applies to MSI B450I)
 [[https://github.com/bcb420-2021/Feifei_Li/blob/main/journal/1/bios_vm.jpg]]
 
@@ -57,7 +57,7 @@ Date started: 2021-01-13; completed: 2021-01-13 <br/>
 ;Error: WSL kernel not installed
 [[https://github.com/bcb420-2021/Feifei_Li/blob/main/journal/1/docker_linux_kernel.PNG]]
 
-;Follow the link to the webpage of WSL installation instruction and click the link to download <code> WSL2 Linux kernel update package for x64 machines</code>
+;Troubleshooting: Follow the link to the webpage of WSL installation instruction and click the link to download <code> WSL2 Linux kernel update package for x64 machines</code>
 : Install WSL 2 as the setup wizard instructs
 
 ;Click <code>Restart</code> in the prompted error window after the WSL installation is completed
