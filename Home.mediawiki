@@ -5,4 +5,5 @@ ff.li@mail.utoronto.ca <br>
 Majoring in Statistics <br>
 <br>
 
-The Wiki page of this repository is dedicated to documenting activities along the course. See the panel on the right.
+The Wiki page of this repository is dedicated to documenting activities along the course. <br>
+See the panel on the right for each major entry under which activities were documented as sub-entries. 
