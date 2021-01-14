@@ -30,6 +30,26 @@ A refreshing exercise on MediaWiki syntax. GitHub only supports the most basic m
 
 <!-- ==================== END of template for one entry ==================== -->
 
+<!-- =================== BEGIN of template for one entry of event =================== --> 
+= 1.2 Docker Setup =
+
+Time estimated: 1 h; taken XXX h;<br/>  
+Date started: 2021-01-13; completed: 2021-01-13 <br/>
+
+== Objective ==
+: Set up Docker on my working PC for the course material. 
+
+== Progress == 
+
+;Activity 1 
+: ... 
+;Activity 2 
+: ... 
+
+
+== Conclusion and outlook ==
+... 
+<!-- ==================== END of template for one entry ==================== --> 
 
 = Notes and References =
 
