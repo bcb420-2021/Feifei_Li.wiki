@@ -57,16 +57,128 @@ Date started: 2021-01-13; completed: 2021-01-13 <br/>
 ;Error: WSL kernel not installed
 [[https://github.com/bcb420-2021/Feifei_Li/blob/main/journal/1/docker_linux_kernel.PNG]]
 
-;Follow the link to the webpage of WSL installation instruction and click the link to download ''[https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi WSL2 Linux kernel update package for x64 machines]''
+;Follow the link to the webpage of WSL installation instruction and click the link to download <code> WSL2 Linux kernel update package for x64 machines</code>
 : Install WSL 2 as the setup wizard instructs
 
 ;Click <code>Restart</code> in the prompted error window after the WSL installation is completed
 : Docker restarted
 
+;Sign in Docker Hub and test whether Docker Desktop has been successfully installed by entering the following line inside PowerShell
+```
+docker run hello-world
+```
+: Result
+```
+PS C:\Windows\system32> docker run hello-world
 
+Hello from Docker!
++This message shows that your installation appears to be working correctly.
+
+To generate this message, Docker took the following steps:
+ 1. The Docker client contacted the Docker daemon.
+ 2. The Docker daemon pulled the "hello-world" image from the Docker Hub.
+    (amd64)
+ 3. The Docker daemon created a new container from that image which runs the
+    executable that produces the output you are currently reading.
+ 4. The Docker daemon streamed that output to the Docker client, which sent it
+    to your terminal.
+
+To try something more ambitious, you can run an Ubuntu container with:
+ $ docker run -it ubuntu bash
+
+Share images, automate workflows, and more with a free Docker ID:
+ https://hub.docker.com/
+
+For more examples and ideas, visit:
+ https://docs.docker.com/get-started/
+```
+: Docker Desktop has been successfully installed:)
+
+; Open Docker Desktop GUI and remove the <code>hello-world</code> image just created for testing
+
+; In PowerShell, navigate to the working space
+```
+PS C:\Windows\system32> cd E:\BCB420\code
+PS E:\BCB420\code>
+```
+
+; Double check <code>${PWD}</code> is the working space
+```
+PS E:\BCB420\code> ${PWD}
+
+Path
+----
+E:\BCB420\code
+
+```
+
+; Run the following command in PowerShell to pull from the course repo
+```pwsh
+docker run -e PASSWORD=changeit --rm `
+  -v ${PWD}:/home/rstudio/projects -p 8787:8787 `
+  risserlin/bcb420-base-image:winter2021
+```
+* Note for Windows users: linebreak in a powershell command is <code>`</code> instead of <code>\</code>
+* When Windows Defender asks for permission, ''Allow Access''
+
+; Output
+<pre>
+PS E:\BCB420\code> docker run -e PASSWORD=changeit --rm `
+>>   -v ${PWD}:/home/rstudio/projects -p 8787:8787 `
+>>   risserlin/bcb420-base-image:winter2021
+Unable to find image 'risserlin/bcb420-base-image:winter2021' locally
+winter2021: Pulling from risserlin/bcb420-base-image
+171857c49d0f: Pull complete
+419640447d26: Pull complete
+61e52f862619: Pull complete
+268e96863ea0: Pull complete
+438183538f3b: Pull complete
+0365341983d4: Pull complete
+359d5672bfa8: Pull complete
+f3814ae36732: Pull complete
+29aaac65a768: Pull complete
+6cda144ee99b: Pull complete
+217df37dc4e6: Pull complete
+851ee7e7deea: Pull complete
+6ea7d969e239: Pull complete
+d067951284a1: Pull complete
+b7001b3c7d55: Pull complete
+de3a0801a70b: Pull complete
+66ebd9f26284: Pull complete
+6580293b7b22: Pull complete
+5ae5e386bc22: Pull complete
+3348ff7079f1: Pull complete
+2c6bcd2f64d6: Pull complete
+bdd1c2c150bf: Pull complete
+Digest: sha256:fb503ac62f8596c37be8a1617d9f1d9223ef7202053dbda28c5ce9f177c5c310
+Status: Downloaded newer image for risserlin/bcb420-base-image:winter2021
+[s6-init] making user provided files available at /var/run/s6/etc...exited 0.
+[s6-init] ensuring user provided files have correct perms...exited 0.
+[fix-attrs.d] applying ownership & permissions fixes...
+[fix-attrs.d] done.
+[cont-init.d] executing container initialization scripts...
+[cont-init.d] userconf: executing...
+[cont-init.d] userconf: exited 0.
+[cont-init.d] done.
+[services.d] starting services
+[services.d] done.
+</pre>
+
+; Test whether image pulled successfully by connecting to <code>localhost:8787</code>
+* Username: <code>rstudio</code>
+* Password: <code>changeit</code>
+: Successfully opened RStudio
+
+; Install my favourite RStudio theme🌚
+```r
+rstudioapi::addTheme("https://raw.githubusercontent.com/patrickshox/Mojave-Dark-RStudio-Theme/master/Mojave%20Dark.rstheme", apply=TRUE, force=TRUE)
+rstudioapi::addTheme("https://raw.githubusercontent.com/patrickshox/Mojave-Dark-RStudio-Theme/master/Mojave%20Dark%20(Static).rstheme", apply=TRUE, force=TRUE)
+```
+: Done
 
 == Conclusion and outlook ==
-... 
+<code>-v ${PWD}:/home/rstudio/projects</code> in the pull command maps <code>${PWD}</code> to the directory /home/rstudio/projects on the container. So make sure <code>${PWD}</code> points to the working space of the local PC.
+
 <!-- ==================== END of template for one entry ==================== --> 
 
 = Notes and References =
