@@ -184,7 +184,6 @@ rstudioapi::addTheme("https://raw.githubusercontent.com/patrickshox/Mojave-Dark-
 = Notes and References =
 
 == Notes ==
-<references group="footnotes" />
 
 == References ==
-<references />
+[https://bcb420-2021.github.io/R_basics/r-install.html#r_docker BCB420 - Computational System Biology: 2.8 Task 3 - Install Docker]
