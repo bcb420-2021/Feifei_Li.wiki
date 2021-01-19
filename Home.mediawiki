@@ -3,11 +3,10 @@ Feifei Li <br>
 ff.li@mail.utoronto.ca <br>
 4th year student of Bioinformatics and Computational Biology specialist, <br>
 Majoring in Statistics <br>
-<br>
 
 The Wiki page of this repository is dedicated to documenting activities along the course. <br>
-<br>
-Journal entries:<br>
+
+== Journal entries ==
 # [https://github.com/bcb420-2021/Feifei_Li/wiki/1.-General-Course-Prep General Course Prep]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/1.-General-Course-Prep#11-creating-journal-page Creating Journal Page]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/1.-General-Course-Prep#12-docker-setup Docker Setup]
