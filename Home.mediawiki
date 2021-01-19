@@ -9,6 +9,6 @@ The Wiki page of this repository is dedicated to documenting activities along th
 See the page panel on the right for each major entry under which activities were documented as sub-entries.<br>
 <br>
 Journal entries:<br>
-# General Course Prep
+# [https://github.com/bcb420-2021/Feifei_Li/wiki/1.-General-Course-Prep General Course Prep]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/1.-General-Course-Prep#11-creating-journal-page Creating Journal Page]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/1.-General-Course-Prep#12-docker-setup Docker Setup]
