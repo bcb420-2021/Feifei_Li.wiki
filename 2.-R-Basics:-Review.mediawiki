@@ -9,7 +9,7 @@ Date started: 2021-01-23; completed: 2021-01-23 <br/>
 
 == Progress == 
 
-; Stuff that goes in <code>.Rprofile</code>
+=== Stuff that goes in <code>.Rprofile</code> ===
 * libraries to use
 * constants that are not automatically defined
 * functions to preload
@@ -26,7 +26,7 @@ set.seed(1234)
 * <code>.First</code> defined in the <code>.Rprofile</code> file defines the startup behaviour we want for a R session
 * <code>.Last</code> immediately executed before normal termination, if exists and <code>runLast == TRUE</code>. It defines the exit behaviour and can be defined to save Workspace objects.
 
-; Recommanded rules to follow
+=== Recommanded rules to follow ===
 # Never save the ''Workspace''
 # Always work from scripts.
 # Write scripts instead of relying on the ''Workspace'' to recreate all objects needed to continue the previous analysis.
@@ -38,7 +38,7 @@ set.seed(1234)
 ; Developing code for the lab
 : instead of directly typing code into the console, type the code into a script, so that we can come back, change things and reproduce the previous analysis. This also allows us to comment and reuse parts of code.
 
-; Ways to get help
+=== Ways to get help ===
 * If we can find the help page for a function via <code>?<function></code>, <code>??<function></code>, and <code>help(<function>)</code>, one way to find this function is to use <code>apropos("<keyword>")</code>.
 ** <code>apropos("<keyword>")</code> returns a vector of function names that contains <code><keyword></code>
 ** <code>apropos("<keyword>")</code> also supports POSIX regex
@@ -59,10 +59,19 @@ Date started: 2021-01-23; completed: 2021-01-23 <br/>
 == Objective ==
 : Focus on the '''''tricky''''' R syntax, especially vector/matrix operations; they got me on the mock quiz.
 
-== Progress == 
+== Progress ==
 
-;Vector Operations
-* '''''Coercion''''': For a vector of mixed data types assigned to a variable, its elements are automically (and silently) converted into type <code>character</code>
+=== Indexing ===
+* '''Elements''' are not necessarily scalars, but can apply to a row, column, or more complex data structure
+** a '''''single element''''' can't be a range, or collection.
+* <code>[ ]</code> extracts one or more '''elements''' defined within the brackets;
+* <code>[[ ]]</code> extracts '''''a single element''''' defined within the brackets;
+* <code>$</code> extracts '''''a single named element'''''.
+
+=== Vector Operations ===
+
+==== Coercion ====
+For a vector of mixed data types assigned to a variable, its elements are automically (and silently) converted into type <code>character</code>
 <pre>
 > test <- c(114, 2.0, "514", NA, TRUE)
 > class(test)
@@ -80,7 +89,8 @@ Date started: 2021-01-23; completed: 2021-01-23 <br/>
 [1] TRUE
 </pre>
 
-* Forward subseting/slicing: indexing is '''inclusive''' for both start and end, unlike Python
+==== Forward subseting/slicing ====
+Indexing is '''inclusive''' for both start and end, unlike Python
 ```R
 myVec[i:j] # i <= j
 ```
@@ -89,13 +99,13 @@ myVec[i:j] # i <= j
 myVec[j:i] # i <= j
 ```
 
-* Dropping elements
+==== Dropping elements ====
 ```R
 myVec[-(i:j)] # Drop elements from index i to j, inclusive
 myVec[-i:-j]  # equivalent
 ```
 
-* Subsetting with boolean expression
+==== Subsetting with boolean expression ====
 ```R
 myVec > 5          # Return a vector of BOOLEAN variables indicating which elements in <myVec> are TRUE for this condition
 myVec[ myVec > 5 ] # Return a subset of elements of <myVec> that are TRUE for this codition
@@ -105,8 +115,9 @@ myVec[ myVec > 5 ] # Return a subset of elements of <myVec> that are TRUE for th
 (1:20)[c(FALSE, TRUE)] # Return a vector of even numbers by recycling
 ```
 
-;Matrix Operations
-* Creation
+=== Matrix Operations ===
+
+==== Creation ====
 ** ⚠️R creates a matrix in '''''COLUMN MAJOR''''' order, unlike Java and C using row-major order (also got me on the quiz :rage4:)
 *** This means for a vector being transformed into a matrix of m by n, the first n elements get filled into the first column first, and the next column, and so on, untill no more elements to fill the rest
 ```R
@@ -127,13 +138,13 @@ Error in dim(m) <- c(4, 3) :
   dims [product 12] do not match the length of object [13]
 </pre>
 
-* Subsetting using index
+==== Subsetting using index ====
 ```R
 m[i,]       # Return a vector of elements in the i-th row
 m[,j]       # Return a vector of elements in the j-th column
 m[i:k, j:l] # Return a sub-matrix from row i to k, column j to l
 ```
-* Subsetting using boolean expression
+==== Subsetting using boolean expression ====
 ```R
 m > 3      # Return a ***** BOOLEAN MATRIX *****
 m[ m > 3 ] # Return only a ***** vector ***** of elements that satisfy this expression, not a matrix anymore
@@ -144,14 +155,14 @@ Found something new to me during this review:
 # Only <code>NA</code> is not converted into <code>characters</code> in a vector of mixed-type elements.
 # R creates matrices in '''column major''' order, different from Java and Python.
 # Subsetting using boolean expression returns a vector rather than a sub-matrix.
-Fruitful review👍 
+Fruitful review👍Learned something new today
 
 <!-- ==================== END of template for one entry ==================== --> 
 
 <!-- =================== BEGIN of template for one entry of event =================== --> 
 = 2.3 Dataframe =
 
-Time estimated: 2 h; taken XXX h;<br/>  
+Time estimated: 2 h; taken 2 h;<br/>  
 Date started: 2021-01-23; completed: 2021-01-23 <br/>
 
 == Objective ==
@@ -159,18 +170,103 @@ Date started: 2021-01-23; completed: 2021-01-23 <br/>
 
 == Progress == 
 
-;Activity 1 
-: ... 
-;Activity 2 
-: ... 
+=== Object Type ===
+<pre>
+> df <- as.data.frame(m)
+> typeof(df)
+[1] "list"
+> class(df)
+[1] "data.frame"
+</pre>
+So data frames ARE '''lists''', but imposed with the following restrictions (Meys, 2013)
+* can't use the same name for two different variables
+* all elements of a data frame are '''''vectors'''''
+* all elements of a data frame have an equal length
 
+; Data frames allow us to get all data from a column directly, while this is not possible for lists.
+: We need a function that iterates over all list elements:
+```R
+lapply(<list>,
+       function(x) {
+           return(x$<column name>)
+       }
+)
+```
+
+=== Reading dataframe from file ===
+```R
+df <- read.table(
+                 file.path("E:", "BCB420", "data", "file.tsv"), # return "E:\BCB420\data\file.tsv"
+                 sep              = "\t",
+                 header           = TRUE,
+                 stringsAsFactors = FALSE
+)
+```
+* Note that the data is '''tsv''', meaning '''''Tab Seperated File''''', not csv, which is Comma-seperated. Hence <code>sep</code> is tab, not comma.
+* Always set <code>stringsAsFactors = FALSE</code>. For now I can't see the reason behind as I'm not familiar with <code>factor</code> and rarely use it.
+
+=== Select Operations ===
+
+* Since it is essentially a list data type, we can use number to index row or column as we do for matrices.
+```R
+df[i, ]              # Return a vector of elements in the i-th row
+df[<rowname>, ]      # Return a vector of elements for the corresponding <rowname>
+df[-i, ]             # Remove the i-th row
+
+df[ ,j]              # Return a vector of elements in the j-th column
+df[ , <column name>] # Return a vector of elements for the corresponding <column name>
+df[ ,-j]             # Remove the j-th row
+
+df[i:k, j:l]         # Return a SUB-DATAFRAME from row i to k, column j to l
+```
+
+=== Select Using Condition ===
+```R
+df$<column name> == 114                     # Return a vector of boolean values 
+df$<column name 1>[ df$<column name 2> == 114 ] # Return the rows that satisfy the condition
+```
+
+=== Select Using Regex ===
+```R
+grep("<regex>", df$<column>)       # Return a vector of row indices corresponding to elements having matched substring
+df[ grep("<regex>", df$<column>) ] # Return the rows that have matched substrings
+```
+
+=== Attributes ===
+```R
+df$names     # Return column names...
+df$class     # Return [1] "data.frame"
+df$row.names # Get row names
+```
+
+=== Adding Data ===
+```R
+df <- rbind(df, 
+            data.frame(<column name 1>  = ...,
+                       <column name 2>  = ...,
+                       ...,
+                       stringsAsFactors = FALSE)
+)
+
+=== Sorting ===
+To sort a dataframe accoring to some column value, use <code>order()</code>, NOT <code>sort()</code>
+```R
+df[ order( df$<column> ) ]
+```
 
 == Conclusion and outlook ==
-... 
+Learned something new again in this review:
+* type data frame is inherited from type list
+* It is not possible for lists to get all data from a column directly
+** Requires <code>lapply()</code> to iterates over the list
+TODO: Understand how <code>lapply()</code> works
+
 <!-- ==================== END of template for one entry ==================== --> 
 
 = Notes and References =
 == Notes ==
-<references group="footnotes" /> 
-== References == 
-<references /> 
+
+== References ==
+# Steipe, B., &amp; Isserlin, R. (2020, December 30). BCB420 - Computational System Biology: R - Basics. Retrieved from https://bcb420-2021.github.io/R_basics/
+
+# Meys, J. (2013, April 9). What is difference between dataframe and list in R? Retrieved January 23, 2021, from https://stackoverflow.com/questions/15901224/what-is-difference-between-dataframe-and-list-in-r
