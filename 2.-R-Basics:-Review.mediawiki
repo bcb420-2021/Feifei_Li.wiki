@@ -1,0 +1,57 @@
+<!-- =================== BEGIN of template for one entry of event =================== --> 
+= 2.1 R Coding Practice =
+
+Time estimated: 1 h; taken 1 h;<br/>  
+Date started: 2021-01-23; completed: 2021-01-23 <br/>
+
+== Objective ==
+: Review R programing knowledge through reading the prep materials, and take notes for anything important or did not know previously
+
+== Progress == 
+
+; Stuff that goes in <code>.Rprofile</code>
+* libraries to use
+* constants that are not automatically defined
+* functions to preload
+: An example piece of code for <code>.Rprofile</code> from the official documentation:
+```R
+options(width=65, digits=5)
+options(show.signif.stars=FALSE)
+setHook(packageEvent("grDevices", "onLoad"),
+        function(...) grDevices::ps.options(horizontal=FALSE))
+set.seed(1234)
+.First <- function() cat("\n   Welcome to R!\n\n")
+.Last <- function()  cat("\n   Goodbye!\n\n")
+```
+* <code>.First</code> defined in the <code>.Rprofile</code> file defines the startup behaviour we want for a R session
+* <code>.Last</code> immediately executed before normal termination, if exists and <code>runLast == TRUE</code>. It defines the exit behaviour and can be defined to save Workspace objects.
+
+; Recommanded rules to follow
+# Never save the ''Workspace''
+# Always work from scripts.
+# Write scripts instead of relying on the ''Workspace'' to recreate all objects needed to continue the previous analysis.
+# For objects expensive to compute, always <code>save()</code> and later <code>load()</code> them explicitly.
+# ''Explicit beats implicit.''
+
+; Type the code into the console yourself rather than conveniently copy/paste, so that I'm learning
+
+; Developing code for the lab
+: instead of directly typing code into the console, type the code into a script, so that we can come back, change things and reproduce the previous analysis. This also allows us to comment and reuse parts of code.
+
+; Ways to get help
+* If we can find the help page for a function via <code>?<function></code>, <code>??<function></code>, and <code>help(<function>)</code>, one way to find this function is to use <code>apropos("<keyword>")</code>.
+** <code>apropos("<keyword>")</code> returns a vector of function names that contains <code><keyword></code>
+** <code>apropos("<keyword>")</code> also supports POSIX regex
+*** e.g. <code>apropos("^<keyword>")</code> returns a vector of functions that starts with <code><keyword></code> and <code>apropos("<keyword>$")</code> returns a vector of functions that ends with <code><keyword></code>
+** <code>apropos("<keyword>")</code> is '''NOT''' case-sensitive
+
+== Conclusion and outlook ==
+Reviewed how to do things right in R. Will apply the knowledge of setting up <code>.Rprofile</code> when starting to work on a project, as for now I'm not sure about what constants to define and functions to preload.
+
+<!-- ==================== END of template for one entry ==================== --> 
+
+= Notes and References =
+== Notes ==
+<references group="footnotes" /> 
+== References == 
+<references /> 
