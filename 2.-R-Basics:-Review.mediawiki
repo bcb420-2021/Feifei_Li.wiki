@@ -79,7 +79,7 @@ For a vector of mixed data types assigned to a variable, its elements are automi
 > test
 [1] "114"  "2"    "514"  NA     "TRUE"
 </pre>
-* ⚠️'''''Caution'''''⚠️: I found that amongst these mixed types, only <code>NA</code> is not converted into characters, even though it is type <code>logical</code> as <code>TRUE</code>
+*⚠️'''''Caution'''''⚠️: I found that amongst these mixed types, only <code>NA</code> is not converted into characters, even though it is type <code>logical</code> as <code>TRUE</code>
 ** Yes <code>NA</code> is a '''logical constant'''. See [http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Feifei_Li/Journal#1.3_Syntax my previous note from BCH441] for detailed explanation.
 ** Logical value priority: <code> TRUE > NA > FALSE </code>
 <pre>
@@ -118,8 +118,8 @@ myVec[ myVec > 5 ] # Return a subset of elements of <myVec> that are TRUE for th
 === Matrix Operations ===
 
 ==== Creation ====
-** ⚠️R creates a matrix in '''''COLUMN MAJOR''''' order, unlike Java and C using row-major order (also got me on the quiz :rage4:)
-*** This means for a vector being transformed into a matrix of m by n, the first n elements get filled into the first column first, and the next column, and so on, untill no more elements to fill the rest
+*⚠️R creates a matrix in '''''COLUMN MAJOR''''' order, unlike Java and C using row-major order (this also got me on the quiz :rage4:)
+** This means for a vector being transformed into a matrix of m by n, the first n elements get filled into the first column first, and the next column, and so on, untill no more elements to fill the rest
 ```R
 m <- 1:12         # Create a vector of numbers from 1 to 12
 dim(m) <- c(4, 3) # Modify dim(m) into a matrix of 4 ROWS, 3 COLUMNS
