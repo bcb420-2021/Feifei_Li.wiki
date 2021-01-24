@@ -10,3 +10,5 @@ The Wiki page of this repository is dedicated to documenting activities along th
 # [https://github.com/bcb420-2021/Feifei_Li/wiki/1.-General-Course-Prep General Course Prep]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/1.-General-Course-Prep#11-creating-journal-page Creating Journal Page]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/1.-General-Course-Prep#12-docker-setup Docker Setup]
+# [https://github.com/bcb420-2021/Feifei_Li/wiki/2.-R-Basics:-Review R Basics: Review]
+## [https://github.com/bcb420-2021/Feifei_Li/wiki/2.-R-Basics:-Review#21-r-coding-practice R Coding Practice]
