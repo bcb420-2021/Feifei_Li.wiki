@@ -4,7 +4,7 @@ ff.li@mail.utoronto.ca <br>
 4th year student of Bioinformatics and Computational Biology specialist, <br>
 Majoring in Statistics <br>
 
-The Wiki page of this repository is dedicated to documenting activities along the course. <br>
+The Wiki page of this repository is dedicated to documenting activities as the course progresses. <br>
 
 == BCB420 Journal entries ==
 # [https://github.com/bcb420-2021/Feifei_Li/wiki/1.-General-Course-Prep General Course Prep]
