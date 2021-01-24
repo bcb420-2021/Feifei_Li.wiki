@@ -50,6 +50,28 @@ Reviewed how to do things right in R. Will apply the knowledge of setting up <co
 
 <!-- ==================== END of template for one entry ==================== --> 
 
+<!-- =================== BEGIN of template for one entry of event =================== --> 
+= 2.2 R Syntax Review =
+
+Time estimated: 2 h; taken XXX h;<br/>  
+Date started: 2021-01-23; completed: 2021-01-23 <br/>
+
+== Objective ==
+: Focus on the '''''tricky''''' R syntax, especially vector/matrix operations; they got me on the mock quiz.
+
+== Progress == 
+
+;Vector Operations
+: ... 
+
+;Matrix Operations
+: ... 
+
+
+== Conclusion and outlook ==
+... 
+<!-- ==================== END of template for one entry ==================== --> 
+
 = Notes and References =
 == Notes ==
 <references group="footnotes" /> 
