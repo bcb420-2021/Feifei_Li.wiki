@@ -53,7 +53,7 @@ Reviewed how to do things right in R. Will apply the knowledge of setting up <co
 <!-- =================== BEGIN of template for one entry of event =================== --> 
 = 2.2 R Syntax Review =
 
-Time estimated: 2 h; taken XXX h;<br/>  
+Time estimated: 2 h; taken 1.5 h;<br/>  
 Date started: 2021-01-23; completed: 2021-01-23 <br/>
 
 == Objective ==
@@ -107,7 +107,7 @@ myVec[ myVec > 5 ] # Return a subset of elements of <myVec> that are TRUE for th
 
 ;Matrix Operations
 * Creation
-** ⚠️R creates a matrix in '''''COLUMN MAJOR''''' order, unlike Java and C using row-major order. (This also got me in the quiz :rage4: )
+** ⚠️R creates a matrix in '''''COLUMN MAJOR''''' order, unlike Java and C using row-major order (also got me on the quiz :rage4:)
 *** This means for a vector being transformed into a matrix of m by n, the first n elements get filled into the first column first, and the next column, and so on, untill no more elements to fill the rest
 ```R
 m <- 1:12         # Create a vector of numbers from 1 to 12
@@ -119,7 +119,7 @@ dim(m) <- c(4, 3) # Modify dim(m) into a matrix of 4 ROWS, 3 COLUMNS
 ## [3,]    3    7   11
 ## [4,]    4    8   12
 ```
-** ⚠️ When the size of matrix is smaller than the vector length to transform, error occurs rather than dropping elements
+⚠️ When the size of matrix is smaller than the vector length to transform, error occurs rather than dropping elements
 <pre>
 > m <- 1:13
 > dim(m) <- c(4, 3)
@@ -144,8 +144,29 @@ Found something new to me during this review:
 # Only <code>NA</code> is not converted into <code>characters</code> in a vector of mixed-type elements.
 # R creates matrices in '''column major''' order, different from Java and Python.
 # Subsetting using boolean expression returns a vector rather than a sub-matrix.
-Fruitful review.
+Fruitful review👍 
 
+<!-- ==================== END of template for one entry ==================== --> 
+
+<!-- =================== BEGIN of template for one entry of event =================== --> 
+= 2.3 Dataframe =
+
+Time estimated: 2 h; taken XXX h;<br/>  
+Date started: 2021-01-23; completed: 2021-01-23 <br/>
+
+== Objective ==
+: Review dataframe operation. I found myself not familiar with dataframe either on the quiz.
+
+== Progress == 
+
+;Activity 1 
+: ... 
+;Activity 2 
+: ... 
+
+
+== Conclusion and outlook ==
+... 
 <!-- ==================== END of template for one entry ==================== --> 
 
 = Notes and References =
