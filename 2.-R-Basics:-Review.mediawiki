@@ -62,14 +62,90 @@ Date started: 2021-01-23; completed: 2021-01-23 <br/>
 == Progress == 
 
 ;Vector Operations
-: ... 
+* '''''Coercion''''': For a vector of mixed data types assigned to a variable, its elements are automically (and silently) converted into type <code>character</code>
+<pre>
+> test <- c(114, 2.0, "514", NA, TRUE)
+> class(test)
+[1] "character"
+> test
+[1] "114"  "2"    "514"  NA     "TRUE"
+</pre>
+* ⚠️'''''Caution'''''⚠️: I found that amongst these mixed types, only <code>NA</code> is not converted into characters, even though it is type <code>logical</code> as <code>TRUE</code>
+** Yes <code>NA</code> is a '''logical constant'''. See [http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Feifei_Li/Journal#1.3_Syntax my previous note from BCH441] for detailed explanation.
+** Logical value priority: <code> TRUE > NA > FALSE </code>
+<pre>
+> NA | FALSE
+[1] NA
+> NA | TRUE
+[1] TRUE
+</pre>
+
+* Forward subseting/slicing: indexing is '''inclusive''' for both start and end, unlike Python
+```R
+myVec[i:j] # i <= j
+```
+* Backward slicing
+```R
+myVec[j:i] # i <= j
+```
+
+* Dropping elements
+```R
+myVec[-(i:j)] # Drop elements from index i to j, inclusive
+myVec[-i:-j]  # equivalent
+```
+
+* Subsetting with boolean expression
+```R
+myVec > 5          # Return a vector of BOOLEAN variables indicating which elements in <myVec> are TRUE for this condition
+myVec[ myVec > 5 ] # Return a subset of elements of <myVec> that are TRUE for this codition
+```
+** ''The logical vector is aligned with the elements of the original vector. If the logical vector is shorter than its target it is '''recycled''' to the full length.''
+```R
+(1:20)[c(FALSE, TRUE)] # Return a vector of even numbers by recycling
+```
 
 ;Matrix Operations
-: ... 
+* Creation
+** ⚠️R creates a matrix in '''''COLUMN MAJOR''''' order, unlike Java and C using row-major order. (This also got me in the quiz :rage4: )
+*** This means for a vector being transformed into a matrix of m by n, the first n elements get filled into the first column first, and the next column, and so on, untill no more elements to fill the rest
+```R
+m <- 1:12         # Create a vector of numbers from 1 to 12
+dim(m) <- c(4, 3) # Modify dim(m) into a matrix of 4 ROWS, 3 COLUMNS
+# Result:
+##      [,1] [,2] [,3]
+## [1,]    1    5    9
+## [2,]    2    6   10
+## [3,]    3    7   11
+## [4,]    4    8   12
+```
+** ⚠️ When the size of matrix is smaller than the vector length to transform, error occurs rather than dropping elements
+<pre>
+> m <- 1:13
+> dim(m) <- c(4, 3)
+Error in dim(m) <- c(4, 3) : 
+  dims [product 12] do not match the length of object [13]
+</pre>
 
+* Subsetting using index
+```R
+m[i,]       # Return a vector of elements in the i-th row
+m[,j]       # Return a vector of elements in the j-th column
+m[i:k, j:l] # Return a sub-matrix from row i to k, column j to l
+```
+* Subsetting using boolean expression
+```R
+m > 3      # Return a ***** BOOLEAN MATRIX *****
+m[ m > 3 ] # Return only a ***** vector ***** of elements that satisfy this expression, not a matrix anymore
+```
 
 == Conclusion and outlook ==
-... 
+Found something new to me during this review:
+# Only <code>NA</code> is not converted into <code>characters</code> in a vector of mixed-type elements.
+# R creates matrices in '''column major''' order, different from Java and Python.
+# Subsetting using boolean expression returns a vector rather than a sub-matrix.
+Fruitful review.
+
 <!-- ==================== END of template for one entry ==================== --> 
 
 = Notes and References =
