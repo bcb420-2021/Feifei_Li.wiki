@@ -14,3 +14,4 @@ The Wiki page of this repository is dedicated to documenting activities as the c
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/2.-R-Basics:-Review#21-r-coding-practice R Coding Practice]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/2.-R-Basics:-Review#22-r-syntax-review R Syntax]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/2.-R-Basics:-Review#23-dataframe Dataframe]
+# [https://github.com/bcb420-2021/Feifei_Li/wiki/3.-Bioinformatics-Basics Bioinformatics Basics] 
