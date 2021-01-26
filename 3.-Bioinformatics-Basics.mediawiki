@@ -1,7 +1,6 @@
-<!-- =================== BEGIN of template for one entry of event =================== --> 
 = 3.1 Abstraction: Review =
 
-Time estimated: 1 h; taken 1.5 h;<br/>  
+Time estimated: 1 h; taken 1 h;<br/>  
 Date started: 2021-01-25; completed: 2021-01-25 <br/>
 
 == Objective ==
@@ -87,7 +86,26 @@ We are seeing molecular interactions here, which leads us to the abstraction usi
 * An ontology integrates labels and relationships.
 TODO: Review the common abstractions.
 
-<!-- ==================== END of template for one entry ==================== --> 
+= 3.2 =
+
+Time estimated: XXX h; taken XXX h;<br/>  
+Date started: 2021-01-25; completed: 2021-01-25 <br/>
+
+== Objective ==
+: ... 
+
+== Progress == 
+
+=== Activity 1 === 
+: ... 
+=== Activity 2 ===
+: ... 
+
+
+== Conclusion and outlook ==
+... 
+
+
 
 = Notes and References =
 == Notes ==
