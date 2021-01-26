@@ -148,7 +148,7 @@ It is sufficient to put the conditions inside the indexing brackets when queryin
 
 = 3.3 Bioinformatics Databases =
 
-Time estimated: 1 h; taken XXX h;<br/>  
+Time estimated: 1 h; taken 1.5 h;<br/>  
 Date started: 2021-01-26; completed: 2021-01-26 <br/>
 
 == Objective ==
@@ -211,8 +211,33 @@ Date started: 2021-01-26; completed: 2021-01-26 <br/>
 | style="text-align:left;" | Genetic disease reviews
 |}
 
+=== SGD ===
+'''Saccharomyces Genome Database''': A Yeast Model Organism Database
+Information available on [https://www.yeastgenome.org/locus/S000002214 Mbp1]:
+* the gene and the protein
+* its roles in the cell curated at the '''G'''ene '''O'''ntology database
+* knock-out phenotypes
+* protein-protein interactions
+* regulation and expression
+* a curators' summary of our understanding of the protein
+* key references
+
+=== STRING ===
+
+* collects and integrate information of all '''functional interactions between the expressed proteins''' from curated databases by consolidating known and predicted protein–protein association data for a large number of organisms.
+* including direct (physical) interactions, as well as indirect (functional) interactions
+* Its interaction predictions are derived from
+** Systematic co-expression analysis
+** Detection of shared selective signals across genomes
+** Automated text-mining of the scientific literature
+** Computational transfer of interaction knowledge between organisms based on gene orthology
+
 == Conclusion and outlook ==
-... 
+* Made a summary of bioinformatics databases, which I didn't do in the preivous course.
+* TODO: finish the reading on STRING database:<br>
+Szklarczyk et al. (2017) [https://academic.oup.com/nar/article/45/D1/D362/2290901 The STRING database in 2017: quality-controlled protein-protein association networks, made broadly accessible]. Nucleic Acids Res 45:D362-D368.
+<br>
+Jeanquartier et al. (2015) [https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-015-0615-z Integrated web visualizations for protein-protein interaction databases]. BMC Bioinformatics 16:195.
 
 = 3.4 The NCBI Database and Services =
 
@@ -256,7 +281,7 @@ Date started: 2021-01-26; completed: 2021-01-26 <br/>
 = Notes and References =
 == Notes ==
 
-== References == 
+== References ==
 Steipe, B. (2017). Abstractions [Slides]. Department of Biochemistry - Department of Molecular Genetics at the University of Toronto. https://bcb420-2021.github.io/Bioinfo_Basics/boris_docs/BIN-Abstractions.pdf
 <br>
 Steipe, B. (2017b). Databases [Slides]. Department of Biochemistry - Department of Molecular Genetics at the University of Toronto. https://bcb420-2021.github.io/Bioinfo_Basics/boris_docs/BIN-Databases.pdf
