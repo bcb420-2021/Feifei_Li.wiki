@@ -1,7 +1,7 @@
 <!-- =================== BEGIN of template for one entry of event =================== --> 
 = 3.1 Abstraction: Review =
 
-Time estimated: 1 h; taken XXX h;<br/>  
+Time estimated: 1 h; taken 1.5 h;<br/>  
 Date started: 2021-01-25; completed: 2021-01-25 <br/>
 
 == Objective ==
@@ -49,12 +49,44 @@ Date started: 2021-01-25; completed: 2021-01-25 <br/>
 | TreeBase
 |}
 
-=== Activity 2 ===
-: ... 
+=== Structuring Abstractions ===
 
+; To strcture an abstraction, we need to define
+
+==== Label ====
+Labels are used to uniquely refer to the objects they describe.
+Natural language however is not well suited for this task, which is why we need <u>'''''Controlled Vocabularies'''''</u> (CVs).
+
+===== Numerically Controlled Vocabulary =====
+* A number defined to uniquely represent the item
+* Also called '''''identifier'''''
+** '''Ideal situation to apply:''' such unique number exists or is computable for the item
+** e.g. The number of protons in the necleus of a chemical element:
+*** The 20-th chemical element is <code>Calcium</code>, according to its proton number.
+** e.g. Oxytocin, a neuro-peptide hormone, has the sequence <code>CYIQNCPLG</code>
+
+===== Synonym Constrained Vocabulary =====
+* Using only one form of the string in a database
+** Controlling the use of labels
+** e.g. Restrict to <code>Calcium</code> and prohibit the other forms such as <code>Ca</code> or <code>Ca2+</code>.
+
+==== Relationship ====
+Relationships in Knowledge Engineering are often structured as <u>'''''Ontologies'''''</u>.
+* An '''ontology'' is
+** a set of '''terms''' from a CV
+** and a set of '''relationships''' between those terms.
+Ontologies define the semantics of the domain under analysis, which makes ontologies useful for exchanging data between different databases.
+
+=== Task 1 ===
+;It is common for transcription factors to stimulate or repress the expression of other transcription factors, which in turn act on the expression of more proteins. In addition, proteins that catalyze post-translational modifications can play an important role in such regulation. Assume you would like to store facts about this situation. What abstraction could you design?
+
+We are seeing molecular interactions here, which leads us to the abstraction using graphs. Since one factor could act on the others in 2 different ways activating or repressing, I don't think a normal gene regulatory network we have seen would be sufficient, as this doesn't show this relationship of activation and repression. Hence, my idea is using a network (from the network flow problem), in which the nodes are gene labels, and the edges have positive capacities for relationships that are activating, and negative capacities for those repressing.
 
 == Conclusion and outlook ==
-... 
+* Numerically controlled vocabularies are a type of labels, while synonym constrained vocabularies are labels, which could be the numerically controlled vocabularies, but with the restriction of one-to-one correspondence between the label and the object to which it refers.
+* An ontology integrates labels and relationships.
+TODO: Review the common abstractions.
+
 <!-- ==================== END of template for one entry ==================== --> 
 
 = Notes and References =
