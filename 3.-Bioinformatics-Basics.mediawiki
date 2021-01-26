@@ -357,10 +357,10 @@ Truncation searching with single word stems where the ending of the term is repl
 Studied the Entrez system again. Didn't know the Search Builder exists, which ease the pain of mannually composing a Entrez query, but the Entrez syntax is still useful to know. Also, it is worth noting at the end that the Entrez boolean operator <code>AND</code> is required to be entered in uppercase, while the other two do not.
 
 
-= 3.5 =
+= 3.5 TBD =
 
 Time estimated: XXX h; taken XXX h;<br/>  
-Date started: 2021-01-26; completed: 2021-01-26 <br/>
+Date started: 2021-01-TBD; completed: 2021-01-TBD <br/>
 
 == Objective ==
 : ... 
