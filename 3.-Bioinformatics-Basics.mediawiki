@@ -86,10 +86,70 @@ We are seeing molecular interactions here, which leads us to the abstraction usi
 * An ontology integrates labels and relationships.
 TODO: Review the common abstractions.
 
-= 3.2 =
+= 3.2 Storing Data =
+
+Time estimated: 0.5 h; taken XXX h;<br/>  
+Date started: 2021-01-25; completed: 2021-01-25 <br/>
+
+== Objective ==
+: A quick review on storing data. We have done this quite frequently.
+
+== Progress == 
+
+=== ERD for Protein Data === 
+Entity-Relationship Diagram (ERD) for a protein data model includes protein, taxonomy and feature annotations.
+* Entities:
+** Protein
+*** Attributes:
+**** ID
+**** name
+**** refSeqID
+**** UniPortID
+**** taxonomyID
+**** sequence
+** Taxonomy
+*** Attributes:
+**** ID
+**** species
+** Annotation
+*** Attribites:
+**** ...
+
+==== Cardinality ====
+; Cardinality of a join between two tables is the numerical relationship between rows of one table and rows in the other.
+* One-to-one: (1, 1)
+* One-to-one but optional on one side: (1, 0)
+* Many-to-one: (N, 1)
+* Many-to-many but optional on both sides: (0, 0)
+* One-to-many: (1, N)
+* Many-to-many: (N, N)
+
+=== Query ===
+
+A query in SQL:
+```sql
+SELECT <column>
+FROM <table>
+WHERE <condition>;
+```
+Translated into R Query:
+```r
+SELECT <- <condition>
+myDB$<table>$<column>[SELECT]
+```
+Note that for sequence length of a string, use <code>nchar()</code> in the condition, not <code>length</code>.
+
+=== <code>which</code> ===
+
+Our <code>SELECT</code> variable above returns a vector of boolean values. Hence, to count how many elements satisfy the condition, if we used <code>length()</code> directly, we would get just the number of rows of the table. To count the right number, we use <code>which()</code> that ''gives the <code>TRUE</code> indices of a logical object, allowing for array indices''.
+
+== Conclusion and outlook ==
+It is sufficient to put the conditions inside the indexing brackets when querying a database in R. Know when to apply <code>which()</code> to avoid error.
+
+= 3.3 Bioinformatics Databases =
 
 Time estimated: XXX h; taken XXX h;<br/>  
-Date started: 2021-01-25; completed: 2021-01-25 <br/>
+Date started: 2021-01-26; completed: 2021-01-26 <br/>
 
 == Objective ==
 : ... 
@@ -105,7 +165,44 @@ Date started: 2021-01-25; completed: 2021-01-25 <br/>
 == Conclusion and outlook ==
 ... 
 
+= 3.4 The NCBI Database and Services =
 
+Time estimated: XXX h; taken XXX h;<br/>  
+Date started: 2021-01-26; completed: 2021-01-26 <br/>
+
+== Objective ==
+: ... 
+
+== Progress == 
+
+=== Activity 1 === 
+: ... 
+=== Activity 2 ===
+: ... 
+
+
+== Conclusion and outlook ==
+...
+
+
+= 3.5 =
+
+Time estimated: XXX h; taken XXX h;<br/>  
+Date started: 2021-01-26; completed: 2021-01-26 <br/>
+
+== Objective ==
+: ... 
+
+== Progress == 
+
+=== Activity 1 === 
+: ... 
+=== Activity 2 ===
+: ... 
+
+
+== Conclusion and outlook ==
+... 
 
 = Notes and References =
 == Notes ==
