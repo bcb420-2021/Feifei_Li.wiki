@@ -16,4 +16,6 @@ The Wiki page of this repository is dedicated to documenting activities as the c
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/2.-R-Basics:-Review#23-dataframe Dataframe]
 # [https://github.com/bcb420-2021/Feifei_Li/wiki/3.-Bioinformatics-Basics Bioinformatics Basics]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/3.-Bioinformatics-Basics#31_Abstraction_Review Abstraction: Review]
-## 
+## [https://github.com/bcb420-2021/Feifei_Li/wiki/3.-Bioinformatics-Basics#32-storing-data Storing Data]
+## [https://github.com/bcb420-2021/Feifei_Li/wiki/3.-Bioinformatics-Basics#33-bioinformatics-databases Bioinformatics Databases]
+## [https://github.com/bcb420-2021/Feifei_Li/wiki/3.-Bioinformatics-Basics#34-the-ncbi-database-and-services The NCBI Database and Services]
