@@ -148,19 +148,68 @@ It is sufficient to put the conditions inside the indexing brackets when queryin
 
 = 3.3 Bioinformatics Databases =
 
-Time estimated: XXX h; taken XXX h;<br/>  
+Time estimated: 1 h; taken XXX h;<br/>  
 Date started: 2021-01-26; completed: 2021-01-26 <br/>
 
 == Objective ==
-: ... 
+: Review the concepts of database and learn about the bioinformatics databses out there.
 
 == Progress == 
 
-=== Activity 1 === 
-: ... 
-=== Activity 2 ===
-: ... 
+=== ACID === 
+* '''A'''tomicity: transaction either completely succeed, or completely fail.
+* '''C'''onsistency: every transaction brings the database from one valid state to another valid state.
+* '''I'''solation: if transactions are performed concurrently in a multi-user system, the final state of the database must be identical to the one in which they were executed sequentially.
+* '''D'''urability: the system tolerates crashes, power losses etc; committed transactions remain committed regardless of these events.
 
+=== Primary Databases ===
+'''Archives''' of '''''experimental results'''''.
+
+{| class="wikitable" style="font-style:italic; text-align:center;"
+|- style="font-style:normal; font-weight:bold;"
+! Database
+! Data
+|-
+| ''GenBank''
+| style="font-style:normal; text-align:left;" | Nucleic acid sequences
+|-
+| ''dbEST''
+| style="font-style:normal; text-align:left;" | Expressed sequence tags<br />(mRNA fragments)
+|-
+| ''PDB''
+| style="font-style:normal; text-align:left;" | Macromolecular structure
+|-
+| ''PubMed''
+| style="font-style:normal; text-align:left;" | Publications
+|}
+
+=== Secondary Databases ===
+
+'''curate''' '''''compilations and interpretations'''''.
+
+{| class="wikitable" style="text-align:center;"
+|- style="font-weight:bold;"
+! Database
+! Data
+|-
+| ''SwissProt''
+| style="text-align:left;" | Protein sequence & annotation
+|-
+| ''RefSeq''
+| style="text-align:left;" | A non-redundant, annotated set of sequences at Genbank
+|-
+| ''UniGene''
+| style="text-align:left;" | Clusters of ESTs
+|-
+| ''PDBsum''
+| style="text-align:left;" | Structure annotations
+|-
+| ''KEGG''
+| style="text-align:left;" | Pathways cureated from review articles
+|-
+| ''OMIM''
+| style="text-align:left;" | Genetic disease reviews
+|}
 
 == Conclusion and outlook ==
 ... 
