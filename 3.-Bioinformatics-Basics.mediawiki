@@ -304,7 +304,7 @@ Fields that accept ranges of values (not limited to):
 * Molecular Weight
 * Sequence Length
 
-The low and high numbers of the range are entered with a colon “:” as the range operator between them followed by the field:
+The low and high numbers of the range are entered with a colon <code>:</code> as the range operator between them followed by the field:
 ```
 110:500[Sequence Length]
 2015/3/1:2016/4/30[Publication Date]
