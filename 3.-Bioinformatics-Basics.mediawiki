@@ -241,22 +241,120 @@ Jeanquartier et al. (2015) [https://bmcbioinformatics.biomedcentral.com/articles
 
 = 3.4 The NCBI Database and Services =
 
-Time estimated: XXX h; taken XXX h;<br/>  
+Time estimated: 1.5 h; taken 1 h;<br/>  
 Date started: 2021-01-26; completed: 2021-01-26 <br/>
 
 == Objective ==
-: ... 
+: Review what the identifiers in the NCBI database represent, and re-learn how to query the NCBI database via the Entrez system, specifically, the Entrez syntax.
 
 == Progress == 
 
-=== Activity 1 === 
-: ... 
-=== Activity 2 ===
-: ... 
+=== ProteinDB Entries === 
+There are three entries in the Protein database:
+* <code>^CAA[0-9]+</code>: a data record in ''Genbank Flat File'' (GFF) format
+** This is a record in the '''GenPept''' database
+* '''RefSeq''' a curated, non-redundant database, with the identifiers:
+** <code>^NP_[0-9]+</code>: protein
+** <code>^NM_[0-9]+</code>: mRNA
+** <code>^XP_[0-9]+</code>: genomic
+** <code>^NC_[0-9]+</code>: inferred or obtained through experimental evidence
+* <code>^P[0-9]+</code>: a '''SwissProt''' sequence, cross-reference into '''UniProt''', maintained by the '''EBI'''
+** SwissProt entries have the highest annotation standard overall and are expertly curated.
 
+The <code>.1</code> suffixes of the sequence identifiers are version numbers.
+
+=== Entrez ===
+
+==== Boolean ====
+
+* <code>AND</code>
+** The intersection of both searches
+* <code>OR</code>
+** The union of both
+* <code>NOT</code>
+** Finds documents that contain the term on the '''left''' but NOT the term on the '''right''' of the operator
+** The subtraction of the right hand search from the one on the left.
+* Entrez processes all Boolean operators in a left-to-right sequence
+** Enclosing individual concepts in parentheses changes this priority
+
+; ⚠️Note: Entrez requires the Boolean operator AND to be entered in UPPERCASE. This is not required in all databases for the other two operators.
+
+==== Restricted Searches ====
+
+* '''''Indices''''' are created for each Entrez database:
+** These indices include information extracted from particular aspects of the record known as '''''Fields'''''.
+*** The available '''Fields''' and their indexed terms in any Entrez database can be found on the Advanced Search interface
+* '''''Search Builder''''' allows Field restricted searching
+** Done mannually by following the term with the name of the field in square brackets <code>[]</code>
+*** e.g.
+```
+horse[Organism]
+neoplasms[MeSH Terms]
+prolactin[Protein Name]
+srcdb_refseq[Properties]
+2010/06[Publication Date]
+```
+Note that MeSH stands for '''Medical Subject Headings'''.
+
+==== Dates and Other Ranges ====
+Fields that accept ranges of values (not limited to):
+* Publication Date
+* Modification Date
+* Accession
+* Molecular Weight
+* Sequence Length
+
+The low and high numbers of the range are entered with a colon “:” as the range operator between them followed by the field:
+```
+110:500[Sequence Length]
+2015/3/1:2016/4/30[Publication Date]
+```
+
+==== Controlled Vocabulary Fields ====
+
+Both '''MeSH''' and the '''Organism''' fields are tightly ''Controlled Vocabularies'' that are also hierarchical classification systems for the database records in PubMed and molecular databases.
+* Every PubMed record is assigned sets of MeSH terms
+
+Example: Query for horse dopamine receptor D2:<br>
+
+PubMed:
+```
+("horses"[MeSH Terms] OR "horses"[All Fields] OR "horse"
+[All Fields] OR "equidae"[MeSH Terms] OR "equidae"[All Fields]) 
+AND ("receptors, dopamine d2"[MeSH Terms] OR ("receptors"[All Fields]
+ AND "dopamine"[All Fields] AND "d2"[All Fields]) OR "dopamine d2 
+receptors"[All Fields] OR ("dopamine"[All Fields] AND "receptor"
+[All Fields] AND "d2"[All Fields]) OR "dopamine receptor d2"[All Fields])
+```
+
+Protein:
+```
+("Equus caballus"[Organism] OR horse[All Fields]) AND (dopamine 
+receptor D2[Protein Name] OR (dopamine[All Fields] AND receptor[All Fields]
+ AND D2[All Fields]))
+```
+
+==== Author name ====
+
+Entering an author name in the form last name, first initials without punctuation, such as Lipman DJ, automatically maps to an author field search.
+
+==== Database Identifier ====
+
+Entering a recognised identifier for certain databases bypasses the general indices and directly retrieves the record.
+Recognised Identifiers:
+* Accessions and gi numbers for sequence records
+* PubMed identifiers (PMIDs)
+* gene identifiers
+
+==== Stopwords ====
+
+See [https://pubmed.ncbi.nlm.nih.gov/help/#help-stopwords the complete list Entrez of stopwords]. Enclosing problematic terms (including punctuations) in quotes can help when certain strings are missing.
+
+==== Truncation Searching ====
+Truncation searching with single word stems where the ending of the term is replaced by the wild card <code>*</code> to represent any character.
 
 == Conclusion and outlook ==
-...
+Studied the Entrez system again. Didn't know the Search Builder exists, which ease the pain of mannually composing a Entrez query, but the Entrez syntax is still useful to know. Also, it is worth noting at the end that the Entrez boolean operator <code>AND</code> is required to be entered in uppercase, while the other two do not.
 
 
 = 3.5 =
