@@ -210,3 +210,5 @@ Date started: 2021-01-26; completed: 2021-01-26 <br/>
 == References == 
 Steipe, B. (2017). Abstractions [Slides]. Department of Biochemistry - Department of Molecular Genetics at the University of Toronto. https://bcb420-2021.github.io/Bioinfo_Basics/boris_docs/BIN-Abstractions.pdf
 <br>
+Steipe, B. (2017b). Databases [Slides]. Department of Biochemistry - Department of Molecular Genetics at the University of Toronto. https://bcb420-2021.github.io/Bioinfo_Basics/boris_docs/BIN-Databases.pdf
+<br>
