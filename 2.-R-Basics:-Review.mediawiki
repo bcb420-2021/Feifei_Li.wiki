@@ -244,6 +244,7 @@ df <- rbind(df,
                        ...,
                        stringsAsFactors = FALSE)
 )
+```
 
 === Sorting ===
 To sort a dataframe accoring to some column value, use <code>order()</code>, NOT <code>sort()</code>
