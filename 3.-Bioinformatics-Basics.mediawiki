@@ -88,7 +88,7 @@ TODO: Review the common abstractions.
 
 = 3.2 Storing Data =
 
-Time estimated: 0.5 h; taken XXX h;<br/>  
+Time estimated: 0.5 h; taken 1 h;<br/>  
 Date started: 2021-01-25; completed: 2021-01-25 <br/>
 
 == Objective ==
