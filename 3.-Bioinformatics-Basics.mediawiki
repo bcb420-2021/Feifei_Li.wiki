@@ -1,16 +1,54 @@
 <!-- =================== BEGIN of template for one entry of event =================== --> 
-= 3.1 =
+= 3.1 Abstraction: Review =
 
-Time estimated: XXX h; taken XXX h;<br/>  
-Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
+Time estimated: 1 h; taken XXX h;<br/>  
+Date started: 2021-01-25; completed: 2021-01-25 <br/>
 
 == Objective ==
-: ... 
+: Review the common abstractions for concepts in biology. Make sure what happened on the mock quiz won't happen again.
 
 == Progress == 
 
-=== Activity 1 === 
-: ... 
+=== Common Abstractions === 
+
+{| class="wikitable" 
+|- style="font-weight:bold;"
+! Biological<br />Entity
+! Abstraction
+! Theoretical<br />Domain
+! Database
+|-
+| ''Polymer''
+| 20-letter AA code
+| String processing
+| Genbank, GenPept
+|-
+| style="font-style:italic;" | Molecular<br />Conformation
+| Cartesian coordinate system,<br />Matrix
+| Floating point processing,<br />Linear algebra
+| PDB
+|-
+| ''Molecular<br />Interations''
+| Undirected graph<br />(or node-edge graph)
+| Networks,<br />Graph theory
+| STRING, IntAct
+|-
+| ''Function''
+| Ontology,<br />DAG (Directed Acyclic Graph)
+| Networks,<br />Graph theory
+| Gene Ontology
+|-
+| ''Taxonomy''
+| Hierarchy
+| Database methods,<br />Graph theory
+| Taxon of<br />NCBI, EBI, DDBJ
+|-
+| ''Evolutionary<br />Relationship''
+| Tree
+| Graph theory,<br />Combinatorics
+| TreeBase
+|}
+
 === Activity 2 ===
 : ... 
 
