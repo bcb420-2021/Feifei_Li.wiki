@@ -109,6 +109,7 @@ Date started: 2021-01-25; completed: 2021-01-25 <br/>
 
 = Notes and References =
 == Notes ==
-<references group="footnotes" /> 
+
 == References == 
-<references /> 
+Steipe, B. (2017). Abstractions [Slides]. Department of Biochemistry - Department of Molecular Genetics at the University of Toronto. https://bcb420-2021.github.io/Bioinfo_Basics/boris_docs/BIN-Abstractions.pdf
+<br>
