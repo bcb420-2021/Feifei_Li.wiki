@@ -459,18 +459,22 @@ Redundancy poses a major problem in cross-database querying. Hence recognising i
 
 = 3.6 Expression Analysis =
 
-Time estimated: 1 h; taken 1 h;<br/>  
-Date started: 2021-02-TBD; completed: 2021-02-TBD <br/>
+Time estimated: 1 h; taken 1 h;<br/>
+Date started: 2021-02-; completed: 2021-02- <br/>
 
 == Objective ==
 
-: Be familiar with microarray and RNAseq methods to estimate mRNA expression levels in the cell.
+: Be familiar with microarray and RNAseq methods to estimate mRNA expression levels in the cell, and understand how to read processed data.
 
-== Progress == 
+== Progress ==
 
 === Gene Chip Experiment ===
 
+* 
+
 ==== Microarray ====
+
+
 
 ==== RNA sequencing ====
 
