@@ -357,7 +357,107 @@ Truncation searching with single word stems where the ending of the term is repl
 Studied the Entrez system again. Didn't know the Search Builder exists, which ease the pain of mannually composing a Entrez query, but the Entrez syntax is still useful to know. Also, it is worth noting at the end that the Entrez boolean operator <code>AND</code> is required to be entered in uppercase, while the other two do not.
 
 
-= 3.5 TBD =
+= 3.5 Data Integration =
+
+Time estimated: 1 h; taken XXX h;<br/>  
+Date started: 2021-02-02; completed: 2021-02-02 <br/>
+
+== Objective ==
+: Be familair with database identifiers, SwissProt, and RefSeq.
+
+== Progress ==
+
+=== Properties of Identifiers ===
+* Uniquely retrieve a specific enetity
+* Cross-reference secondary aspects of a record
+** e.g. annotations
+* stable through time
+* versions-track a history of sequence updates
+
+=== Genbank ===
+{| class="wikitable" style="text-align:center;"
+|- style="font-weight:bold;"
+! Identifier
+! Data Type
+|-
+| <code>SCSWI[0-9]</code>
+| style="text-align:left;" | Locus name of the gene
+|-
+| <code>X[0-9]+</code>
+| style="text-align:left;" | Nucleotide accession number of the gene
+|-
+| <code>AAC[0-9]+</code>
+| style="text-align:left;" | Protein accession number from gene translation
+|-
+| <code>CAA[0-9]+</code>
+| style="text-align:left;" | Protein accession number imported from EMBL
+|}
+
+=== SwissProt ===
+{| class="wikitable" style="text-align:center;"
+|- style="font-weight:bold;"
+! Identifier
+! Data Type
+|-
+| <code>P[0-9]+</code>
+| style="text-align:left;" | SwissProt/Uniprot ID/GenPept<br />Accession Number
+|-
+| SWI4_YEAST
+| style="text-align:left;" | Swiss-Prot name
+|}
+
+=== RefSeq ===
+{| class="wikitable" style="text-align:center;"
+|- style="font-weight:bold;"
+! Identifier
+! Data Type
+|-
+| <code>NT_[0-9]+</code>
+| style="text-align:left;" | Genomic contig
+|-
+| <code>NM_[0-9]+</code>
+| style="text-align:left;" | mRNA
+|-
+| <code>NP_[0-9]+</code>
+| style="text-align:left;" | Protein
+|-
+| <code>X{P,M}_[0-9]+</code>
+| style="text-align:left;" | Hypothetically<br />computationally derived from genome annotation
+|- style="text-align:left;"
+| <code>XM_[0-9]+</code>
+| mRNA
+|- style="text-align:left;"
+| <code>XP_[0-9]+</code>
+| Protein
+|}
+
+=== Others ===
+* PDB
+** 1BM8, 1L3G
+* TaxID
+** for NCBI, EMBL and DDBJ databases
+* GOID for Gene Ontology
+** <code>GO:[0-9]+</code>
+* Saccharomyces Genome Database
+** YER111C
+
+=== Integration ===
+
+==== Data Integration Across Schemas ====
+* Federated database
+** Distinct databse, distributed query, merged result
+** Queries are distributed across the different databases and the results are merged.
+* Data warehouse
+** All data in one database
+
+==== Semantic Integration ====
+Ontologies
+
+== Conclusion and outlook ==
+Redundancy poses a major problem in cross-database querying. Hence recognising identifiers of different databases is essential in bioinformatic workflow.
+
+
+= 3.6 TBD =
 
 Time estimated: XXX h; taken XXX h;<br/>  
 Date started: 2021-01-TBD; completed: 2021-01-TBD <br/>
