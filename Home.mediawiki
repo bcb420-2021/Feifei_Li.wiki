@@ -19,3 +19,4 @@ The Wiki page of this repository is dedicated to documenting activities as the c
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/3.-Bioinformatics-Basics#32-storing-data Storing Data]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/3.-Bioinformatics-Basics#33-bioinformatics-databases Bioinformatics Databases]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/3.-Bioinformatics-Basics#34-the-ncbi-database-and-services The NCBI Database and Services]
+## [https://github.com/bcb420-2021/Feifei_Li/wiki/3.-Bioinformatics-Basics#35-data-integration Data Integration]
