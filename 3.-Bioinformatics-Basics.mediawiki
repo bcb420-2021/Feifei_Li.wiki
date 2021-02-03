@@ -457,10 +457,50 @@ Ontologies
 Redundancy poses a major problem in cross-database querying. Hence recognising identifiers of different databases is essential in bioinformatic workflow.
 
 
-= 3.6 TBD =
+= 3.6 Expression Analysis =
+
+Time estimated: 1 h; taken 1 h;<br/>  
+Date started: 2021-02-TBD; completed: 2021-02-TBD <br/>
+
+== Objective ==
+
+: Be familiar with microarray and RNAseq methods to estimate mRNA expression levels in the cell.
+
+== Progress == 
+
+=== Gene Chip Experiment ===
+
+==== Microarray ====
+
+==== RNA sequencing ====
+
+=== Converting Reads to Counts ===
+
+==== Units ====
+
+
+== Conclusion and outlook ==
+... 
+
+= 3.7 GEO database =
 
 Time estimated: XXX h; taken XXX h;<br/>  
-Date started: 2021-01-TBD; completed: 2021-01-TBD <br/>
+Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
+
+== Objective ==
+: ... 
+
+== Progress == 
+
+=== Activity 1 === 
+: ... 
+=== Activity 2 ===
+: ... 
+
+= 3.8 Finding Data =
+
+Time estimated: XXX h; taken XXX h;<br/>  
+Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
 
 == Objective ==
 : ... 
@@ -475,6 +515,12 @@ Date started: 2021-01-TBD; completed: 2021-01-TBD <br/>
 
 == Conclusion and outlook ==
 ... 
+
+
+== Conclusion and outlook ==
+... 
+
+
 
 = Notes and References =
 == Notes ==
