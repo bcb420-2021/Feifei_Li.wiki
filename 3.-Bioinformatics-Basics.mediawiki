@@ -630,7 +630,7 @@ Date started: 2021-02-08; completed: 2021-02-08 <br/>
 
 === Querying GEO === 
 
-* GEO supports Entrez query by NCBI
+* GEO supports [https://github.com/bcb420-2021/Feifei_Li/wiki/3.-Bioinformatics-Basics#entrez Entrez] query by NCBI
 * The GEO BLAST search feature allows <u>a sequence-based search</u> against GEO using either a nucleotide sequence or a GenBank accession number
 
 === GEO DataSet Analysis ===
