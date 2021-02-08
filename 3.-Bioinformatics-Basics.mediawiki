@@ -597,43 +597,118 @@ RPKM/FPKM = ----------
 
 = 3.7 GEO database =
 
-Time estimated: 1 h; taken XXX h;<br/>  
+Time estimated: 1 h; taken 2 h;<br/>  
 Date started: 2021-02-08; completed: 2021-02-08 <br/>
 
 == Objective ==
-: ... 
+: Be familiar with GEO, and ready to find expression datasets and analyze them.
 
 == Progress == 
 
-=== Activity 1 === 
-: ... 
-=== Activity 2 ===
-: ... 
+; Read and summarise the paper ''The Gene Expression Omnibus Database'' by Emily Clough and Tanya Barrett.
 
-= 3.8 Finding Data =
+=== about GEO === 
 
-Time estimated: XXX h; taken XXX h;<br/>  
-Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
+* GEO: The '''G'''ene '''E'''xpression '''O'''mnibus database
+* An international public repository that archives and freely distributes high-throughput gene expression and other functional genomics data sets
 
-== Objective ==
-: ... 
+=== GEO Accession Prefix ===
 
-== Progress == 
+* <code>GSE</code>: Series
+** An original submitter-supplied record that summarizes an experiment
+** links together a group of related Samples and provides a focal point and description of the whole study
+** may also contain tables describing extracted data, summary conclusions, or analyses
+* <code>GSM</code>: Sample
+** describes the conditions under which an individual Sample was handled, the manipulations it underwent, and the abundance measurement of each element derived from it
+* <code>GPL</code>: Platform
+** composed of a summary description of the array or sequencer and, for array-based Platforms, a data table defining the array template
+** may reference many Samples that have been submitted by multiple submitters
+* <code>GDS</code>: DataSet
+** '''Profiles''' are derived from DataSets
+*** A Profile consists of the expression measurements for an individual gene across all Samples in a DataSet
 
-=== Activity 1 === 
-: ... 
-=== Activity 2 ===
-: ... 
+=== Querying GEO === 
 
+* GEO supports Entrez query by NCBI
+* The GEO BLAST search feature allows <u>a sequence-based search</u> against GEO using either a nucleotide sequence or a GenBank accession number
+
+=== GEO DataSet Analysis ===
+
+* The top section of a DataSet record provides information about the study including
+** title
+** study summary
+** organism
+** citation
+** Platform and Series accession numbers upon which the DataSet is based
+
+==== Customizable Data Analysis Tools ====
+
+: Assist with identification of genes of interest within that DataSet
+* Find genes
+** Provides a search box for looking up specific gene names or symbols in this DataSet
+** and an option to identify genes that have been flagged as being differentially expressed according to the specific experimental variables in this study
+* Compare two sets of samples
+** Enables a user to perform a customised Student’s t-test of self-selected Samples to identify differentially expressed genes in this DataSet
+* Cluster heatmaps
+** Presents precalculated and interactive cluster heatmap images that help detect natural groups of coordinately regulated genes
+*** Genes with '''high''' levels of expression are represented in ''pink''
+*** Genes with '''low''' levels of expression are represented in '''green'''
+** Allows for choice of hierarchical and partitional clustering or clustering genes by chromosome position
+* Experiment design and value distribution:
+** Draws boxplots for the expression values for all Samples in a study with corresponding Sample identifiers and Sample subset labels
+*** Provides a visual overview of the data distribution and Sample categories in this DataSet
+
+Results of using these tools lead to '''GEO Profile'''.
+
+=== GEO Profile Analysis ===
+
+Each entry in GEO Profiles displays
+* The name of the gene
+* The title of the DataSet where the data are from
+* additional annotation and information about
+** the organism
+** Platform
+** probe identifier
+* Several links that enable further analysis:
+** ''Profile Neighbors''
+*** Retrieves Profiles with similar patterns of expression within the same DataSet
+**** Calculated by Pearson correlation coefficients between pairs of Profiles
+*** The top 200 results are arbitrarily considered to be Profile Neighbors, which may help identify genes with coordinated regulation
+** ''Chromosome Neighbors''
+*** Retrieves Profiles for up to 20 of the closest-found chromosome neighbors within the same DataSet
+**** helps identify expression data for genes within the same chromosomal region
+** ''Sequence Neighbors''
+*** Retrieves Profiles based on BLAST nucleotide sequence similarity across all DataSets
+**** assists in the identification of genes representing sequence homologs and orthologs
+** ''Homologene neighbors''
+*** Retrieves Profiles that belong to the same HomoloGene group across all DataSets
+*** HomoloGene is an NCBI resource for automated detection of homologs amongst the annotated genes of several completely sequenced eukaryotic genomes
+** ''Find Pathways button''
+*** Maps the Profiles to a frequency weighted list of pathways in NCBI’s BioSystems database
+
+=== GEO2R ===
+
+* A Web-based program that enables the analysis of approximately 90% of GEO Series as soon as they are released
+* Employs the <code>Bioconductor</code> packages <code>GEOQuery</code> and <code>limma</code> in R
+
+==== Workflow ====
+
+# Search GEO DataSets
+# Access the GEO2R tool by clicking the text <code>Analyze with GEO2R</code> on the Series record, which brings the user to the GEO2R page
+# Check the distribution of the Sample values with <code>Value Distribution</code>
+## Before performing an analysis with GEO2R it is important to check the distribution of the values that are to be analyzed
+## These data may not be median-centered indicating that they have <u>not been normalized</u> and thus may not be suitable for cross-comparison
+# Choose the groups of Samples to be analyzed.
+## The groups are created and named by clicking <code>Define groups</code> at the top of the list of Samples and entering a group name
+## The Samples will be highlighted in the group color. More than two groups can be defined for testing across multiple factors
+# Perform the analysis with default parameters by clicking ''Top 250'' on the <code>GEO2R</code> tab
+## The top 250 differentially expressed genes are presented in a new window, ordered by P-value
+## The expression pattern of each gene in the table can be visualized by clicking the row to depict expression profile graphs
+## Default parameters GEO2R can be customized by choosing an alternative method for multiple-testing correction of P-values in the <code>Options</code> tab
+# ''R Script'' tab provides all of the R commands used in that analysis, and this information can be saved and used as a reference for how a set of results were calculated
 
 == Conclusion and outlook ==
-... 
-
-
-== Conclusion and outlook ==
-... 
-
-
+Understood the basic layout and workflow of GEO. Apply this knowledge when finding my dataset for analysis in GEO.
 
 = Notes and References =
 == Notes ==
@@ -650,4 +725,6 @@ Annual Review of Biomedical Data Science 2019 2:1, 139-173
 <br>
 Steipe, B. (2017). Expression Analysis [Slides]. Department of Biochemistry - Department of Molecular Genetics at the University of Toronto. https://bcb420-2021.github.io/Bioinfo_Basics/boris_docs/BIN-EXPR-Analysis.pdf
 <br>
-
+Clough E., Barrett T. (2016) The Gene Expression Omnibus Database. In: Mathé E., Davis S. (eds) Statistical Genomics. Methods in Molecular Biology, vol 1418. Humana Press, New York, NY. https://doi.org/10.1007/978-1-4939-3578-9_5
+<br>
+GEO Overview - GEO - NCBI. (2020, November 16). NCBI. https://www.ncbi.nlm.nih.gov/geo/info/overview.html
