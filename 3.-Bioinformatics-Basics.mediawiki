@@ -468,6 +468,7 @@ Date started: 2021-02-08; completed: 2021-02-08 <br/>
 
 == Progress ==
 
+; Read and summarise the two papers by R. Bumgarner, and K. Van den Berge et al. (see [https://github.com/bcb420-2021/Feifei_Li/wiki/3.-Bioinformatics-Basics#references references])
 
 ==== Microarray ====
 
