@@ -1,10 +1,10 @@
-= 4.1 =
+= 4.1 Select an Expression Dataset =
 
-Time estimated: XXX h; taken XXX h;<br/>  
-Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
+Time estimated: 3 h; taken XXX h;<br/>  
+Date started: 2021-02-08; completed: 2021-02-?? <br/>
 
 == Objective ==
-: ... 
+: Choose a dataset of native, healthy human cells or tissue from GEO database.
 
 == Progress == 
 
