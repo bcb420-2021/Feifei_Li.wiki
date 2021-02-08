@@ -20,3 +20,7 @@ The Wiki page of this repository is dedicated to documenting activities as the c
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/3.-Bioinformatics-Basics#33-bioinformatics-databases Bioinformatics Databases]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/3.-Bioinformatics-Basics#34-the-ncbi-database-and-services The NCBI Database and Services]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/3.-Bioinformatics-Basics#35-data-integration Data Integration]
+## [https://github.com/bcb420-2021/Feifei_Li/wiki/3.-Bioinformatics-Basics#36_Expression_Analysis Expression Analysis]
+## [https://github.com/bcb420-2021/Feifei_Li/wiki/3.-Bioinformatics-Basics#37_GEO_database GEO database]
+# [https://github.com/bcb420-2021/Feifei_Li/wiki/4.-Data-Set-selection-and-Initial-Processing Data Set selection and Initial Processing]
+## []
