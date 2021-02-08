@@ -459,7 +459,7 @@ Redundancy poses a major problem in cross-database querying. Hence recognising i
 
 = 3.6 Expression Analysis =
 
-Time estimated: 1 h; taken 3 h;<br/>
+Time estimated: 1 h; taken 2.5 h;<br/>
 Date started: 2021-02-08; completed: 2021-02-08 <br/>
 
 == Objective ==
@@ -560,21 +560,40 @@ Date started: 2021-02-08; completed: 2021-02-08 <br/>
 
 * Aligned reads are stored in 2 file formats, typically several gigabytes
 ** '''<code>SAM</code>: Sequence Alignment Map'''
-** '''<code>BAM</code>: Binary <code>SAM</code> File''' (compressed)
+** '''<code>BAM</code>: Binary <code>SAM</code> File''' (compressed binary version of a <code>SAM</code> file)
 ** <code>BED</code>: file used to specify regions of interest in a <code>SAM</code>/<code>BAM</code> file
 ** They contain <u>chromosome name, start, end, and other annotations
 *** can be used to define complex subsets of a genome
 
-==== Units ====
+==== Units of Counts ====
 
 After alignment, software converts the mapped reads to counts. Different units are in use:
 
-* '''<code>RPKM</code>'''
-* '''<code>FPKM</code>'''
+* '''<code>RPKM</code>''': <u>Reads per Kilobase</u> of transcript per '''million''' mapped reads
+* '''<code>FPKM</code>''': <u>Fragments per Kilobase</u> of transcript per '''million''' mapped reads
+** incorporates a probabilistic model to reduce reads to transcripts
+*** good for calculating fold-changes of expression levels
+*** '''Robust''', widely accepted
+* In RNA-seq, the relative expression of a transcript is '''proportional to the # of cDNA fragments''' from which they originate
+** The # of fragments is also biased towards larger genes
+** The total # of fragments is related to total library depth
+* Hence, <code>RPKM</code> and <code>FPKM</code> attempt to normalise for gene size and library depth
 
+```
+             C * 10^9
+RPKM/FPKM = ----------
+              N * L
+
+- C := # of mappable reads/fragments for a gene/transcript/exon...
+- N := total # of mappable reads/fragments in the library
+- L := # of bps in the gene/transcript/exon...
+```
 
 == Conclusion and outlook ==
-... 
+* Reviewed the basics of microarray assays and RNA sequencing
+* 2 file formats for storing biological sequences aligned to a reference sequence
+* 2 normalised units of transcript expression
+* Raw counts can feed into many different statistical procedures, accepted by DEseq and edgeR
 
 = 3.7 GEO database =
 
