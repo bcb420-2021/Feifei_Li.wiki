@@ -597,8 +597,8 @@ RPKM/FPKM = ----------
 
 = 3.7 GEO database =
 
-Time estimated: XXX h; taken XXX h;<br/>  
-Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
+Time estimated: 1 h; taken XXX h;<br/>  
+Date started: 2021-02-08; completed: 2021-02-08 <br/>
 
 == Objective ==
 : ... 
@@ -647,5 +647,7 @@ Bumgarner R. (2013). Overview of DNA microarrays: types, applications, and their
 <br>
 Koen Van den Berge, Katharina M. Hembach, Charlotte Soneson, Simone Tiberi, Lieven Clement, Michael I. Love, Rob Patro, Mark D. (2019). RNA Sequencing Data: Hitchhiker's Guide to Expression Analysis. Robinson
 Annual Review of Biomedical Data Science 2019 2:1, 139-173
+<br>
+Steipe, B. (2017). Expression Analysis [Slides]. Department of Biochemistry - Department of Molecular Genetics at the University of Toronto. https://bcb420-2021.github.io/Bioinfo_Basics/boris_docs/BIN-EXPR-Analysis.pdf
 <br>
 
