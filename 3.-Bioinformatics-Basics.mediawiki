@@ -459,28 +459,118 @@ Redundancy poses a major problem in cross-database querying. Hence recognising i
 
 = 3.6 Expression Analysis =
 
-Time estimated: 1 h; taken 1 h;<br/>
-Date started: 2021-02-; completed: 2021-02- <br/>
+Time estimated: 1 h; taken 3 h;<br/>
+Date started: 2021-02-08; completed: 2021-02-08 <br/>
 
 == Objective ==
 
-: Be familiar with microarray and RNAseq methods to estimate mRNA expression levels in the cell, and understand how to read processed data.
+: Review microarray protocols, be familiar with RNAseq methods to estimate mRNA expression levels in the cell, and understand how to read processed data.
 
 == Progress ==
 
-=== Gene Chip Experiment ===
-
-* 
 
 ==== Microarray ====
 
+* Nucleic Acid Array
+** A group of technologies in which specific DNA sequences are either deposited or synthesized in a 2D (sometimes 3D) array on a surface to which the DNA is covalently/noncovalently attached.
+** A DNA array is used to '''probe''' a solution of a mixture of labeled nucleic acids
+*** The hybridization binding of these ''targets'' to the ''probes'' on the array is used to measure the <u>relative concentrations of the nucleic acid species in solution</u>.
+**** The use of microarrays to measure the relative concentrations of nucleic acid sequences in solution is rapidly being supplanted by high‐throughput sequencing methods
 
+* 3 Basic Types of Microarrays
+** Spotted arrays on glass (1996)
+** In-situ‐synthesized arrays
+** Self‐assembled arrays
+
+===== Spotted Arrays =====
+
+* Poly‐lysine‐coated glass microscope slides provided good binding of DNA
+* A robotic spotter was designed to spot multiple glass slide arrays from DNA stored in microtiter dishes (microplates, microwell plates)
+* Allowed fluorescent labeling of the sample
+* Each spot provides an averaged view of the amount of mRNA that is present in the sample
+
+===== In‐Situ Synthesized Arrays =====
+
+* ''Affymetrix array''
+* '''Light‐directed''', spatially addressable chemical synthesis which combined '''photolabile protecting groups''' with photolithography to perform chemical synthesis on a solid substrate
+** Photolabile protecting group ('''PPG'''): a chemical modification to a molecule that can be removed with light
+
+===== Self‐Assembled Arrays =====
+
+* Synthesizing DNA on <u>small polystryrene beads</u>
+* Depositing the beads on the end of '''a fiber‐optic array'''
+** array in which the ends of the fibers were etched to provide <u>a well</u> that is slightly larger than one bead
+* Different types of DNA would be synthesized on different beads
+* Applying a mixture of beads to the fiber‐optic cable would result in a randomly assembled array
+* The beads were optically encoded with different fluorophore combinations to allow one to determine which oligo was in which position on the array
+
+===== Applications =====
+
+* Gene Expression Analysis
+* Transcription Factor (TF) Binding Analysis
+* Genotyping
+* Data Standards and Data Exchange
+
+==== Gene Expression Level Analysis (by microarrays) ====
+
+; Major application of microarrays
+
+* RNA extracted from the cells of interest is isolated
+* Enrich for mRNA
+* Amplify RNA
+* Label RNA
+** Either labeled directly and converted to a labeled cDNA, or converted to a T7 RNA promoter‐tailed cDNA which is further converted to cRNA through the Eberwine amplification process (antisense RNA (aRNA) amplification)
+** Methods for labeling the cDNA/cRNA:
+*** incorporation of fluorescently labeled nucleotides in the cRNA/cDNA synthesis step
+*** incorporation of a biotin‐labeled nucleotide in the cRNA synthesis step (as is done by Affymetrix)
+* The labeled cRNA or cDNA is then hybridized to the microarray
+* The array is washed to remove unbound sample
+* The array is then scanned to measure fluorescence signal at each spot on the array.
 
 ==== RNA sequencing ====
 
+* Extraction and purification of RNA from a sample
+* An enrichment of target RNAs
+** Poly-A capture to select for polyadenylated RNAs
+** Ribosomal depletion to deplete ribosomal and transfer RNAs that are highly abundant in a cell
+* The selected RNAs are then chemically or enzymatically fragmented to molecules of appropriate size (e.g., 300–500 bp for Illumina's TruSeq)
+* Single-stranded target RNAs are reverse-transcribed to cDNA (first-strand)
+* The RNA is then degraded, and the first-strand cDNA is complemented to a double strand
+* Adapter sequences are
+** either ligated to the 3′ and 5′ end of the double-stranded cDNA
+** or used as primers in the reverse transcription reaction
+* The final cDNA library consists of cDNA inserts flanked by an adapter sequence on each end
+* The cDNA library is amplified by PCR using parts of the adapter sequences as primers
+
+===== Applications =====
+
+* Gene expression
+** RNA-seq offers this same capacity but at higher resolution and can include, for example, categorization by splicing
+* Comparison of gene/transcript/exon expression between different tissues, cell types, genotypes, stimulation conditions, time points, disease states, growth conditions, etc.
+
+
 === Converting Reads to Counts ===
 
+* First step, align RNA-seq reads to the genome, and identify the gene from which they originated
+** RNA-seq reads are derived from mRNA after splicing
+** may span large introns
+** requires splice-aware aligners: e.g. TopHat, STAR, MapSplice
+
+==== File Format ====
+
+* Aligned reads are stored in 2 file formats, typically several gigabytes
+** '''<code>SAM</code>: Sequence Alignment Map'''
+** '''<code>BAM</code>: Binary <code>SAM</code> File''' (compressed)
+** <code>BED</code>: file used to specify regions of interest in a <code>SAM</code>/<code>BAM</code> file
+** They contain <u>chromosome name, start, end, and other annotations
+*** can be used to define complex subsets of a genome
+
 ==== Units ====
+
+After alignment, software converts the mapped reads to counts. Different units are in use:
+
+* '''<code>RPKM</code>'''
+* '''<code>FPKM</code>'''
 
 
 == Conclusion and outlook ==
@@ -534,3 +624,9 @@ Steipe, B. (2017). Abstractions [Slides]. Department of Biochemistry - Departmen
 <br>
 Steipe, B. (2017b). Databases [Slides]. Department of Biochemistry - Department of Molecular Genetics at the University of Toronto. https://bcb420-2021.github.io/Bioinfo_Basics/boris_docs/BIN-Databases.pdf
 <br>
+Bumgarner R. (2013). Overview of DNA microarrays: types, applications, and their future. Current protocols in molecular biology, Chapter 22, Unit–22.1.. https://doi.org/10.1002/0471142727.mb2201s101
+<br>
+Koen Van den Berge, Katharina M. Hembach, Charlotte Soneson, Simone Tiberi, Lieven Clement, Michael I. Love, Rob Patro, Mark D. (2019). RNA Sequencing Data: Hitchhiker's Guide to Expression Analysis. Robinson
+Annual Review of Biomedical Data Science 2019 2:1, 139-173
+<br>
+
