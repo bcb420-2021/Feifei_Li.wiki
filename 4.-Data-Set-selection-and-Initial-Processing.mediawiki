@@ -9,7 +9,22 @@ Date started: 2021-02-08; completed: 2021-02-?? <br/>
 == Progress == 
 
 === Activity 1 === 
-: ... 
+
+```r
+# Update Bioconductor
+if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+BiocManager::install()
+
+# Install GEOmetadb
+if (!requireNamespace("GEOmetadb", quietly = TRUE))
+    BiocManager::install("GEOmetadb")
+
+# Download GEO meta database
+if(!file.exists('GEOmetadb.sqlite'))
+    getSQLiteFile()
+```
+
 === Activity 2 ===
 : ... 
 
