@@ -20,9 +20,9 @@ BiocManager::install()
 if (!requireNamespace("GEOmetadb", quietly = TRUE))
     BiocManager::install("GEOmetadb")
 
-# Download GEO meta database
+# Download GEOmeta database
 if(!file.exists('GEOmetadb.sqlite'))
-    getSQLiteFile()
+    GEOmetadb::getSQLiteFile()
 ```
 
 === Activity 2 ===
