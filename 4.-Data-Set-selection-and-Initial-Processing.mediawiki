@@ -16,16 +16,24 @@ if (!requireNamespace("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
 BiocManager::install()
 
-# Install GEOmetadb
+# Install GEOmetadb package
 if (!requireNamespace("GEOmetadb", quietly = TRUE))
     BiocManager::install("GEOmetadb")
+
+# SQLite database engine in R and provides an interface compliant with the DBI package
+if (!requireNamespace("SQLite", quietly = TRUE))
+    install.packages("SQLite")
+
+# Database interface for communication between R and db
+if (!requireNamespace("DBI", quietly = TRUE))
+    install.packages("DBI")
 
 # Download GEOmeta database
 if(!file.exists('GEOmetadb.sqlite'))
     GEOmetadb::getSQLiteFile()
 
 # Establish connection to GEOmetadb.sqlite
-con <- dbConnect(SQLite(), "GEOmetadb.sqlite")
+con <- DBI::dbConnect(SQLite(), "GEOmetadb.sqlite")
 
 # Get dataset by GSE accession
 sfiles = getGEOSuppFiles(<GSE>)
