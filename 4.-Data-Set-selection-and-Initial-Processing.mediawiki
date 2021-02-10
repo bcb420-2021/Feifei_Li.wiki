@@ -23,6 +23,15 @@ if (!requireNamespace("GEOmetadb", quietly = TRUE))
 # Download GEOmeta database
 if(!file.exists('GEOmetadb.sqlite'))
     GEOmetadb::getSQLiteFile()
+
+# Establish connection to GEOmetadb.sqlite
+con <- dbConnect(SQLite(), "GEOmetadb.sqlite")
+
+# Get dataset by GSE accession
+sfiles = getGEOSuppFiles(<GSE>)
+fnames = rownames(sfiles)
+
+# fileb2 = read.delim(fnames[1],header=TRUE)head(b2)
 ```
 
 === Activity 2 ===
