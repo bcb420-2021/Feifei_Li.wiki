@@ -41,12 +41,13 @@ Time estimated: 2 h; taken XXX h;<br/>
 Date started: 2021-02-17; completed: 2021-02-?? <br/>
 
 == Objective ==
-: 
+: Obtain the dataset for experimemt GSE152641 in R via <code>GEOmetadb</code>, which retrieves the whole GEO database...
 
 == Progress == 
 
-=== Activity 1 === 
+=== Required Packages === 
 
+<code>GEOmetadb</code> is required to download the SQL database of GEO data, and <code>DBI</code> is required to query the database:
 ```r
 # Update Bioconductor
 if (!requireNamespace("BiocManager", quietly = TRUE))
@@ -60,7 +61,11 @@ if (!requireNamespace("GEOmetadb", quietly = TRUE))
 # Database interface for communication between R and db
 if (!requireNamespace("DBI", quietly = TRUE))
     install.packages("DBI")
+```
 
+=== Obtain Dataset ===
+
+```r
 # Download GEOmeta database
 if(!file.exists('GEOmetadb.sqlite'))
     GEOmetadb::getSQLiteFile()
@@ -74,9 +79,6 @@ fnames = rownames(sfiles)
 
 # fileb2 = read.delim(fnames[1],header=TRUE)head(b2)
 ```
-
-=== Activity 2 ===
-: ... 
 
 
 == Conclusion and outlook ==
