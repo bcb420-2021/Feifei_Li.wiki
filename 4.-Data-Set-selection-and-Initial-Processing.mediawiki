@@ -65,13 +65,15 @@ if (!requireNamespace("DBI", quietly = TRUE))
 
 === Obtain Dataset ===
 
+To keep things organised, we put our code and data in separate directories.
+So we download the GEO sqlite database to <code>data</code> directory: 
 ```r
 # Download GEOmeta database
-if(!file.exists('GEOmetadb.sqlite'))
-    GEOmetadb::getSQLiteFile()
+if(!file.exists("../data/GEOmetadb.sqlite"))
+    GEOmetadb::getSQLiteFile(destdir = "../data")
 
 # Establish connection to GEOmetadb.sqlite
-con <- DBI::dbConnect(SQLite(), "GEOmetadb.sqlite")
+con <- DBI::dbConnect(SQLite(), "../data/GEOmetadb.sqlite")
 
 # Get dataset by GSE accession
 sfiles = getGEOSuppFiles(<GSE>)
