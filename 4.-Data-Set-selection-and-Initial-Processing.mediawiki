@@ -1,6 +1,6 @@
 = 4.1 Select an Expression Dataset =
 
-Time estimated: 3 h; taken 8 h;<br/>  
+Time estimated: 3 h; taken 8 h (including time going through lecture materials);<br/>  
 Date started: 2021-02-08; completed: 2021-02-13 <br/>
 
 == Objective ==
