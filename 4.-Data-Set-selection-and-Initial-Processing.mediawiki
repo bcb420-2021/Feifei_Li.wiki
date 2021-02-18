@@ -35,7 +35,7 @@ Since I'm interested in studies related to COVID, and their datasets must be hum
 * This time we are just interested in bulk RNA-seq data. Single-cell RNA sequencing has a quite different workflow, and hence different analysis approaches.
 * TODO: Carefully read the paper on this experiment and explore the data.
 
-= 4.2 Getting the Expression Dataset =
+= 4.2 Getting the Dataset =
 
 Time estimated: 2 h; taken XXX h;<br/>  
 Date started: 2021-02-17; completed: 2021-02-?? <br/>
