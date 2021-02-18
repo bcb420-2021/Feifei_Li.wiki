@@ -1,10 +1,48 @@
 = 4.1 Select an Expression Dataset =
 
-Time estimated: 3 h; taken XXX h;<br/>  
-Date started: 2021-02-08; completed: 2021-02-?? <br/>
+Time estimated: 3 h; taken 8 h;<br/>  
+Date started: 2021-02-08; completed: 2021-02-13 <br/>
 
 == Objective ==
 : Choose a dataset of native, healthy human cells or tissue from GEO database.
+
+== Progress == 
+
+=== Find a RNA-seq Dataset on GEO ===
+
+Since I'm interested in studies related to COVID, and their datasets must be human RNA sequences, I restricted my search as follows
+```
+((("Severe acute respiratory syndrome coronavirus 2"[Organism] OR covid-19[All Fields]) OR ("Severe acute respiratory syndrome coronavirus 2"[Organism] OR SARS-COV-2[All Fields])) AND gse[entry type]) AND "Homo sapiens"[porgn] AND "Expression profiling by high throughput sequencing"[Filter]
+```
+
+=== Choosing Experiments of interest ===
+
+==== First Choice (02-09-2021) ====
+
+* [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153931 GSE153931]: Severely ill COVID-19 patients display impaired exhaustion features in SARS-CoV-2-reactive CD8+ T cells
+* This experiment interests me because it compared the CD8+ T cell activities in healthy human bodies and in COVID-19 patients at the transcriptomic level.
+* Rejected because this experiment used Single-cell RNA-seq data, which for now we do not have the corresponding tool to analyse.
+* We want a dataset of bulk RNA-seq. 
+
+==== Second Choice (02-14-2021) ====
+
+* 
+
+=== Activity 2 ===
+: ... 
+
+
+== Conclusion and outlook ==
+... 
+
+
+= 4.2 Getting the Expression Dataset =
+
+Time estimated: 2 h; taken XXX h;<br/>  
+Date started: 2021-02-17; completed: 2021-02-?? <br/>
+
+== Objective ==
+: 
 
 == Progress == 
 
@@ -44,3 +82,10 @@ fnames = rownames(sfiles)
 
 == Conclusion and outlook ==
 ... 
+
+
+= Notes and References =
+== Notes ==
+<references group="footnotes" /> 
+== References == 
+<references /> 
