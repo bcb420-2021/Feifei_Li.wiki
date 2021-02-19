@@ -94,7 +94,7 @@ Then <code>candidate_dataset</code> contains the experiments we want to look int
  [4] "Spectrum of Viral Load and Host Response Seen in Autopsies of SARS-CoV-2 Infected Lungs"                                                                                        
  [5] "RNA-Seq of Human iPSC-cardiomyocytes infected with SARS-CoV-2"                                                                                                                  
  [6] "In vivo antiviral host response to SARS-CoV-2 by viral load, sex, and age"                                                                                                      
- '''[7] "Severely ill COVID-19 patients display a defective exhaustion program in SARS-CoV-2 reactive CD8+ T cells"'''
+ [7] "Severely ill COVID-19 patients display a defective exhaustion program in SARS-CoV-2 reactive CD8+ T cells"
  [8] "Primary Human Airway Epithelial Cultures infected with SARS-CoV-2"                                                                                                              
  [9] "In vivo antiviral host response to SARS-CoV-2 by viral load, sex, and age [dataset II]"                                                                                         
 [10] "In vivo antiviral host response to SARS-CoV-2 by viral load, sex, and age [dataset III]"                                                                                        
@@ -114,7 +114,7 @@ Then <code>candidate_dataset</code> contains the experiments we want to look int
 [24] "Functional interrogation of a SARS-CoV-2 host protein interactome identifies unique and shared coronavirus host factors"                                                        
 [25] "Metabolic reprogramming and epigenetic changes of vital organs in SARS-CoV-2 induced systemic toxicity"                                                                         
 [26] "Infection of human Nasal Epithelial Cells with SARS-CoV-2 and a 382-nt deletion isolate lacking ORF8 reveals similar viral kinetics and host transcriptional profiles"          
-'''[27] "Transcriptomic Similarities and Differences in Host Response between SARS-CoV-2 and Other Viral Infection"'''
+[27] "Transcriptomic Similarities and Differences in Host Response between SARS-CoV-2 and Other Viral Infection"
 [28] "Bulk RNA sequencing of SARS-CoV-2 infected alveolar type I- and type II like cells"                                                                                             
 [29] "Identification of Drugs Blocking SARS-CoV-2 Infection using Human Pluripotent Stem Cell-derived Colonic Organoids"                                                              
 [30] "Response to SARS-CoV-2 infection in cornea, limbus and sclera from human donors"                                                                                                
