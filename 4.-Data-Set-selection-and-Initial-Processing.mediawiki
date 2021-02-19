@@ -6,16 +6,124 @@ Date started: 2021-02-08; completed: 2021-02-13 <br/>
 == Objective ==
 : Choose a dataset of native, healthy human cells or tissue from GEO database.
 
-== Progress == 
+== Progress ==
+
+=== Required Packages === 
+
+<code>GEOmetadb</code> is required to download the SQL database of GEO data, and <code>DBI</code> is required to query the database:
+```r
+# Update Bioconductor
+if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+BiocManager::install()
+
+# Install GEOmetadb package
+if (!requireNamespace("GEOmetadb", quietly = TRUE))
+    BiocManager::install("GEOmetadb")
+
+# Database interface for communication between R and db
+if (!requireNamespace("DBI", quietly = TRUE))
+    install.packages("DBI")
+```
+
+=== GEO database in SQLite ===
+
+To keep things organised, we put our code and data in separate directories.
+So we download the GEO sqlite database to <code>data</code> directory: 
+```r
+# Download GEOmeta database
+if(!file.exists("../data/GEOmetadb.sqlite"))
+    GEOmetadb::getSQLiteFile(destdir = "../data")
+
+# Establish connection to GEOmetadb.sqlite
+con <- DBI::dbConnect(SQLite(), "../data/GEOmetadb.sqlite")
+```
 
 === Find a RNA-seq Dataset on GEO ===
 
-Since I'm interested in studies related to COVID, and their datasets must be human RNA sequences, I restricted my search as follows
+Since I'm interested in studies related to COVID, and their datasets must be human RNA sequences, I queried the database as follows as follows
+```r
+query <- paste(
+    "SELECT DISTINCT",
+    "gse.title,",
+    "gse.gse,",
+    "gpl.title AS platform,", # avoid the same column name as gse.title
+    "gse.submission_date,",
+    "gse.supplementary_file",
+    "FROM",
+    "gse JOIN gse_gpl ON gse_gpl.gse=gse.gse",
+    "JOIN gpl ON gse_gpl.gpl=gpl.gpl",
+    "WHERE",
+    "gse.submission_date > '2015-01-01' AND",
+    "gse.title LIKE '%SARS-CoV-2%' AND ",
+    "gpl.organism LIKE '%Homo sapiens%' AND",
+    "gpl.technology LIKE '%high-throughput seq%' ",
+    sep = " ")
+
+GEOresult <- DBI::dbGetQuery(conn = con, statement = query)
 ```
-((("Severe acute respiratory syndrome coronavirus 2"[Organism] OR covid-19[All Fields]) OR ("Severe acute respiratory syndrome coronavirus 2"[Organism] OR SARS-COV-2[All Fields])) AND gse[entry type]) AND "Homo sapiens"[porgn] AND "Expression profiling by high throughput sequencing"[Filter]
-```
+where <code>GEOresult</code> contains experiments that meet these criteria and were performed on high-throughput sequencing platforms.
 
 === Choosing Experiments of interest ===
+
+We want to filter experiments that have count data:
+```r
+hasCounts_files <- GEOresult$supplementary_file[
+    grep(
+        GEOresult$supplementary_file,
+        pattern = "count",
+        ignore.case = TRUE
+        )
+    ]
+
+hasCounts_gse <- unlist(
+    regmatches(counts_files,
+               regexec("GSE[0-9]{4,}[^/]", counts_files)
+    )
+)
+
+SELECT_ROWS <- GEOresult$gse %in% hasCounts_gse
+candidate_dataset <- GEOresult[SELECT_ROWS, ]
+```
+Then <code>candidate_dataset</code> contains the experiments we want to look into:
+```
+> candidate_dataset$title
+ [1] "Transcriptional response of human lung epithelial cells to SARS-CoV-2 infection"                                                                                                
+ [2] "SARS-CoV-2 receptor ACE2 is an interferon-stimulated gene in human airway epithelial cells and is detected in specific cell subsets across tissues"                             
+ [3] "SARS-CoV-2 receptor ACE2 is an interferon-stimulated gene in human airway epithelial cells and is detected in specific cell subsets across tissues"                             
+ [4] "Spectrum of Viral Load and Host Response Seen in Autopsies of SARS-CoV-2 Infected Lungs"                                                                                        
+ [5] "RNA-Seq of Human iPSC-cardiomyocytes infected with SARS-CoV-2"                                                                                                                  
+ [6] "In vivo antiviral host response to SARS-CoV-2 by viral load, sex, and age"                                                                                                      
+ [7] "Severely ill COVID-19 patients display a defective exhaustion program in SARS-CoV-2 reactive CD8+ T cells"                                                                      
+ [8] "Primary Human Airway Epithelial Cultures infected with SARS-CoV-2"                                                                                                              
+ [9] "In vivo antiviral host response to SARS-CoV-2 by viral load, sex, and age [dataset II]"                                                                                         
+[10] "In vivo antiviral host response to SARS-CoV-2 by viral load, sex, and age [dataset III]"                                                                                        
+[11] "Upper airway gene expression differentiates COVID-19 from other acute respiratory illnesses and reveals suppression of innate immune responses by SARS-CoV-2"                   
+[12] "Acute SARS-CoV-2 Infection in a Universal In Vivo Model for Potential Human Pandemic Coronaviruses is Cytopathic and Elicits a Robust and Sustained Host Innate Immune Response"
+[13] "Human Pluripotent Stem Cell-Derived Neural Cells and Brain Organoids Reveal SARS-CoV-2 Neurotropism Predominates in Choroid Plexus Epithelium"                                  
+[14] "Expression of SARS-CoV-2 receptor ACE2 and coincident host response signature varies by asthma inflammatory phenotype"                                                          
+[15] "SARS-CoV-2 infected cells present HLA-I peptides from canonical and out-of-frame ORFs"                                                                                          
+[16] "SARS-CoV-2 infected cells present HLA-I peptides from canonical and out-of-frame ORFs"                                                                                          
+[17] "Cardiomyocytes Infected by SARS-CoV-2 Recruit Cardiotoxic Macrophages [bulk RNA-seq dataset)"                                                                                   
+[18] "Cardiomyocytes Infected by SARS-CoV-2 Recruit Cardiotoxic Macrophages [bulk RNA-seq dataset)"                                                                                   
+[19] "Identification of required host factors for SARS-CoV-2 infection in human cells [RNA-seq]"                                                                                      
+[20] "SARS-CoV-2 infection of primary human lung epithelium for COVID-19 modeling and drug discovery"                                                                                 
+[21] "Temporal and Spatial Heterogeneity of Host Response to SARS-CoV-2 Pulmonary Infection [gene expression]"                                                                        
+[22] "Single Nucleus RNA-Seq Multiomic Profiling Reveals Age-Dynamic Regulation of Host Genes Associated with SARS-CoV-2 Infection [scRNA-Seq]"                                       
+[23] "Genome-scale identification of SARS-CoV-2 and pan-coronavirus host factor networks"                                                                                             
+[24] "Functional interrogation of a SARS-CoV-2 host protein interactome identifies unique and shared coronavirus host factors"                                                        
+[25] "Metabolic reprogramming and epigenetic changes of vital organs in SARS-CoV-2 induced systemic toxicity"                                                                         
+[26] "Infection of human Nasal Epithelial Cells with SARS-CoV-2 and a 382-nt deletion isolate lacking ORF8 reveals similar viral kinetics and host transcriptional profiles"          
+[27] "Transcriptomic Similarities and Differences in Host Response between SARS-CoV-2 and Other Viral Infection"                                                                      
+[28] "Bulk RNA sequencing of SARS-CoV-2 infected alveolar type I- and type II like cells"                                                                                             
+[29] "Identification of Drugs Blocking SARS-CoV-2 Infection using Human Pluripotent Stem Cell-derived Colonic Organoids"                                                              
+[30] "Response to SARS-CoV-2 infection in cornea, limbus and sclera from human donors"                                                                                                
+[31] "Dysregulated transcriptional responses to SARS-CoV-2 in the periphery support novel diagnostic approaches"                                                                      
+[32] "A Multiplexed, Next-Generation Sequencing Platform for High-Throughput Detection of SARS-CoV-2 [PoC cohort]"                                                                    
+[33] "A Multiplexed, Next-Generation Sequencing Platform for High-Throughput Detection of SARS-CoV-2 [test cohort]"                                                                   
+[34] "A Multiplexed, Next-Generation Sequencing Platform for High-Throughput Detection of SARS-CoV-2 [pilot cohort]"                                                                  
+[35] "A Multiplexed, Next-Generation Sequencing Platform for High-Throughput Detection of SARS-CoV-2 [extended cohort]"     
+```
 
 ==== First Choice (02-09-2021) ====
 
@@ -47,34 +155,10 @@ Date started: 2021-02-17; completed: 2021-02-?? <br/>
 
 === Required Packages === 
 
-<code>GEOmetadb</code> is required to download the SQL database of GEO data, and <code>DBI</code> is required to query the database:
-```r
-# Update Bioconductor
-if (!requireNamespace("BiocManager", quietly = TRUE))
-    install.packages("BiocManager")
-BiocManager::install()
-
-# Install GEOmetadb package
-if (!requireNamespace("GEOmetadb", quietly = TRUE))
-    BiocManager::install("GEOmetadb")
-
-# Database interface for communication between R and db
-if (!requireNamespace("DBI", quietly = TRUE))
-    install.packages("DBI")
-```
 
 === Obtain Dataset ===
 
-To keep things organised, we put our code and data in separate directories.
-So we download the GEO sqlite database to <code>data</code> directory: 
 ```r
-# Download GEOmeta database
-if(!file.exists("../data/GEOmetadb.sqlite"))
-    GEOmetadb::getSQLiteFile(destdir = "../data")
-
-# Establish connection to GEOmetadb.sqlite
-con <- DBI::dbConnect(SQLite(), "../data/GEOmetadb.sqlite")
-
 # Get dataset by GSE accession
 sfiles = getGEOSuppFiles(<GSE>)
 fnames = rownames(sfiles)
