@@ -86,7 +86,7 @@ SELECT_ROWS <- GEOresult$gse %in% hasCounts_gse
 candidate_dataset <- GEOresult[SELECT_ROWS, ]
 ```
 Then <code>candidate_dataset</code> contains the experiments we want to look into:
-```
+<pre>
 > candidate_dataset$title
  [1] "Transcriptional response of human lung epithelial cells to SARS-CoV-2 infection"                                                                                                
  [2] "SARS-CoV-2 receptor ACE2 is an interferon-stimulated gene in human airway epithelial cells and is detected in specific cell subsets across tissues"                             
@@ -123,7 +123,7 @@ Then <code>candidate_dataset</code> contains the experiments we want to look int
 [33] "A Multiplexed, Next-Generation Sequencing Platform for High-Throughput Detection of SARS-CoV-2 [test cohort]"                                                                   
 [34] "A Multiplexed, Next-Generation Sequencing Platform for High-Throughput Detection of SARS-CoV-2 [pilot cohort]"                                                                  
 [35] "A Multiplexed, Next-Generation Sequencing Platform for High-Throughput Detection of SARS-CoV-2 [extended cohort]"     
-```
+</pre>
 Choose an experiment from the list above.
 
 ==== First Choice (02-09-2021) ====
