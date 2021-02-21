@@ -247,7 +247,7 @@ Date started: 2021-02-19; completed: 2021-02-?? <br/>
 ... 
 
 
-= 4.3 Cleaning Data =
+= 4.4 Cleaning Data =
 
 Time estimated: XXX h; taken XXX h;<br/>  
 Date started: 2021-02-20; completed: 2021-MM-DD <br/>
@@ -267,7 +267,7 @@ Date started: 2021-02-20; completed: 2021-MM-DD <br/>
 ... 
 
 
-= 4.4 Normalisation =
+= 4.5 Normalisation =
 
 Time estimated: XXX h; taken XXX h;<br/>  
 Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
