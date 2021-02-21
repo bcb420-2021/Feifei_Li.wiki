@@ -247,6 +247,46 @@ Date started: 2021-02-19; completed: 2021-02-?? <br/>
 ... 
 
 
+= 4.3 Cleaning Data =
+
+Time estimated: XXX h; taken XXX h;<br/>  
+Date started: 2021-02-20; completed: 2021-MM-DD <br/>
+
+== Objective ==
+: ... 
+
+== Progress == 
+
+=== Activity 1 === 
+: ... 
+=== Activity 2 ===
+: ... 
+
+
+== Conclusion and outlook ==
+... 
+
+
+= 4.4 Normalisation =
+
+Time estimated: XXX h; taken XXX h;<br/>  
+Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
+
+== Objective ==
+: ... 
+
+== Progress == 
+
+=== Activity 1 === 
+: ... 
+=== Activity 2 ===
+: ... 
+
+
+== Conclusion and outlook ==
+... 
+
+
 = Notes and References =
 == Notes ==
 <references group="footnotes" /> 
