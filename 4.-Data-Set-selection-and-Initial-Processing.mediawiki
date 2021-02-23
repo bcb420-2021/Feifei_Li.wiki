@@ -329,35 +329,61 @@ Time estimated: 2 h; taken 2 h;<br/>
 Date started: 2021-02-21; completed: 2021-02-21 <br/>
 
 == Objective ==
-: Examine data and remove potential outliers
+: Examine data and remove potential outliers.
 
 == Progress == 
 
-=== Activity 1 === 
-: ... 
-=== Activity 2 ===
-: ... 
+=== Handle Duplicates ===
 
+Manually check the 7 genes that have duplicates.
+
+=== CPM ===
+Convert the raw counts to counts per million.
+
+=== Examine diistributions of data === 
+Examine the distribution for gene expression levels by boxplot
+and density plot on a log scale.
+
+=== Remove outliers ===
+
+Remove outliers according to the edgeR protocol.
 
 == Conclusion and outlook ==
-... 
+
 
 
 = 4.5 Normalisation =
 
 Time estimated: XXX h; taken XXX h;<br/>  
-Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
+Date started: 2021-02-21; completed: 2021-MM-DD <br/>
 
 == Objective ==
-: ... 
+: Apply TMM normalisation
 
 == Progress == 
 
-=== Activity 1 === 
+=== Normalise Data === 
 : ... 
-=== Activity 2 ===
+=== Compare normalised data with pre-normalised data ===
 : ... 
 
+== Conclusion and outlook ==
+... 
+
+= 4.6 Finalising data =
+
+Time estimated: XXX h; taken XXX h;<br/>  
+Date started: 2021-02-22; completed: 2021-02-23 <br/>
+
+== Objective ==
+: Make sure every gene is uniquely labeled with HUGO symbols/gene names.
+
+== Progress == 
+
+===  === 
+: ... 
+===  ===
+: ... 
 
 == Conclusion and outlook ==
 ... 
