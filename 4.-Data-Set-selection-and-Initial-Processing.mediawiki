@@ -146,30 +146,43 @@ Choose an experiment from the list above.
 
 = 4.2 Getting the Dataset =
 
-Time estimated: 2 h; taken XXX h;<br/>  
-Date started: 2021-02-17; completed: 2021-02-?? <br/>
+Time estimated: 2 h; taken 1 h;<br/>  
+Date started: 2021-02-17; completed: 2021-02-18 <br/>
 
 == Objective ==
-: Obtain the dataset for experimemt GSE152641 in R via <code>GEOmetadb</code>, which retrieves the whole GEO database...
+: Obtain the dataset for experimemt GSE152641 in R via <code>GEOquery</code>.
 
 == Progress == 
 
 === Required Packages === 
 
+This step is completed by using GEO query 
+```r
+if (!requireNamespace("GEOquery", quietly = TRUE))
+    BiocManager::install("GEOquery", ask = FALSE)
+```
 
 === Obtain Dataset ===
 
 ```r
-# Get dataset by GSE accession
-sfiles = getGEOSuppFiles(<GSE>)
-fnames = rownames(sfiles)
-
-# fileb2 = read.delim(fnames[1],header=TRUE)head(b2)
+series <- "GSE152641"
+fname <- GEOquery::getGEOSuppFiles(GEO = series,
+                                   fetch_files = FALSE,
+                                   makeDirectory = FALSE)$fname
 ```
-
+To prevent from downloading the data file every time compiling the notebook:
+```r
+if (!file.exists(file.path(getwd(), "data", fname))) {
+    GEOquery::getGEOSuppFiles(GEO = series, baseDir = "./data", makeDirectory = FALSE)
+}
+```
+We store data files in a seperate directory.
 
 == Conclusion and outlook ==
-... 
+Gene labels in this file are NCBI Entrez ID's.
+It took me a while to figure this out
+because the authors didn't label
+which identifier they were using as the column name.
 
 
 = 4.3 Mapping HUGO Symbols =
