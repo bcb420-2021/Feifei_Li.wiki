@@ -187,13 +187,30 @@ which identifier they were using as the column name.
 
 = 4.3 Mapping HUGO Symbols =
 
-Time estimated: 2 h; taken XXX h;<br/>  
-Date started: 2021-02-19; completed: 2021-02-?? <br/>
+Time estimated: 2 h; taken 8 h;<br/>  
+Date started: 2021-02-19; completed: 2021-02-20 <br/>
 
 == Objective ==
-: ...
+: Map the genes in the dataset to as many HUGO symbols as possible.
 
 == Progress == 
+
+=== Mapping by biomaRt ===
+
+Used <code>hsapiens_gene_ensembl</code> dataset for <code>mart</code>
+to map from <code>entrezgene_id</code> to <code>hgnc_symbol</code>:
+```r
+mart <- biomaRt::useMart("ensembl",
+                         dataset = "hsapiens_gene_ensembl")
+entrez_to_hugo_biomaRt <- biomaRt::getBM(
+    mart = mart,
+    attributes = c("entrezgene_id", "hgnc_symbol"),  # Entrez ID to HUGO symbol
+    filters = "entrezgene_id",          # filter by the Entrez ID's in the data
+    values = gene_counts$entrezgene_id
+    )
+```
+***Result***:
+: 277 Entrez ID's unmappped.
 
 === Mappping by BridgeDbR ===
 
@@ -232,6 +249,13 @@ if (length(entrez_to_hugo_bridgeDb$mapping) !=
 
 This mapping is worse than biomaRt:
 it fails to map 584 genes.
+
+=== Mapping by org.Hs.eg.db ===
+
+Use annotate and org.Hs.eg.db from bioconductor.
+The result varies for different versions of bioconductor,
+and the result contains non-HUGO symbol,
+but it still has a mapping of higher coverage.
 
 === Manual Check === 
 
@@ -295,16 +319,17 @@ it fails to map 584 genes.
 |}
 
 == Conclusion and outlook ==
-... 
+* BridgeDb is not the first choice when it comes to identifier mapping...
+* Each mapping by different package has different level of inaccuracy...try to combine the results of their mapping
 
 
 = 4.4 Cleaning Data =
 
-Time estimated: XXX h; taken XXX h;<br/>  
-Date started: 2021-02-20; completed: 2021-MM-DD <br/>
+Time estimated: 2 h; taken 2 h;<br/>  
+Date started: 2021-02-21; completed: 2021-02-21 <br/>
 
 == Objective ==
-: ... 
+: Examine data and remove potential outliers
 
 == Progress == 
 
