@@ -322,7 +322,7 @@ Remove outliers according to the edgeR protocol:
 
 = 4.5 Normalisation =
 
-Time estimated: 3 h; taken 8 h;<br/>  
+Time estimated: 3 h; taken 1 h;<br/>  
 Date started: 2021-02-21; completed: 2021-02-22 <br/>
 
 == Objective ==
@@ -333,10 +333,10 @@ Date started: 2021-02-21; completed: 2021-02-22 <br/>
 === Normalise Data === 
 : Appply TMM normalisation by edgeR
 === Compare normalised data against pre-normalised data ===
-: ... 
+: Create side-by-side boxpplots and density plots to compare the distributions for gene expressions before and after normalisation
 
 == Conclusion and outlook ==
-... 
+Gene expression values after normalisation present distributions with less variations. 
 
 = 4.6 Explatory Analysis =
 
@@ -348,13 +348,19 @@ Date started: 2021-02-22; completed: 2021-02-23 <br/>
 
 == Progress == 
 
-=== MSD Plot === 
-: ... 
+=== MDS Plot === 
+: Plot the multidimensional scaling plot to view distances between genes in fold changes.
+
 === BCV Plot ===
-: ... 
+* Create a <code>model.matrix</code> object to get a regression model using the sample groups as targets
+* Plot the BCV plot
 
 == Conclusion and outlook ==
-... 
+* Clusters are present in the MDS plot.
+* The distance between the two sample group appear near each other.
+* Genes with 0 BCV are present in the BCV plot.
+** This means these genes are not showing any evidence of differences between the samples.
+* An increasing trend of BCV is present.
 
 = 4.7 Finalising data =
 
