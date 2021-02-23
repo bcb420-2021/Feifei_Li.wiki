@@ -172,7 +172,7 @@ fnames = rownames(sfiles)
 ... 
 
 
-= 4.3 Mapping  HUGO Symbols =
+= 4.3 Mapping HUGO Symbols =
 
 Time estimated: 2 h; taken XXX h;<br/>  
 Date started: 2021-02-19; completed: 2021-02-?? <br/>
@@ -181,6 +181,44 @@ Date started: 2021-02-19; completed: 2021-02-?? <br/>
 : ...
 
 == Progress == 
+
+=== Mappping by BridgeDbR ===
+
+```r
+if (!requireNamespace("BridgeDbR", quietly = TRUE))
+    BiocManager::install("BridgeDbR", ask = FALSE)
+
+BridgeDb_location <- file.path(getwd(), "data",
+                               BridgeDbR::getBridgeNames(
+                                   BridgeDbR::getOrganismCode("Homo sapiens")
+                                   )
+                               )
+
+if (!file.exists(BridgeDb_location)) {
+    BridgeDb_location <- BridgeDbR::getDatabase("Homo sapiens", location = file.path(getwd(), "data"))
+}
+mapper <- BridgeDbR::loadDatabase(BridgeDb_location)
+input <- data.frame(
+    source = rep(
+        BridgeDbR::getSystemCode("Entrez Gene"),
+        length(gene_counts$entrezgene_id)
+    ),
+    identifier = gene_counts$entrezgene_id
+)
+
+entrez_to_hugo_bridgeDb <- BridgeDbR::maps(mapper, input, BridgeDbR::getSystemCode("HGNC"))
+
+# show how many gene id's unmapped
+if (length(entrez_to_hugo_bridgeDb$mapping) !=
+    length(unique(gene_counts$entrezgene_id))) {
+    sprintf("%i genes not mapped.",
+            length(unique(gene_counts$entrezgene_id)) -
+                length(entrez_to_hugo_bridgeDb$mapping))
+}
+```
+
+This mapping is worse than biomaRt:
+it fails to map 584 genes.
 
 === Manual Check === 
 
