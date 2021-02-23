@@ -346,10 +346,12 @@ and density plot on a log scale.
 
 === Remove outliers ===
 
-Remove outliers according to the edgeR protocol.
+Remove outliers according to the edgeR protocol:
+**In edgeR, it is recommended to remove features without at least 1 read per million in n of the samples, where n is the size of the smallest group of replicates.**
+(Anders et al. 2013)
 
 == Conclusion and outlook ==
-
+ were removed from the dataset, resulting in a coverage of 70.5%.
 
 
 = 4.5 Normalisation =
@@ -364,16 +366,34 @@ Date started: 2021-02-21; completed: 2021-MM-DD <br/>
 
 === Normalise Data === 
 : ... 
-=== Compare normalised data with pre-normalised data ===
+=== Compare normalised data against pre-normalised data ===
 : ... 
 
 == Conclusion and outlook ==
 ... 
 
-= 4.6 Finalising data =
+= 4.6 Explatory Analysis =
 
-Time estimated: XXX h; taken XXX h;<br/>  
+Time estimated: 2 h; taken 4 h;<br/>  
 Date started: 2021-02-22; completed: 2021-02-23 <br/>
+
+== Objective ==
+: Analyse the normalised data using the BCV plot and the MSD plot.
+
+== Progress == 
+
+=== MSD Plot === 
+: ... 
+=== BCV Plot ===
+: ... 
+
+== Conclusion and outlook ==
+... 
+
+= 4.7 Finalising data =
+
+Time estimated: 1 h; taken 2 h;<br/>  
+Date started: 2021-02-23; completed: 2021-02-23 <br/>
 
 == Objective ==
 : Make sure every gene is uniquely labeled with HUGO symbols/gene names.
