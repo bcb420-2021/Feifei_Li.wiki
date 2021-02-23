@@ -6,6 +6,9 @@ Majoring in Statistics <br>
 
 The Wiki page of this repository is dedicated to documenting activities as the course progresses. <br>
 
+== R Notebook Entry ==
+* [Data set selection and initial Processing](https://github.com/bcb420-2021/Feifei_Li/blob/main/data_processing.nb.html)
+
 == BCB420 Journal entries ==
 # [https://github.com/bcb420-2021/Feifei_Li/wiki/1.-General-Course-Prep General Course Prep]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/1.-General-Course-Prep#11-creating-journal-page Creating Journal Page]
@@ -31,5 +34,3 @@ The Wiki page of this repository is dedicated to documenting activities as the c
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/4.-Data-Set-selection-and-Initial-Processing#46-explatory-analysis 4.6 Explatory Analysis]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/4.-Data-Set-selection-and-Initial-Processing#47-finalising-data 4.7 Finalising data]
 
-== R Notebook Entry ==
-* Data set selection and initial Processing
