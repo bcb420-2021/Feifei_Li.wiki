@@ -308,7 +308,7 @@ and density plot on a log scale.
 === Remove outliers ===
 
 Remove outliers according to the edgeR protocol:
-**In edgeR, it is recommended to remove features without at least 1 read per million in n of the samples, where n is the size of the smallest group of replicates.**
+''In edgeR, it is recommended to remove features without at least 1 read per million in n of the samples, where n is the size of the smallest group of replicates.''
 (Anders et al. 2013)
 
 == Conclusion and outlook ==
