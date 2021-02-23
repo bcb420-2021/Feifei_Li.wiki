@@ -24,4 +24,12 @@ The Wiki page of this repository is dedicated to documenting activities as the c
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/3.-Bioinformatics-Basics#37_GEO_database GEO database]
 # [https://github.com/bcb420-2021/Feifei_Li/wiki/4.-Data-Set-selection-and-Initial-Processing Data Set selection and Initial Processing]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/4.-Data-Set-selection-and-Initial-Processing#41-select-an-expression-dataset Select an Expression Dataset]
-## []
+## [https://github.com/bcb420-2021/Feifei_Li/wiki/4.-Data-Set-selection-and-Initial-Processing#42-getting-the-dataset 4.2 Getting the Dataset]
+## [https://github.com/bcb420-2021/Feifei_Li/wiki/4.-Data-Set-selection-and-Initial-Processing#43-mapping-hugo-symbols 4.3 Mapping HUGO Symbols]
+## [https://github.com/bcb420-2021/Feifei_Li/wiki/4.-Data-Set-selection-and-Initial-Processing#44-cleaning-data 4.4 Cleaning Data]
+## [https://github.com/bcb420-2021/Feifei_Li/wiki/4.-Data-Set-selection-and-Initial-Processing#45-normalisation 4.5 Normalisation]
+## [https://github.com/bcb420-2021/Feifei_Li/wiki/4.-Data-Set-selection-and-Initial-Processing#46-explatory-analysis 4.6 Explatory Analysis]
+## [https://github.com/bcb420-2021/Feifei_Li/wiki/4.-Data-Set-selection-and-Initial-Processing#47-finalising-data 4.7 Finalising data]
+
+== R Notebook Entry ==
+* Data set selection and initial Processing
