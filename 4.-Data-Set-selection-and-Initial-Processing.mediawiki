@@ -259,7 +259,7 @@ but it still has a mapping of higher coverage.
 For bioconductor 4.0, there are 13 unmapped, while 3.0 only has 3 genes unmapped...
 
 === Manual Check === 
-
+Check 3 genes unmapped:
 {| class="wikitable" style="text-align:center;"
 |-
 ! Entrez ID
@@ -295,8 +295,7 @@ Date started: 2021-02-21; completed: 2021-02-21 <br/>
 == Progress == 
 
 === Handle Duplicates ===
-
-Manually check the 7 genes that have duplicates.
+Manually check the 1 gene that has duplicate expression values.
 
 === CPM ===
 Convert the raw counts to counts per million.
@@ -311,12 +310,19 @@ Remove outliers according to the edgeR protocol:
 ''In edgeR, it is recommended to remove features without at least 1 read per million in n of the samples, where n is the size of the smallest group of replicates.''
 (Anders et al. 2013)
 
+=== Check if duplicates removed with outliters ===
+
+* The gene with duplicate ID persists.
+* Check whether its expression values are identical
+** Found identical. They are the same gene.
+** Removed these identical expression values.
+
 == Conclusion and outlook ==
 6035 genes were considered as outliers and removed from the dataset, resulting in a coverage of 70.5%.
 
 = 4.5 Normalisation =
 
-Time estimated: XXX h; taken XXX h;<br/>  
+Time estimated: 3 h; taken 8 h;<br/>  
 Date started: 2021-02-21; completed: 2021-02-22 <br/>
 
 == Objective ==
@@ -325,7 +331,7 @@ Date started: 2021-02-21; completed: 2021-02-22 <br/>
 == Progress == 
 
 === Normalise Data === 
-: ... 
+: Appply TMM normalisation by edgeR
 === Compare normalised data against pre-normalised data ===
 : ... 
 
