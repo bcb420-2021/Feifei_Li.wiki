@@ -256,6 +256,7 @@ Use annotate and org.Hs.eg.db from bioconductor.
 The result varies for different versions of bioconductor,
 and the result contains non-HUGO symbol,
 but it still has a mapping of higher coverage.
+For bioconductor 4.0, there are 13 unmapped, while 3.0 only has 3 genes unmapped...
 
 === Manual Check === 
 
@@ -269,53 +270,13 @@ but it still has a mapping of higher coverage.
 | SPHAR<br />(HUGO)
 | style="text-align:left;" | Withdrawn by NCBI.<br />Defined by BC107681.1,<br />which review shows corresponds to the 3' UTR of GeneID:5867 and not an independent gene.
 |-
-| 10896
-| OCLM<br />(HUGO)
-| style="text-align:left;" | Withdrawn in collaboration with EMBL-EBI and HGNC.<br />Defined by AF142063.1,<br />which lacks sufficient support to meet our criteria for representation as a distinct gene.
-|-
-| 23285
-| KIAA1107
-| style="text-align:left;" | Replaced with Gene ID: 284697, HUGO symbol: BTBD8.
-|-
 | 285464
 | CRIPAK<br />(HUGO)
 | style="text-align:left;" | Withdrawn by NCBI, after discussions with CCDS collaborators.<br />It was decided that this locus is not an independent gene.
 |-
-| 338809
-| C12orf74
-| style="text-align:left;" | Replaced with Gene ID: 440107, HUGO symbol: PLEKHG7.
-|-
 | 388289
 | C16orf47
 | style="text-align:left;" | Replaced with Gene ID: 463, HUGO symbol: ZFHX3.
-|-
-| 102724889
-| LOC102724889<br />(no HUGO record)
-| style="text-align:left;" | Withdrawn by NCBI staff.<br />This record represented a gene that is not currently annotated by NCBI.
-|-
-| 102724957
-| LOC102724957
-| style="text-align:left;" | Replaced with Gene ID: 105376569, HUGO symbol: LINC02751.
-|-
-| 102724985
-| LOC102724985<br />(no HUGO record)
-| style="text-align:left;" | Withdrawn by NCBI staff.<br />This record represented a gene that is not currently annotated by NCBI.
-|-
-| 102724993
-| LOC102724993
-| style="text-align:left;" | Replaced with Gene ID: 642799, HUGO symbol: NPIPA2.
-|-
-| 105372569
-| LOC105372569<br />(no HUGO record)
-| style="text-align:left;" | Withdrawn by NCBI staff.<br />This record represented a gene that is not currently annotated by NCBI.
-|-
-| 107983991
-| LOC107983991
-| style="text-align:left;" | Replaced with Gene ID: 105372267, HUGO symbol: NFILZ.
-|-
-| 107984125
-| LOC107984125
-| style="text-align:left;" | Replaced with Gene ID: 6101, HUGO symbol: RP1.
 |}
 
 == Conclusion and outlook ==
@@ -351,13 +312,12 @@ Remove outliers according to the edgeR protocol:
 (Anders et al. 2013)
 
 == Conclusion and outlook ==
- were removed from the dataset, resulting in a coverage of 70.5%.
-
+6035 genes were considered as outliers and removed from the dataset, resulting in a coverage of 70.5%.
 
 = 4.5 Normalisation =
 
 Time estimated: XXX h; taken XXX h;<br/>  
-Date started: 2021-02-21; completed: 2021-MM-DD <br/>
+Date started: 2021-02-21; completed: 2021-02-22 <br/>
 
 == Objective ==
 : Apply TMM normalisation
