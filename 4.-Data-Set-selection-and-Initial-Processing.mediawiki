@@ -209,8 +209,9 @@ entrez_to_hugo_biomaRt <- biomaRt::getBM(
     values = gene_counts$entrezgene_id
     )
 ```
-***Result***:
+'''Result''':
 : 277 Entrez ID's unmappped.
+The reason for this is that biomaRt first maps Entrez IDs to Ensembl IDs, then to HUGO symbols,, but there does not exist a 1-to-1 mapping of Entrez IDs to Ensembl ID. (Sudbery 2017)
 
 === Mappping by BridgeDbR ===
 
@@ -355,6 +356,9 @@ Date started: 2021-02-22; completed: 2021-02-23 <br/>
 * Create a <code>model.matrix</code> object to get a regression model using the sample groups as targets
 * Plot the BCV plot
 
+=== Plot mean-variance relationship ===
+: A positive linear correlation observed.
+
 == Conclusion and outlook ==
 * Clusters are present in the MDS plot.
 * The distance between the two sample group appear near each other.
@@ -372,17 +376,28 @@ Date started: 2021-02-23; completed: 2021-02-23 <br/>
 
 == Progress == 
 
-===  === 
-: ... 
-===  ===
-: ... 
+=== Mapping HUGO symbols === 
+* Mappping using biomaRt mapping
+** Some ID's were incorrectly mapped
+*** This leads to duplicates
+* Mapping by org.Hs.eg.db includes symbols that are not HUGO
+** We filter genes that have HUGO symbols using the biomaRt mapping, and map their ID's using the org.Hs.eg.db mapping.
+
+=== Seperate HUGO genes ===
+* Seperate genes that have HUGO symbols and genes that do not into 2 data frames
+* Filtering by the biomaRt mapping is not enough, as there were genes biomaRt failed to map their HUGO symbols. 
+* After seperating genes into 2 data frames using the mappings, take the genes that have HUGO symbols but in the data frame for genes that cannot be mapped by hand.
 
 == Conclusion and outlook ==
-... 
+The Entrez ID mapping by biomaRt is terrible...
 
 
 = Notes and References =
 == Notes ==
 <references group="footnotes" /> 
-== References == 
-<references /> 
+== References ==
+
+Sudbery, I. (2017, September 6). Missing data mappings in mygene.info while trying to convert genes ensembl ids to entrez ids. Stack Exchange. https://bioinformatics.stackexchange.com/questions/2462/missing-data-mappings-in-mygene-info-while-trying-to-convert-genes-ensembl-ids-t <br>
+
+
+Anders, S., McCarthy, D., Chen, Y. et al. Count-based differential expression analysis of RNA sequencing data using R and Bioconductor. Nat Protoc 8, 1765–1786 (2013). https://doi.org/10.1038/nprot.2013.099
