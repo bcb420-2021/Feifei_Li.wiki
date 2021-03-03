@@ -67,8 +67,7 @@ but it is not readily available as the R package.
 
 == Conclusion and outlook ==
 * An annotation dataset ideally is general.
-* [https://maayanlab.cloud/Harmonizome/ Harmonizome] is a nice database to look up datasets for genes
-when I have no clues where to start with. 
+* [https://maayanlab.cloud/Harmonizome/ Harmonizome] is a nice database to look up datasets for genes when I have no clues where to start with. 
 
 <!-- ==================== END of template for one entry ==================== --> 
 
