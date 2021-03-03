@@ -19,7 +19,7 @@ Some examples of annotation datasets:
 * disease genes
 * drug targets
 
-=== Finding an annotation dataset ===
+=== Finding annotation datasets ===
 
 First I found these 4 datasets that meet the criteria above:
 * [https://maayanlab.cloud/Harmonizome/dataset/MiRTarBase+microRNA+Targets MiRTarBase microRNA Targets]
@@ -27,13 +27,49 @@ First I found these 4 datasets that meet the criteria above:
 * [https://maayanlab.cloud/Harmonizome/dataset/CTD+Gene-Disease+Associations CTD Gene-Disease Associations]
 * [https://maayanlab.cloud/Harmonizome/dataset/ENCODE+Transcription+Factor+Targets ENCODE Transcription Factor Targets]
 
+I decided to choose a dataset of TF targets as my annotation dataset,
+because it is not as specific as those associated with diseases or drugs.
+The ENCODE Transcription Factor Targets dataset also has a better gene coverage than the other three.
 
-=== Activity 2 ===
-: ... 
+=== Finding sources of my dataset ===
 
+When I was searching the available formats of the ENCODE Transcription Factor Targets dataset,
+I ran into this [https://github.com/slowkow/tftargets repository].
+The author not only has integrated the ENCODE TF targets dataset into an R package,
+but the package also includes a more comprehensive dataset of TF targets:
+[https://github.com/slowkow/tftargets#marbach2016 Marbach2016].
+I decide to choose this dataset instead.
+
+=== Information my annotation dataset provides ===
+
+* What sort of data is it? What sort of information does it offer us?
+** This dataset contains transcription factor targets. It tells us that the genes in our first dataset are the targets of what transcription factors.
+* When and where was it published? Was it published?
+** It was published in 2016 on Nature Methods. Citation for the dataset:
+Marbach, D., Lamparter, D., Quon, G. et al. Tissue-specific regulatory circuits reveal variable modular perturbations across complex diseases. Nat Methods 13, 366–370 (2016). https://doi.org/10.1038/nmeth.3799
+
+* Is this annotation set updated regularly or is it a static source?
+** This annotation set is a static source.
+* Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+** So far the only source available for downloading I've found is the github repo. It can be downloaded as an R-package:
+```r
+devtools::install_github("slowkow/tftargets")
+library(tftargets)
+```
+An alternative source will be the website of [http://regulatorycircuits.org/download.html Regulatory circuits],
+a project that originally generated this dataset by Marbach, D., et al.,
+but it is not readily available as the R package.
+
+* How is the data formatted and released? Does it exist in some sort of standard file format?
+** It has been integrated into an R list object.
+* What identifiers are associated with these annotations?
+** These annotations are associated with HUGO(HGNC) symbols.
 
 == Conclusion and outlook ==
-... 
+* An annotation dataset ideally is general.
+* [https://maayanlab.cloud/Harmonizome/ Harmonizome] is a nice database to look up datasets for genes
+when I have no clues where to start with. 
+
 <!-- ==================== END of template for one entry ==================== --> 
 
 = Notes and References =
