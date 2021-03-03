@@ -1,4 +1,4 @@
-= 5.1 Find an annotation dataset =
+= 5.1 Homework Assignment - Annotation Resources =
 
 Time estimated: 2 h; taken 5 h;<br/>  
 Date started: 2021-03-01; completed: 2021-03-02 <br/>
