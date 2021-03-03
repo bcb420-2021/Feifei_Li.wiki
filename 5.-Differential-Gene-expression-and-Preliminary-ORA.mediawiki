@@ -20,7 +20,12 @@ Some examples of annotation datasets:
 * drug targets
 
 === Finding an annotation dataset ===
-: ... 
+
+First I found these 4 datasets that meet the criteria above:
+* [https://maayanlab.cloud/Harmonizome/dataset/MiRTarBase+microRNA+Targets MiRTarBase microRNA Targets]
+* [https://maayanlab.cloud/Harmonizome/dataset/DrugBank+Drug+Targets DrugBank Drug Targets]
+* [https://maayanlab.cloud/Harmonizome/dataset/CTD+Gene-Disease+Associations CTD Gene-Disease Associations]
+* [https://maayanlab.cloud/Harmonizome/dataset/ENCODE+Transcription+Factor+Targets ENCODE Transcription Factor Targets]
 
 
 === Activity 2 ===
