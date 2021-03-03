@@ -1,0 +1,38 @@
+<!-- =================== BEGIN of template for one entry of event =================== --> 
+= 5.1 Find an annotation dataset =
+
+Time estimated: 2 h; taken 5 h;<br/>  
+Date started: 2021-03-01; completed: 2021-03-02 <br/>
+
+== Objective ==
+: Find an annotation dataset that adds functional, process, location, disease status for human genes.
+
+== Progress == 
+
+=== Understand what annotation datasets are === 
+
+An ideal annotation dataset should be general and applicable to any analysis;
+it can be anything that we use to augment our original data.
+Some examples of annotation datasets:
+* microRNA targets
+* transcription factor targets
+* disease genes
+* drug targets
+
+=== Finding an annotation dataset ===
+: ... 
+
+
+=== Activity 2 ===
+: ... 
+
+
+== Conclusion and outlook ==
+... 
+<!-- ==================== END of template for one entry ==================== --> 
+
+= Notes and References =
+== Notes ==
+<references group="footnotes" /> 
+== References == 
+<references /> 
