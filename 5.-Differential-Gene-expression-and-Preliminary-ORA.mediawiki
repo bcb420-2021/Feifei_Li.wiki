@@ -44,9 +44,7 @@ I decide to choose this dataset instead.
 * What sort of data is it? What sort of information does it offer us?
 ** This dataset contains transcription factor targets. It tells us that the genes in our first dataset are the targets of what transcription factors.
 * When and where was it published? Was it published?
-** It was published in 2016 on Nature Methods. Citation for the dataset:
-Marbach, D., Lamparter, D., Quon, G. et al. Tissue-specific regulatory circuits reveal variable modular perturbations across complex diseases. Nat Methods 13, 366–370 (2016). https://doi.org/10.1038/nmeth.3799
-
+** It was published in 2016 on Nature Methods.
 * Is this annotation set updated regularly or is it a static source?
 ** This annotation set is a static source.
 * Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
@@ -68,10 +66,6 @@ but it is not readily available as the R package.
 * An annotation dataset ideally is general.
 * [https://maayanlab.cloud/Harmonizome/ Harmonizome] is a nice database to look up datasets for genes when I have no clues where to start with. 
 
-
-
-= Notes and References =
-== Notes ==
-<references group="footnotes" /> 
 == References == 
-<references /> 
+Marbach, D., Lamparter, D., Quon, G. et al. Tissue-specific regulatory circuits reveal variable modular perturbations across complex diseases. Nat Methods 13, 366–370 (2016). https://doi.org/10.1038/nmeth.3799 <br>
+https://github.com/slowkow/tftargets
