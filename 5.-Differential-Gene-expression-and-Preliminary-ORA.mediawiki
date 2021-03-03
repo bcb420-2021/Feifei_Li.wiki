@@ -1,4 +1,3 @@
-<!-- =================== BEGIN of template for one entry of event =================== --> 
 = 5.1 Find an annotation dataset =
 
 Time estimated: 2 h; taken 5 h;<br/>  
@@ -69,7 +68,7 @@ but it is not readily available as the R package.
 * An annotation dataset ideally is general.
 * [https://maayanlab.cloud/Harmonizome/ Harmonizome] is a nice database to look up datasets for genes when I have no clues where to start with. 
 
-<!-- ==================== END of template for one entry ==================== --> 
+
 
 = Notes and References =
 == Notes ==
