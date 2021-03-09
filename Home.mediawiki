@@ -35,3 +35,5 @@ The Wiki page of this repository is dedicated to documenting activities as the c
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/4.-Data-Set-selection-and-Initial-Processing#47-finalising-data 4.7 Finalising data]
 # [https://github.com/bcb420-2021/Feifei_Li/wiki/5.-Differential-Gene-expression-and-Preliminary-ORA 5. Differential Gene expression and Preliminary ORA]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/5.-Differential-Gene-expression-and-Preliminary-ORA#51-find-an-annotation-dataset 5.1 Find an annotation dataset]
+## [https://github.com/bcb420-2021/Feifei_Li/wiki/5.-Differential-Gene-expression-and-Preliminary-ORA#52-homework-assignment---gprofiler-enrichment-analysis-practice 5.2 Homework Assignment - g:Profiler Enrichment Analysis Practice]
+
