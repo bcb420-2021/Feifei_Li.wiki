@@ -164,4 +164,44 @@ Date started: 2021-03-09; completed: 2021-MM-DD <br/>
 
 == Conclusion and outlook ==
 ... 
+== References ==
+
+= 5.4 Differential Expression Analysis =
+
+Time estimated: 3 h; taken XXX h;<br/>  
+Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
+
+== Objective ==
+: ... 
+
+== Progress == 
+
+=== Activity 1 === 
+: ... 
+=== Activity 2 ===
+: ... 
+
+
+== Conclusion and outlook ==
+... 
+== References == 
+
+= 5.5 =
+
+Time estimated: XXX h; taken XXX h;<br/>  
+Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
+
+== Objective ==
+: ... 
+
+== Progress == 
+
+=== Activity 1 === 
+: ... 
+=== Activity 2 ===
+: ... 
+
+
+== Conclusion and outlook ==
+... 
 == References == 
