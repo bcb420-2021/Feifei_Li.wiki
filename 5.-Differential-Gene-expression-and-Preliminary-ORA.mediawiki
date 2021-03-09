@@ -69,3 +69,31 @@ but it is not readily available as the R package.
 == References == 
 Marbach, D., Lamparter, D., Quon, G. et al. Tissue-specific regulatory circuits reveal variable modular perturbations across complex diseases. Nat Methods 13, 366–370 (2016). https://doi.org/10.1038/nmeth.3799 <br>
 https://github.com/slowkow/tftargets
+
+
+= 5.2 Homework Assignment - g:Profiler Enrichment Analysis Practice =
+
+Time estimated: 1 h; taken XXX h;<br/>  
+Date started: 2021-03-08; completed: 2021-03-DD <br/>
+
+== Objective ==
+: Run a g:Profiler enrichment analysis using [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt the given gene list].
+
+== Progress == 
+
+=== Set up query === 
+# Paste the gene list to the query box
+# In '''Advanced options'''...
+## Set '''Significance threshold''' as '''Benjamini-Hochberg FDR'''
+# In '''Data sources''', clear all, and select...
+## Reactome
+## Go biologoical process
+# Wiki pathways
+Run the query.
+===  ===
+: ... 
+
+
+== Conclusion and outlook ==
+... 
+== References == 
