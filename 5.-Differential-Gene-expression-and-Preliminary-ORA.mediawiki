@@ -73,8 +73,8 @@ https://github.com/slowkow/tftargets
 
 = 5.2 Homework Assignment - g:Profiler Enrichment Analysis Practice =
 
-Time estimated: 1 h; taken XXX h;<br/>  
-Date started: 2021-03-08; completed: 2021-03-DD <br/>
+Time estimated: 1 h; taken 1 h;<br/>  
+Date started: 2021-03-08; completed: 2021-03-08 <br/>
 
 == Objective ==
 : Run a g:Profiler enrichment analysis using [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt the given gene list].
@@ -139,5 +139,4 @@ I believe the list represents the immunoreactive subtype, since most of the path
 ```
 
 == Conclusion and outlook ==
-... 
-== References == 
+g:Profiler web interface doesn't seem to allow users to filter terms by genes. So I had to download the result in csv and found the pathways using R.
