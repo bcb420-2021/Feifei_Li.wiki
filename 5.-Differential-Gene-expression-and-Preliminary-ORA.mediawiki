@@ -119,7 +119,24 @@ The result changed for data sources GO:BP and REAC, but not WP, since the top te
 I believe the list represents the immunoreactive subtype, since most of the pathways in the query result are associated with regulations of activation/proliferation of T cell, lymphocyte, and leukocyte, which are associated with immune response.
 
 ; Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
-
+```
+     source                                              term_name
+22    GO:BP                                   response to stimulus
+38    GO:BP                                     response to stress
+80    GO:BP                          cellular response to stimulus
+116   GO:BP              positive regulation of biological process
+176   GO:BP                       regulation of biological process
+186   GO:BP                                  biological regulation
+219   GO:BP                positive regulation of cellular process
+259   GO:BP                         regulation of cellular process
+388   GO:BP                 positive regulation of gene expression
+452   GO:BP              negative regulation of biological process
+504   GO:BP               positive regulation of metabolic process
+509   GO:BP positive regulation of macromolecule metabolic process
+510   GO:BP                negative regulation of cellular process
+803   GO:BP                          regulation of gene expression
+1241  GO:BP               negative regulation of metabolic process
+```
 
 == Conclusion and outlook ==
 ... 
