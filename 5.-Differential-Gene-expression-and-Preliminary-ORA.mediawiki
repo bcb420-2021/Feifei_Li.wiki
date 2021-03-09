@@ -140,3 +140,24 @@ I believe the list represents the immunoreactive subtype, since most of the path
 
 == Conclusion and outlook ==
 g:Profiler web interface doesn't seem to allow users to filter terms by genes. So I had to download the result in csv and found the pathways using R.
+
+
+= 5.3 Preliminary Setup for A2 =
+
+Time estimated: 2 h; taken XXX h;<br/>  
+Date started: 2021-03-09; completed: 2021-MM-DD <br/>
+
+== Objective ==
+: Set up a new R markdown notebook for A2.
+
+== Progress == 
+
+=== Dataset Preparation === 
+: ... 
+=== Bibtex ===
+: ... 
+
+
+== Conclusion and outlook ==
+... 
+== References == 
