@@ -153,10 +153,14 @@ Date started: 2021-03-09; completed: 2021-MM-DD <br/>
 == Progress == 
 
 === Dataset Preparation === 
-: ... 
+# Added code snippet that downloads and processes the dataset
+# Added code snippet that maps gene entrez ID's to gene names
+# Added code snippet that normalise gene counts
+# 
 === Bibtex ===
 : ... 
 
+=== Data Summary ===
 
 == Conclusion and outlook ==
 ... 
