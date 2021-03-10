@@ -36,4 +36,5 @@ The Wiki page of this repository is dedicated to documenting activities as the c
 # [https://github.com/bcb420-2021/Feifei_Li/wiki/5.-Differential-Gene-expression-and-Preliminary-ORA 5. Differential Gene expression and Preliminary ORA]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/5.-Differential-Gene-expression-and-Preliminary-ORA#51-homework-assignment---annotation-resources 5.1 Homework Assignment - Annotation Resources]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/5.-Differential-Gene-expression-and-Preliminary-ORA#52-homework-assignment---gprofiler-enrichment-analysis-practice 5.2 Homework Assignment - g:Profiler Enrichment Analysis Practice]
-
+## [https://github.com/bcb420-2021/Feifei_Li/wiki/5.-Differential-Gene-expression-and-Preliminary-ORA#53-data-summary 5.3 Data Summary]
+##
