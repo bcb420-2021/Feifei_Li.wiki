@@ -168,7 +168,7 @@ The BCV plot also shows a decreasing trend of BCV values for increasing CPM's as
 The pattern of the mean-variance plot remained the same.
 
 == Conclusion and outlook ==
-The reasons why I decided to refactor A1 code is that, first, I felt the variable names in my A1 code were rather long, and I used too many redundant variables (although they kept things clear when doing analysis); second, I believed re-working A1 code would help me put things together in writing the summary. Initially I thought this would be simply removing variables and copying and pasting code snippets. It turned out to be very worthwhile and fruitful, because it revealed a big mistake I made when I was normalising the data. The plots produced by the refactored code have patterns that are more correct.
+The reasons why I decided to refactor A1 code is that, first, I felt the variable names in my A1 code were rather long, and I used too many redundant variables (although they kept things clear when doing analysis); second, I believed re-working A1 code would help me put things together in writing the summary. Initially I thought this would be simply removing variables and copying and pasting code snippets. It turned out to be very worthwhile and fruitful, because it revealed a big mistake I made when I was normalising the data in A1. The plots produced by the refactored code have patterns that are now more correct.
 
 = 5.4 Differential Expression Analysis =
 
