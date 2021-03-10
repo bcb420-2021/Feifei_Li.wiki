@@ -139,32 +139,36 @@ I believe the list represents the immunoreactive subtype, since most of the path
 ```
 
 == Conclusion and outlook ==
-g:Profiler web interface doesn't seem to allow users to filter terms by genes. So I had to download the result in csv and found the pathways using R.
+* g:Profiler web interface doesn't seem to allow users to filter terms by genes. So I had to download the result in csv and found the pathways using R.
+* Terms with sizes of genes too big could have too much noise; limiting sizes of genes could produce more informative results.
 
 
-= 5.3 Preliminary Setup for A2 =
+= 5.3 Data Summary =
 
-Time estimated: 2 h; taken XXX h;<br/>  
-Date started: 2021-03-09; completed: 2021-MM-DD <br/>
+Time estimated: 2 h; taken 4 h;<br/>  
+Date started: 2021-03-09; completed: 2021-03-09 <br/>
 
 == Objective ==
-: Set up a new R markdown notebook for A2.
+: Refactor code from A1 and write a summary for the normalised data.
 
 == Progress == 
 
-=== Dataset Preparation === 
-# Added code snippet that downloads and processes the dataset
-# Added code snippet that maps gene entrez ID's to gene names
-# Added code snippet that normalise gene counts
-# 
-=== Bibtex ===
-: ... 
+=== Refactoring Code === 
+
+# Refactored code for downloading and cleaning the dataset
+# Refactored code for mapping gene entrez ID's to gene names
+# Refactored code for normalising gene counts
+# Refactored code for producing a MDS plot, a BCV plot, and a mean-variance plot.
 
 === Data Summary ===
 
+After refactoring the code, two of the plots are showing different patterns (apparently more correct than the old ones).
+The MDS plot now shows clear separation between two clusters of the two groups.
+The BCV plot also shows a decreasing trend of BCV values for increasing CPM's as expected for a negative binomial distribution, which is completely opposite to the increasing trend in the old plot.
+The pattern of the mean-variance plot remained the same.
+
 == Conclusion and outlook ==
-... 
-== References ==
+The reasons why I decided to refactor A1 code is that, first, I felt the variable names in my A1 code were rather long, and I used too many redundant variables (although they kept things clear when doing analysis); second, I believed re-working A1 code would help me put things together in writing the summary. Initially I thought this would be simply removing variables and copying and pasting code snippets. It turned out to be very worthwhile and fruitful, because it revealed a big mistake I made when I was normalising the data. The plots produced by the refactored code have patterns that are more correct.
 
 = 5.4 Differential Expression Analysis =
 
