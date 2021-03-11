@@ -172,18 +172,21 @@ The reasons why I decided to refactor A1 code is that, first, I felt the variabl
 
 = 5.4 Differential Expression Analysis =
 
-Time estimated: 3 h; taken XXX h;<br/>  
-Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
+Time estimated: 3 h; taken 5sofar h;<br/>  
+Date started: 2021-03-10; completed: 2021-MM-DD <br/>
 
 == Objective ==
-: ... 
+: Conduct differential expression analysis using edegR and limma, and compare the results produced by these two different packages.
 
 == Progress == 
 
-=== Activity 1 === 
+=== Heatmap for All Genes === 
 : ... 
-=== Activity 2 ===
+=== Analysis by edgeR ===
 : ... 
+=== Analysis by limma ===
+
+=== edgeR vs limma ===
 
 
 == Conclusion and outlook ==
