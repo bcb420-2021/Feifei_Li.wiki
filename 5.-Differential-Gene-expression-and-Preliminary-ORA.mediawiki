@@ -190,7 +190,8 @@ Date started: 2021-03-10; completed: 2021-MM-DD <br/>
 
 
 == Conclusion and outlook ==
-... 
+* One way we can normalise gene expression values for visualising in a heatmap is to standardise these values to Z-scores, and it is a common practice. However, from what I knew is that this standardisation would work only if the distribution of a gene expression values across all samples is normal (or at least approximately normal, given its sample size large enough).This means it is better to check the diistribution of each gene expression before appplying this standardisation. Is there a way we can check whether all genes have normal distributions without plotting them all out?
+
 == References == 
 
 = 5.5 =
@@ -210,5 +211,6 @@ Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
 
 
 == Conclusion and outlook ==
-... 
+
+
 == References == 
