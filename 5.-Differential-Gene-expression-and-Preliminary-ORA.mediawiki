@@ -172,7 +172,7 @@ The reasons why I decided to refactor A1 code is that, first, I felt the variabl
 
 = 5.4 Differential Expression Analysis =
 
-Time estimated: 3 h; taken 5sofar h;<br/>  
+Time estimated: 3 h; taken 9 h;<br/>  
 Date started: 2021-03-10; completed: 2021-MM-DD <br/>
 
 == Objective ==
@@ -181,20 +181,61 @@ Date started: 2021-03-10; completed: 2021-MM-DD <br/>
 == Progress == 
 
 === Heatmap for All Genes === 
-: ... 
+
+* Trying to plot a heatmap for all genes
+* Tried to plot it in RStudio; there are too many genes (14425) in the matrix and RStudio crashed when plotting...
+** To view the heatmap for all genes, we can only compile the notebook using terminal command line first...
+* I'd divided samples according to their groups in the heatmap for all genes, but still didn't see any sign of differential expression
+
 === Analysis by edgeR ===
-: ... 
+
+* Use Quasi-Likelihood F-test to find genes showing statically significant evidence for differential expression
+* Result:
+{| class="wikitable" style="font-weight:bold;"
+|-
+! # genes with p-value < 0.05
+! # genes that pass after FDR correction
+|- style="font-weight:normal;"
+| 8162
+| 7260
+|}
+
+* Heatmap plotted out with these tophits also shows a clear sign of differential expression
+
 === Analysis by limma ===
+
+* Use the linear model for microarray and the empirical Bayes statistics for differential expression to find differential expression genes
+* Result:
+{| class="wikitable" style="font-weight:bold;"
+|-
+! # genes with p-value < 0.05
+! # genes that pass after BH adjustment
+|- style="font-weight:normal;"
+| 7997
+| 7015
+|}
+
+* Similar result to the edgeR approach
 
 === edgeR vs limma ===
 
+* Produced a QLF P-values vs Limma P-values scatter plot
+* Produced another scatter plot for the corrected P-values
+* Plotted a heatmap for the intersection of these two sets of top hits
+** Also no much difference
+
+=== Refactoring Code ===
+
+* The code snippet for producing heatmap colour palette, row-normalising data, and plotting the heatmap re-appeared so many times. So I decide to package the code snippet into a helper function with the customisable elements as parameters: expression matrix, tophit genes, title...
+** This also allows me to add annotations to multiple heatmaps at once; I forgot to annotate my sample groups for the previously plotted heatmaps, while the groups are contributing factor for differential expression...
+* Debugging the helper function to produce a desirable heatmap took me 2 hours...
 
 == Conclusion and outlook ==
-* One way we can normalise gene expression values for visualising in a heatmap is to standardise these values to Z-scores, and it is a common practice. However, from what I knew is that this standardisation would work only if the distribution of a gene expression values across all samples is normal (or at least approximately normal, given its sample size large enough).This means it is better to check the diistribution of each gene expression before appplying this standardisation. Is there a way we can check whether all genes have normal distributions without plotting them all out?
+* 
 
 == References == 
 
-= 5.5 =
+= 5.5 Preliminary ORA =
 
 Time estimated: XXX h; taken XXX h;<br/>  
 Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
