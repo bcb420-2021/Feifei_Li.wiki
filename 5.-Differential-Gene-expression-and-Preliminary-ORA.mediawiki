@@ -236,10 +236,32 @@ Date started: 2021-03-10; completed: 2021-03-11 <br/>
 
 == References == 
 
-= 5.5 Preliminary ORA =
+= 5.5 Thresholded Enrichment/Over-representation Analysis (ORA) =
 
-Time estimated: XXX h; taken XXX h;<br/>  
-Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
+Time estimated: 3 h; taken 4 h;<br/>  
+Date started: 2021-03-12; completed: 2021-03-DD <br/>
+
+== Objective ==
+: ... 
+
+== Progress == 
+
+=== Activity 1 === 
+: ... 
+=== Activity 2 ===
+: ... 
+
+
+== Conclusion and outlook ==
+
+
+== References == 
+
+
+= 5.6 Interpreting Results =
+
+Time estimated: 5 h; taken 2sofar h;<br/>  
+Date started: 2021-03-DD; completed: 2021-03-DD <br/>
 
 == Objective ==
 : ... 
