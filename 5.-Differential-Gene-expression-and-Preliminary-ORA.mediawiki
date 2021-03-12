@@ -173,7 +173,7 @@ The reasons why I decided to refactor A1 code is that, first, I felt the variabl
 = 5.4 Differential Expression Analysis =
 
 Time estimated: 3 h; taken 9 h;<br/>  
-Date started: 2021-03-10; completed: 2021-MM-DD <br/>
+Date started: 2021-03-10; completed: 2021-03-11 <br/>
 
 == Objective ==
 : Conduct differential expression analysis using edegR and limma, and compare the results produced by these two different packages.
@@ -193,8 +193,8 @@ Date started: 2021-03-10; completed: 2021-MM-DD <br/>
 * Result:
 {| class="wikitable" style="font-weight:bold;"
 |-
-! # genes with p-value < 0.05
-! # genes that pass after FDR correction
+! genes with p-value < 0.05
+! genes that pass after FDR correction
 |- style="font-weight:normal;"
 | 8162
 | 7260
@@ -208,8 +208,8 @@ Date started: 2021-03-10; completed: 2021-MM-DD <br/>
 * Result:
 {| class="wikitable" style="font-weight:bold;"
 |-
-! # genes with p-value < 0.05
-! # genes that pass after BH adjustment
+! genes with p-value < 0.05
+! genes that pass after BH adjustment
 |- style="font-weight:normal;"
 | 7997
 | 7015
@@ -231,7 +231,8 @@ Date started: 2021-03-10; completed: 2021-MM-DD <br/>
 * Debugging the helper function to produce a desirable heatmap took me 2 hours...
 
 == Conclusion and outlook ==
-* 
+* One way we can row-normalise the gene expression values is to standardise them to Z-scores
+** We can do this because in A1 we have shown that their log2(cpm) have symmetrical normal distributions. This means the expression values in cpm are log-normal.
 
 == References == 
 
