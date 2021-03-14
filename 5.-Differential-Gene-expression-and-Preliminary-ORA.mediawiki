@@ -281,7 +281,7 @@ Date started: 2021-03-12; completed: 2021-03-DD <br/>
 
 = 5.7 Code Refactoring =
 
-Time estimated: 1 h; taken 3sofar h;<br/>  
+Time estimated: 1 h; taken 6sofar h;<br/>  
 Date started: 2021-03-; completed: 2021-03-DD <br/>
 
 == Objective ==
