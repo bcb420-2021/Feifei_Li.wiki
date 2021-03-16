@@ -6,7 +6,7 @@ Majoring in Statistics <br>
 
 The Wiki page of this repository is dedicated to documenting activities as the course progresses. <br>
 
-== Compiled R Notebook ==
+== Compiled Assignment R Notebook ==
 # [https://github.com/bcb420-2021/Feifei_Li/blob/main/data_processing.html Data set selection and initial Processing]
 # [https://raw.githubusercontent.com/bcb420-2021/Feifei_Li/main/A2_Feifei_Li.html Differential Expression Analysis and Preliminary ORA on COVID-19 Signature Genes]
 
