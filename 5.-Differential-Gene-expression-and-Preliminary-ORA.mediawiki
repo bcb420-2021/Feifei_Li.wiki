@@ -260,17 +260,20 @@ Date started: 2021-03-12; completed: 2021-03-12 <br/>
 
 = 5.6 Interpreting Results =
 
-Time estimated: 5 h; taken 2sofar h;<br/>  
-Date started: 2021-03-12; completed: 2021-03-DD <br/>
+Time estimated: 5 h; taken 10 h;<br/>  
+Date started: 2021-03-12; completed: 2021-03-16 <br/>
 
 == Objective ==
-: ... 
+: Write down intrepertation for the results of differential expression analyses and ORA.
 
 == Progress == 
 
-=== Activity 1 === 
-: ... 
-=== Activity 2 ===
+=== Interpret Volcano Plot === 
+
+
+=== Interpret Heatmap
+
+=== Interpret ORA result ===
 : ... 
 
 
@@ -281,11 +284,11 @@ Date started: 2021-03-12; completed: 2021-03-DD <br/>
 
 = 5.7 Code Refactoring =
 
-Time estimated: 1 h; taken 6sofar h;<br/>  
-Date started: 2021-03-; completed: 2021-03-DD <br/>
+Time estimated: 1 h; taken 6 h;<br/>  
+Date started: 2021-03-13; completed: 2021-03-16 <br/>
 
 == Objective ==
-: ... 
+: Refactor the scripting code in R markdown file. Extract the frequently reused-code into functions.
 
 == Progress == 
 
