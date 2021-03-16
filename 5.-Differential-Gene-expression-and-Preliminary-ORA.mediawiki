@@ -234,7 +234,6 @@ Date started: 2021-03-10; completed: 2021-03-11 <br/>
 * One way we can row-normalise the gene expression values is to standardise them to Z-scores
 ** We can do this because in A1 we have shown that their log2(cpm) have symmetrical normal distributions. This means the expression values in cpm are log-normal.
 
-== References == 
 
 = 5.5 Thresholded Enrichment/Over-representation Analysis (ORA) =
 
@@ -249,6 +248,16 @@ Date started: 2021-03-12; completed: 2021-03-13 <br/>
 === Gene list to use === 
 * Two gene lists were produced by edgeR and limma respectively
 * I will use the gene list produced by edgeR, since the volcano plot for limma result shows some unusual values of log FC for some genes.
+* Gene list overview:
+{| class="wikitable" style="font-weight:bold; text-align:center;"
+|-
+! Upregulated Significant Genes
+! Downregulated Significant Genes
+|- style="font-weight:normal;"
+| 3260
+| style="text-align:left;" | 4000
+|}
+
 === ORA tool ===
 * I decide to use g:Profiler, because I have familiared myself with its web-server interface, and know what parameters I should take care of.
 ** It comes with R interface too.
@@ -262,6 +271,49 @@ Date started: 2021-03-12; completed: 2021-03-13 <br/>
 * REACTOME
 * Wikipathways
 * KEGG
+
+=== ORA Result Summary ===
+==== All Differentially Expressed Genes ====
+{| class="wikitable" style="font-weight:bold;"
+|-
+! style="vertical-align:bottom; background-color:#FFF; color:#333;" | Genesets Returned
+! style="vertical-align:bottom; background-color:#FFF; color:#333;" | Significant Genesets
+! style="vertical-align:bottom; background-color:#FFF; color:#333;" | Ambiguous Genes
+! style="font-weight:normal;" | Failed Genes
+|- style="font-weight:normal; text-align:center;"
+| style="background-color:#FFF; color:#333;" | 14777
+| style="background-color:#FFF; color:#333;" | 865
+| style="background-color:#FFF; color:#333;" | 63
+| 24
+|}
+==== Upregulated Genes ====
+{| class="wikitable" style="font-weight:bold;"
+|-
+! style="vertical-align:bottom; background-color:#FFF; color:#333;" | Genesets Returned
+! style="vertical-align:bottom; background-color:#FFF; color:#333;" | Significant Genesets
+! style="vertical-align:bottom; background-color:#FFF; color:#333;" | Ambiguous Genes
+! style="font-weight:normal;" | Failed Genes
+|- style="font-weight:normal; text-align:center;"
+| style="background-color:#FFF; color:#333;" | 11431
+| style="background-color:#FFF; color:#333;" | 460
+| style="background-color:#FFF; color:#333;" | 40
+| 6
+|}
+
+==== Downregulated Genes ====
+
+{| class="wikitable" style="font-weight:bold;"
+|-
+! style="vertical-align:bottom; background-color:#FFF; color:#333;" | Genesets Returned
+! style="vertical-align:bottom; background-color:#FFF; color:#333;" | Significant Genesets
+! style="vertical-align:bottom; background-color:#FFF; color:#333;" | Ambiguous Genes
+! Failed Genes
+|- style="font-weight:normal;"
+| style="background-color:#FFF; color:#333;" | 12987
+| style="background-color:#FFF; color:#333;" | 1054
+| style="text-align:center; background-color:#FFF; color:#333;" | 23
+| style="text-align:center;" | 18
+|}
 
 == Conclusion and outlook ==
 * Although Dr. Isserlin has suggested that KEGG is not a recommanded data source, I still included it in my analysis as I'm curious about what would come out of it.
@@ -279,16 +331,21 @@ Date started: 2021-03-13; completed: 2021-03-16 <br/>
 == Progress == 
 
 === Interpret Volcano Plot === 
+* The volcano plot for limma is odd.
+** This resulted from some genes with unusal logFC values (one<-5000, and one > 1000)
+** Although this might be caused by a different method used by limma to calculate logFC for each gene, this still makes me sceptical about the limma result
 
+=== Interpret Heatmap ===
 
-=== Interpret Heatmap
+The heatmaps for differentially genes found with the edgeR and limma both produced expected clustering.
 
 === Interpret ORA result ===
-: ... 
-
+* Compare the ORA results for all differentially expressed genes, up-regulated genes, and down-regulated genes.
+* Compare the ORA results against the conclusion drawn by the original study.
 
 == Conclusion and outlook ==
-
+* Most signifant pathways involve type I/II interferon, T-cell regulation and neutrophil; these pathways are all related to host immune responses.
+** There have also been quite many researches that focus on anlysing these pathways.
 
 
 = 5.7 Code Refactoring =
@@ -309,6 +366,7 @@ Date started: 2021-03-13; completed: 2021-03-16 <br/>
 * The g:Profiler R interface has its own function for showing query result details as a table. However, it sometimes crashes R studio, and the table it produced is a screenshot rather than an actual table. I will write my own helper function for producing a result table.
 *  Also wrote helper functions for performing g:Profiler query and summarising query results.
 == Conclusion and outlook ==
-
+* To make helper functions from sourced files available for all the code chunks in a R markdown file: <code>source("<script>.R", local = knitr::knit_global())</code>
 
 == References == 
+Xie, Y. X., Dervieux, C. D., & Riederer, E. R. (2020, November 23). 16.1 Source external R scripts. R Markdown Cookbook. https://bookdown.org/yihui/rmarkdown-cookbook/source-script.html
