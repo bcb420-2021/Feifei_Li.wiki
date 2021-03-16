@@ -239,7 +239,7 @@ Date started: 2021-03-10; completed: 2021-03-11 <br/>
 = 5.5 Thresholded Enrichment/Over-representation Analysis (ORA) =
 
 Time estimated: 3 h; taken 4 h;<br/>  
-Date started: 2021-03-12; completed: 2021-03-12 <br/>
+Date started: 2021-03-12; completed: 2021-03-13 <br/>
 
 == Objective ==
 : Perform ORA in R.
@@ -247,11 +247,21 @@ Date started: 2021-03-12; completed: 2021-03-12 <br/>
 == Progress == 
 
 === Gene list to use === 
-: ... 
+* Two gene lists were produced by edgeR and limma respectively
+* I will use the gene list produced by edgeR, since the volcano plot for limma result shows some unusual values of log FC for some genes.
 === ORA tool ===
-: ... 
+* I decide to use g:Profiler, because I have familiared myself with its web-server interface, and know what parameters I should take care of.
+** It comes with R interface too.
+* Although clusterProfiler is also a popular option for performing enrichment analysis in R, it only allow users to query one data source at a time.
 === Parameter ===
-
+* p-value threshold = 0.05
+* exclude IEA results
+* Significance threshold: Benjamini-Hochberg FDR
+=== Data Sources ===
+* GO Biological process
+* REACTOME
+* Wikipathways
+* KEGG
 
 == Conclusion and outlook ==
 
@@ -259,7 +269,7 @@ Date started: 2021-03-12; completed: 2021-03-12 <br/>
 = 5.6 Interpreting Results =
 
 Time estimated: 5 h; taken 10 h;<br/>  
-Date started: 2021-03-12; completed: 2021-03-16 <br/>
+Date started: 2021-03-13; completed: 2021-03-16 <br/>
 
 == Objective ==
 : Write down intrepertation for the results of differential expression analyses and ORA.
@@ -285,12 +295,11 @@ Time estimated: 1 h; taken 6 h;<br/>
 Date started: 2021-03-13; completed: 2021-03-16 <br/>
 
 == Objective ==
-: Refactor the scripting code in R markdown file. Extract the frequently reused-code into functions.
-
+: Refactor the scripting code in R markdown file to imporve the readibility of the Rmd code and the html report.
 == Progress == 
 
 === Extract Code for Nomalising Counts === 
-: ... 
+: The code for normalising the count matrix from A1 has taken too much space in the Rmd file. Since it is only excuted once for the introduction, I will make it into an individual script file and put it under ''script'' directory.
 === Exract Code for Plotting ===
 : ... 
 === Wrapper for g:Profiler Functions ===
