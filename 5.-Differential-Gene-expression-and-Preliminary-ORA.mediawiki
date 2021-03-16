@@ -264,7 +264,9 @@ Date started: 2021-03-12; completed: 2021-03-13 <br/>
 * KEGG
 
 == Conclusion and outlook ==
-
+* Although Dr. Isserlin has suggested that KEGG is not a recommanded data source, I still included it in my analysis as I'm curious about what would come out of it.
+* For my next enrichment analysis, I wil try to use clusterProfiler instead, as it comes with a set of verstile functions for visualising pathway networks; this would be a great feature for in-depth pathway analysis.
+* TODO: Understand the Fisher's exact test
 
 = 5.6 Interpreting Results =
 
@@ -301,9 +303,11 @@ Date started: 2021-03-13; completed: 2021-03-16 <br/>
 === Extract Code for Nomalising Counts === 
 : The code for normalising the count matrix from A1 has taken too much space in the Rmd file. Since it is only excuted once for the introduction, I will make it into an individual script file and put it under ''script'' directory.
 === Exract Code for Plotting ===
-: ... 
+* The are many repetitive code snippets for plotting heatmaps and volcano plots.
+* Refactor these code snippets into helper functions for plotting.
 === Wrapper for g:Profiler Functions ===
-
+* The g:Profiler R interface has its own function for showing query result details as a table. However, it sometimes crashes R studio, and the table it produced is a screenshot rather than an actual table. I will write my own helper function for producing a result table.
+*  Also wrote helper functions for performing g:Profiler query and summarising query results.
 == Conclusion and outlook ==
 
 
