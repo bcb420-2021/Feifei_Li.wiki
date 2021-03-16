@@ -242,20 +242,18 @@ Time estimated: 3 h; taken 4 h;<br/>
 Date started: 2021-03-12; completed: 2021-03-12 <br/>
 
 == Objective ==
-: ... 
+: Perform ORA in R.
 
 == Progress == 
 
-=== Activity 1 === 
+=== Gene list to use === 
 : ... 
-=== Activity 2 ===
+=== ORA tool ===
 : ... 
+=== Parameter ===
 
 
 == Conclusion and outlook ==
-
-
-== References == 
 
 
 = 5.6 Interpreting Results =
@@ -280,7 +278,6 @@ Date started: 2021-03-12; completed: 2021-03-16 <br/>
 == Conclusion and outlook ==
 
 
-== References ==
 
 = 5.7 Code Refactoring =
 
@@ -292,11 +289,11 @@ Date started: 2021-03-13; completed: 2021-03-16 <br/>
 
 == Progress == 
 
-=== Activity 1 === 
+=== Extract Code for Nomalising Counts === 
 : ... 
-=== Activity 2 ===
+=== Exract Code for Plotting ===
 : ... 
-
+=== Wrapper for g:Profiler Functions ===
 
 == Conclusion and outlook ==
 
