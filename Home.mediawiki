@@ -8,6 +8,7 @@ The Wiki page of this repository is dedicated to documenting activities as the c
 
 == Compiled R Notebook ==
 # [https://github.com/bcb420-2021/Feifei_Li/blob/main/data_processing.html Data set selection and initial Processing]
+# [https://raw.githubusercontent.com/bcb420-2021/Feifei_Li/main/A2_Feifei_Li.html Differential Expression Analysis and Preliminary ORA on COVID-19 Signature Genes]
 
 == BCB420 Journal entries ==
 # [https://github.com/bcb420-2021/Feifei_Li/wiki/1.-General-Course-Prep General Course Prep]
