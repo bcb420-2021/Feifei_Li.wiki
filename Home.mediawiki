@@ -42,3 +42,4 @@ The Wiki page of this repository is dedicated to documenting activities as the c
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/5.-Differential-Gene-expression-and-Preliminary-ORA#55-thresholded-enrichmentover-representation-analysis-ora 5.5 Thresholded Enrichment/Over-representation Analysis (ORA)]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/5.-Differential-Gene-expression-and-Preliminary-ORA#56-interpreting-results 5.6 Interpreting Results]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/5.-Differential-Gene-expression-and-Preliminary-ORA#57-code-refactoring 5.7 Code Refactoring]
+# [https://github.com/bcb420-2021/Feifei_Li/wiki/6.-Data-set-Pathway-and-Network-Analysis 6. Data set Pathway and Network Analysis]
