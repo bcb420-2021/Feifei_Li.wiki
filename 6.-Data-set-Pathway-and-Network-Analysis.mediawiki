@@ -1,7 +1,7 @@
-= 6.1 =
+= 6.1 Homework assignment - Practise using GSEA =
 
-Time estimated: XXX h; taken XXX h;<br/>  
-Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
+Time estimated: 1 h; taken XXX h;<br/>  
+Date started: 2021-03-19; completed: 2021-03-DD <br/>
 
 == Objective ==
 : ... 
