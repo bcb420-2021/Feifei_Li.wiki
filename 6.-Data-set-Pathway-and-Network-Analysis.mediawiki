@@ -4,8 +4,7 @@ Time estimated: 1 h; taken XXX h;<br/>
 Date started: 2021-03-19; completed: 2021-03-DD <br/>
 
 == Objective ==
-: ... 
-
+: Perform a GSEA pre-ranked analysis on a given ranked gene list comparing mesenchymal and immunoreactive ovarian cancer subtypes.
 == Progress == 
 
 === Activity 1 === 
