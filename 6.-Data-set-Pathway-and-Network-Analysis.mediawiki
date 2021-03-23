@@ -8,7 +8,7 @@ Date started: 2021-03-23; completed: 2021-03-23 <br/>
 == Progress == 
 
 === Download Bader Lab Genesets === 
-
+Download the Bader Lab geneset of GOBP using R command:
 ```r
 gmt_url   <- "http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/"
 # list all the files on the server
@@ -45,7 +45,7 @@ download.file(paste(gmt_url, gmt_file, sep = ""),
 === Interpreting GSEA Result ===
 
 * '''''Explain the reasons for using each of the above parameters.'''''
-*
+* We used the Bader Lab gene set because they download gene sets from GO monthly. This guarantees that we are using the latest data for our analysis. In addition, Bader Lab gene sets provide us with the option to exclude GO terms with IEA, which are not human-reviewed and thus have poor annotation quality. The max size for gene sets was set to 500 because GO terms are propagated: this means that if we include genesets of larger sizes, we would get results that are too general, less informative, and include information in gene sets of smaller sizes. The min size was set to 15 because we also don't want GO terms that are too specific. The number of permutations was set to 1000 (default value, highest) because GSEA estimates the statistical significance of the enrichment scores by a permutation test; the more number of permutations the more precise the GSEA result.
 * '''''What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:'''''
 *
 ** '''''What is its pvalue, ES, NES and FDR associated with it?'''''
