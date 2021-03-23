@@ -1,14 +1,40 @@
 = 6.1 Homework assignment - Practise using GSEA =
 
 Time estimated: 1 h; taken XXX h;<br/>  
-Date started: 2021-03-19; completed: 2021-03-DD <br/>
+Date started: 2021-03-23; completed: 2021-03-DD <br/>
 
 == Objective ==
 : Perform a GSEA pre-ranked analysis on a given ranked gene list comparing mesenchymal and immunoreactive ovarian cancer subtypes.
 == Progress == 
 
-=== Activity 1 === 
-: ... 
+=== Pull Base Image with EM pipeline === 
+```
+docker run -v ${PWD}:/home/rstudio/project -e PASSWORD=password -p 8787:8787 `
+--add-host "localhost:[my IPv4 address]" `
+risserlin/em_base_image
+```
+
+=== Download Bader Lab Genesets === 
+
+```r
+gmt_url = "http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/"
+# list all the files on the server
+filenames = getURL(gmt_url)
+tc = textConnection(filenames)
+contents = readLines(tc)
+close(tc)
+# get the gmt that has all the pathways and does not include terms inferred from
+# electronic annotations(IEA) start with gmt file that has pathways only
+rx = gregexpr("(?<=<a href=\")(.*.GOBP_AllPathways_no_GO_iea.*.)(.gmt)(?=\">)", contents, 
+    perl = TRUE)
+gmt_file = unlist(regmatches(contents, rx))
+dest_gmt_file <- file.path(data_dir, gmt_file)
+download.file(paste(gmt_url, gmt_file, sep = ""), destfile = dest_gmt_file)
+```
+
+
+=== GSEA === 
+
 === Interpreting GSEA Result ===
 
 * '''''Explain the reasons for using each of the above parameters.'''''
