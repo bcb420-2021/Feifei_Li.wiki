@@ -1,39 +1,46 @@
 = 6.1 Homework assignment - Practise using GSEA =
 
-Time estimated: 1 h; taken XXX h;<br/>  
-Date started: 2021-03-23; completed: 2021-03-DD <br/>
+Time estimated: 1 h; taken 2 h;<br/>  
+Date started: 2021-03-23; completed: 2021-03-23 <br/>
 
 == Objective ==
 : Perform a GSEA pre-ranked analysis on a given ranked gene list comparing mesenchymal and immunoreactive ovarian cancer subtypes.
 == Progress == 
 
-=== Pull Base Image with EM pipeline === 
-```
-docker run -v ${PWD}:/home/rstudio/project -e PASSWORD=password -p 8787:8787 `
---add-host "localhost:[my IPv4 address]" `
-risserlin/em_base_image
-```
-
 === Download Bader Lab Genesets === 
 
 ```r
-gmt_url = "http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/"
+gmt_url   <- "http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/"
 # list all the files on the server
-filenames = getURL(gmt_url)
-tc = textConnection(filenames)
-contents = readLines(tc)
+filenames <- RCurl::getURL(gmt_url)
+tc        <- textConnection(filenames)
+contents  <- readLines(tc)
 close(tc)
-# get the gmt that has all the pathways and does not include terms inferred from
+# get the gmt that has all the pathways and excludes terms inferred from
 # electronic annotations(IEA) start with gmt file that has pathways only
-rx = gregexpr("(?<=<a href=\")(.*.GOBP_AllPathways_no_GO_iea.*.)(.gmt)(?=\">)", contents, 
-    perl = TRUE)
-gmt_file = unlist(regmatches(contents, rx))
-dest_gmt_file <- file.path(data_dir, gmt_file)
-download.file(paste(gmt_url, gmt_file, sep = ""), destfile = dest_gmt_file)
+rx <- gregexpr("(?<=<a href=\")(.*.GOBP_AllPathways_no_GO_iea.*.)(.gmt)(?=\">)",
+              contents, 
+              perl = TRUE)
+gmt_file      <- unlist(regmatches(contents, rx))
+dest_gmt_file <- file.path("./data", gmt_file)
+download.file(paste(gmt_url, gmt_file, sep = ""),
+              destfile = dest_gmt_file)
 ```
 
+=== Run GSEAPreranked === 
 
-=== GSEA === 
+# In '''Load Data''', use '''Method 1''' to browse for files
+# Import the ranked file and the downloaded gene set file
+# Go to '''Run GSEAPreranked''' under '''Tools''':
+## Required fields:
+### use the imported gene set file for '''Gene sets database
+### 1000 for '''Number of permutations''' (default maximum)
+### use the imported ranked list for '''Ranked List'''...
+### ⚠️ Set '''Collapse/Remap to gene symbols''' to '''No_Collapse'''
+### Select '''Human_HGNC_ID_MSigDB.v7.3.chip''' for '''Chip platform'''
+## Basic fields:
+### 500 for max size and 150 for min size
+# Run
 
 === Interpreting GSEA Result ===
 
