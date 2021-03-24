@@ -51,7 +51,23 @@ download.file(paste(gmt_url, gmt_file, sep = ""),
 # '''''How many genes in its leading edge?'''''
 # '''''What is the top gene associated with this geneset?'''''
 
+* '''Mesenchymal''' subtype
+** <code>HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION</code>
+*** p-value: ~0.0
+*** ES: 0.8635254
+*** NES: 2.549866
+*** FDR: ~0.0
+*** Leading-edge genes: 82
+*** Top gene: FBN1
+
+* '''Immunoreactive''' subtype
+** <code>HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE</code>
+*** p-value: ~0.0
+*** ES: -0.85694104
+*** NES: -2.9616027
+*** FDR: ~0.0
+*** Leading-edge genes: 58
+*** Top gene: GBP4
 
 == Conclusion and outlook ==
-... 
-== References == 
+* TODO: In fact I'm not sure about whether <code>phenotype na pos</code> or <code>phenotype na neg</code> represents the immunoreactive subtype; need to ask the instructor.
