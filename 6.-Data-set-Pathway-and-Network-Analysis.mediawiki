@@ -76,13 +76,117 @@ download.file(paste(gmt_url, gmt_file, sep = ""),
 == References ==
 Reimand, J., Isserlin, R., Voisin, V. et al. Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap. Nat Protoc 14, 482–517 (2019). https://doi.org/10.1038/s41596-018-0103-9
 
-= 6.2 Set up Introduction =
+
+= 6.2 Attempt to run the example R Notebook for EM pipeline and Cystoscape =
+
+Time estimated: 2 h; taken 6 h;<br/>  
+Date started: 2021-03-22; completed: 2021-03-28 <br/>
+
+== Objective ==
+: Try to run and understand the R script for running GSEA and visualising with Cystoscape from R.
+
+== Progress == 
+
+=== Activity 1 === 
+: ... 
+=== Activity 2 ===
+: ... 
+
+
+== Conclusion and outlook ==
+... 
+== References == 
+
+
+= 6.3 Set up Introduction =
 
 Time estimated: XXX h; taken XXX h;<br/>  
 Date started: 2021-03-29; completed: 2021-03-DD <br/>
 
 == Objective ==
-: Prepare a introduction to the work donw in assignment 1 and 2 for assignment 3.
+: Prepare an introduction to the work donw in assignment 1 and 2 for assignment 3.
+
+== Progress == 
+
+=== Activity 1 === 
+: ... 
+=== Activity 2 ===
+: ... 
+
+== Conclusion and outlook ==
+... 
+== References ==
+Xie, Y. X. (2012, January 18). Child documents. Knitr: Elegant, Flexible, and Fast Dynamic Report Generation with R. https://yihui.org/knitr/demo/child/
+
+= 6.4 Non-thresholded GSEA =
+
+Time estimated: XXX h; taken XXX h;<br/>  
+Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
+
+== Objective ==
+: ... 
+
+== Progress == 
+
+=== Activity 1 === 
+: ... 
+=== Activity 2 ===
+: ... 
+
+
+== Conclusion and outlook ==
+... 
+== References == 
+
+= 6.5 Visualize GSEA Result in Cytoscape =
+
+Time estimated: XXX h; taken XXX h;<br/>  
+Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
+
+== Objective ==
+: ... 
+
+== Progress == 
+
+=== Activity 1 === 
+: ... 
+=== Activity 2 ===
+: ... 
+
+
+== Conclusion and outlook ==
+... 
+== References == 
+
+
+= 6.6 Post Analysis =
+
+Time estimated: XXX h; taken XXX h;<br/>  
+Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
+
+== Objective ==
+: ... 
+
+== Progress == 
+
+=== Activity 1 === 
+: ... 
+=== Activity 2 ===
+: ... 
+
+
+== Conclusion and outlook ==
+... 
+== References == 
+
+
+= 6.7 =
+
+Time estimated: XXX h; taken XXX h;<br/>  
+Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
+
+== Objective ==
+: ... 
 
 == Progress == 
 
