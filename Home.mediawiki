@@ -43,4 +43,4 @@ The Wiki page of this repository is dedicated to documenting activities as the c
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/5.-Differential-Gene-expression-and-Preliminary-ORA#56-interpreting-results Interpreting Results]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/5.-Differential-Gene-expression-and-Preliminary-ORA#57-code-refactoring Code Refactoring]
 # [https://github.com/bcb420-2021/Feifei_Li/wiki/6.-Data-set-Pathway-and-Network-Analysis Data set Pathway and Network Analysis]
-## Homework assignment - Practise using GSEA
+## [https://github.com/bcb420-2021/Feifei_Li/wiki/6.-Data-set-Pathway-and-Network-Analysis#61-homework-assignment---practise-using-gsea Homework assignment - Practise using GSEA]
