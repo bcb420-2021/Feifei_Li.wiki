@@ -87,7 +87,7 @@ Date started: 2021-03-22; completed: 2021-03-28 <br/>
 
 == Progress == 
 
-=== Pull Cytoscape WorkFlows  === 
+=== Pull Cytoscape WorkFlows === 
 * Pull the repo <code>Cytoscape_workflows</code> form Bader Lab:
 ```
 git clone https://github.com/BaderLab/Cytoscape_workflows.git
@@ -96,16 +96,26 @@ git clone https://github.com/BaderLab/Cytoscape_workflows.git
 === Pull EM Base Image ===
 : Running this command in PowerShell under the working directory will automatically pull the base image containing GSEA command line version:
 ```powershell
-docker run -v ${PWD}\Cytoscape_workflows\EnrichmentMapPipeline:/home/rstudio/project -e PASSWORD=password -p 8787:8787 `
+docker run -v ${PWD}\Cytoscape_workflows:/home/rstudio/project -e PASSWORD=password -p 8787:8787 `
 --add-host "localhost:<nope>" `
 risserlin/em_base_image
 ```
 
 === Specify Parameters ===
+* Add parameter <code>host_machine_dir: E:\BCB420\Cytoscape_workflows</code> as instructed
+** No need to escape backslashes in the file path since R will automatically do this.
 
+=== Install Required Software ===
 
-=== ? ===
+* Install Cytoscape on my PC
+* Install Cytoscape apps required to run EM pipeline:
+** EnrichmentMap, version 3.1 or higher
+** Clustermaker2, version 0.9.5 or higher
+** WordCloud, version 3.1.0 or higher
+** AutoAnnotate, version 1.2.0 or higher
 
+=== Compile Notebook ===
+: Knit <code>Protocol2_createEM.Rmd</code>
 
 
 == Conclusion and outlook ==
