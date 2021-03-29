@@ -70,4 +70,28 @@ download.file(paste(gmt_url, gmt_file, sep = ""),
 *** Top gene: GBP4
 
 == Conclusion and outlook ==
-* TODO: In fact I'm not sure about whether <code>phenotype na pos</code> or <code>phenotype na neg</code> represents the immunoreactive subtype; need to ask the instructor.
+* <s>TODO: In fact I'm not sure about whether <code>phenotype na pos</code> or <code>phenotype na neg</code> represents the immunoreactive subtype; need to ask the instructor.</s>
+** UPDATE 2021-03-29: Just read the paper and found that this is the example used in the paper (see Reference). <code>na_pos</code> is predefined as '''mesenchymal''' subtype and <code>na_neg</code> is immunoreactive.
+
+== References ==
+Reimand, J., Isserlin, R., Voisin, V. et al. Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap. Nat Protoc 14, 482–517 (2019). https://doi.org/10.1038/s41596-018-0103-9
+
+= 6.2 =
+
+Time estimated: XXX h; taken XXX h;<br/>  
+Date started: 2021-03-29; completed: 2021-MM-DD <br/>
+
+== Objective ==
+: ... 
+
+== Progress == 
+
+=== Activity 1 === 
+: ... 
+=== Activity 2 ===
+: ... 
+
+
+== Conclusion and outlook ==
+... 
+== References == 
