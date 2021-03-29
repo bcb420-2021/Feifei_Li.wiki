@@ -87,10 +87,25 @@ Date started: 2021-03-22; completed: 2021-03-28 <br/>
 
 == Progress == 
 
-=== Activity 1 === 
-: ... 
-=== Activity 2 ===
-: ... 
+=== Pull Cytoscape WorkFlows  === 
+* Pull the repo <code>Cytoscape_workflows</code> form Bader Lab:
+```
+git clone https://github.com/BaderLab/Cytoscape_workflows.git
+```
+
+=== Pull EM Base Image ===
+: Running this command in PowerShell under the working directory will automatically pull the base image containing GSEA command line version:
+```powershell
+docker run -v ${PWD}\Cytoscape_workflows\EnrichmentMapPipeline:/home/rstudio/project -e PASSWORD=password -p 8787:8787 `
+--add-host "localhost:<nope>" `
+risserlin/em_base_image
+```
+
+=== Specify Parameters ===
+
+
+=== ? ===
+
 
 
 == Conclusion and outlook ==
