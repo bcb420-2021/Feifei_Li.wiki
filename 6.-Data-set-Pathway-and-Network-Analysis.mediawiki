@@ -79,8 +79,8 @@ Reimand, J., Isserlin, R., Voisin, V. et al. Pathway enrichment analysis and vis
 
 = 6.2 Attempt to run the example R Notebook for EM pipeline and Cystoscape =
 
-Time estimated: 2 h; taken 6 h;<br/>  
-Date started: 2021-03-22; completed: 2021-03-28 <br/>
+Time estimated: 2 h; taken 12 h;<br/>  
+Date started: 2021-03-22; completed: 2021-04-01 <br/>
 
 == Objective ==
 : Try to run and understand the R script for running GSEA and visualising with Cystoscape from R.
@@ -115,12 +115,13 @@ risserlin/em_base_image
 ** AutoAnnotate, version 1.2.0 or higher
 
 === Compile Notebook ===
-: Knit <code>Protocol2_createEM.Rmd</code>
-
-
-== Conclusion and outlook ==
-... 
-== References == 
+* Knit <code>Protocol2_createEM.Rmd</code>
+* Failed
+** Reason: <code>Protocol2_createEM.Rmd</code> is dedicated to 3.3.2 beta version of EnrichmentMap app, while the release available in Cytoscape is 3.3.1. Intall the [https://github.com/BaderLab/EnrichmentMapApp/releases/tag/v3.3.2-BETA1 beta bulid] instead.
+* Knit <code>Protocol2_createEM.Rmd</code>
+* Failed
+** Reason: MS-DOS file paths currently cannot be directly parsed from docker to EnrichmentMap.
+** Wrote a helper function to manually map the docker directory to the host machine directry.
 
 
 = 6.3 Set up Introduction =
