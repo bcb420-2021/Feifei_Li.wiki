@@ -126,21 +126,18 @@ risserlin/em_base_image
 
 = 6.3 Set up Introduction =
 
-Time estimated: XXX h; taken XXX h;<br/>  
-Date started: 2021-03-29; completed: 2021-03-DD <br/>
+Time estimated: 2 h; taken 4 h;<br/>  
+Date started: 2021-03-29; completed: 2021-03-30 <br/>
 
 == Objective ==
 : Prepare an introduction to the work donw in assignment 1 and 2 for assignment 3.
 
 == Progress == 
 
-=== Activity 1 === 
-: ... 
-=== Activity 2 ===
-: ... 
+* Created a child notebook for the introduction to my work done in A1
+* Created a child notebook for the introduction to my work done in A2
+* Wrote a separate R script to run differential expression analysis for A3
 
-== Conclusion and outlook ==
-... 
 == References ==
 Xie, Y. X. (2012, January 18). Child documents. Knitr: Elegant, Flexible, and Fast Dynamic Report Generation with R. https://yihui.org/knitr/demo/child/
 
