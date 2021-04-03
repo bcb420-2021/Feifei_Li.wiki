@@ -143,11 +143,11 @@ Xie, Y. X. (2012, January 18). Child documents. Knitr: Elegant, Flexible, and Fa
 
 = 6.4 Non-thresholded GSEA =
 
-Time estimated: XXX h; taken XXX h;<br/>  
-Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
+Time estimated: 2 h; taken 3 h;<br/>  
+Date started: 2021-03-30; completed: 2021-03-30 <br/>
 
 == Objective ==
-: ... 
+: Run GSEA from R.
 
 == Progress == 
 
@@ -163,8 +163,8 @@ Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
 
 = 6.5 Visualize GSEA Result in Cytoscape =
 
-Time estimated: XXX h; taken XXX h;<br/>  
-Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
+Time estimated: 3 h; taken 7sofar h;<br/>  
+Date started: 2021-03-30; completed: 2021-04-DD <br/>
 
 == Objective ==
 : ... 
