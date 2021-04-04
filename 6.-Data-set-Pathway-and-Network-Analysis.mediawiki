@@ -151,15 +151,72 @@ Date started: 2021-03-30; completed: 2021-03-30 <br/>
 
 == Progress == 
 
-=== Activity 1 === 
-: ... 
-=== Activity 2 ===
-: ... 
-
+* Wrote a R code snippet to download annotation genesets from Bader Lab
+* Wrote a R code snippet to perform GSEA from R via GSEA command line tool 4.1.0
 
 == Conclusion and outlook ==
-... 
-== References == 
+* GSEA result summary
+{| class="wikitable" style="text-align:center;"
+|- style="font-weight:bold;"
+! Statistics
+! na_pos
+! na_neg
+|-
+| style="font-weight:bold;" | up-regulated
+| 5994
+| 11503
+|-
+| style="font-weight:bold;" | FDR < 0.25
+| 299
+| 1537
+|-
+| style="font-weight:bold;" | nominal p-value < 0.01
+| 314
+| 914
+|-
+| style="font-weight:bold;" | nominal p-value < 0.05
+| 659
+| 1950
+|-
+| style="font-weight:bold;" | top geneset associated
+| TRANSLATIONAL INITIATION GOBP GO:0006413
+| HALLMARK_INTERFERON_ALPHA_RESPONSE MSIGDB_C2 HALLMARK_INTERFERON_ALPHA_RESPONSE
+|}
+
+* GSEA Statistics of the top genes of nas_pos and na_neg
+{| class="wikitable" style="text-align:center;"
+|- style="font-weight:bold;"
+! GSEA Statistics
+! TRANSLATIONAL INITIATION GOBP GO:0006413
+! HALLMARK_INTERFERON_ALPHA_RESPONSE MSIGDB_C2 HALLMARK_INTERFERON_ALPHA_RESPONSE
+|-
+| style="font-weight:bold;" | Enrichment Score (ES)
+| 0.7147206
+| -0.6752788
+|-
+| style="font-weight:bold;" | Normalized Enrichment Score (NES)
+| 2.9827669
+| -2.4945803
+|-
+| style="font-weight:bold;" | FDR
+| 0.0
+| 0.0
+|-
+| style="font-weight:bold;" | Nominal P Value
+| 0.0
+| 0.0
+|-
+| style="font-weight:bold;" | Leading-edge Genes
+| 82
+| 80
+|-
+| style="font-weight:bold;" | Top Gene
+| EIF4B: Eukaryotic translation initiation factor 4B
+| EPSTI1: Epithelial stromal interaction 1
+|}
+== References ==
+Reimand, J., Isserlin, R., Voisin, V. et al. Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap. Nat Protoc 14, 482–517 (2019). https://doi.org/10.1038/s41596-018-0103-9
+
 
 = 6.5 Visualize GSEA Result in Cytoscape =
 
@@ -180,12 +237,12 @@ Date started: 2021-03-30; completed: 2021-04-DD <br/>
 == Conclusion and outlook ==
 I cried.
 == References == 
-
+Reimand, J., Isserlin, R., Voisin, V. et al. Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap. Nat Protoc 14, 482–517 (2019). https://doi.org/10.1038/s41596-018-0103-9
 
 = 6.6 Post Analysis =
 
 Time estimated: XXX h; taken XXX h;<br/>  
-Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
+Date started: 2021-04-DD; completed: 2021-04-DD <br/>
 
 == Objective ==
 : ... 
