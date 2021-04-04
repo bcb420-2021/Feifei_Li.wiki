@@ -231,7 +231,7 @@ Date started: 2021-03-30; completed: 2021-04-DD <br/>
 
 === Produce a Initial Network  === 
 * Wrote helper functions to retrieve a screenshot of the network from Cytoscape
-=== Activity 2 ===
+=== Collapse Network to A Theme ===
 : ... 
 
 
