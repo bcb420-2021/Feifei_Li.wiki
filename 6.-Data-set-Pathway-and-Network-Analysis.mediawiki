@@ -134,9 +134,9 @@ Date started: 2021-03-29; completed: 2021-03-30 <br/>
 
 == Progress == 
 
-* Created a child notebook for the introduction to my work done in A1
-* Created a child notebook for the introduction to my work done in A2
-* Wrote a separate R script to run differential expression analysis for A3
+# Created a child notebook for the introduction to my work done in A1
+# Created a child notebook for the introduction to my work done in A2
+# Wrote a separate R script to run differential expression analysis for A3
 
 == References ==
 Xie, Y. X. (2012, January 18). Child documents. Knitr: Elegant, Flexible, and Fast Dynamic Report Generation with R. https://yihui.org/knitr/demo/child/
@@ -151,8 +151,9 @@ Date started: 2021-03-30; completed: 2021-03-30 <br/>
 
 == Progress == 
 
-* Wrote a R code snippet to download annotation genesets from Bader Lab
-* Wrote a R code snippet to perform GSEA from R via GSEA command line tool 4.1.0
+# Review enrichment map workflow
+# Wrote a R code snippet to download annotation genesets from Bader Lab
+# Wrote a R code snippet to perform GSEA from R via GSEA command line tool 4.1.0
 
 == Conclusion and outlook ==
 * GSEA result summary
