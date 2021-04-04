@@ -225,12 +225,12 @@ Time estimated: 3 h; taken 7sofar h;<br/>
 Date started: 2021-03-30; completed: 2021-04-DD <br/>
 
 == Objective ==
-: ... 
+: Create a network from the GSEA result, and produce an annotated enrichment map.
 
 == Progress == 
 
-=== Activity 1 === 
-: ... 
+=== Produce a Initial Network  === 
+* Wrote helper functions to retrieve a screenshot of the network from Cytoscape
 === Activity 2 ===
 : ... 
 
