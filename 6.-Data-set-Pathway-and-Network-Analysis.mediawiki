@@ -236,7 +236,9 @@ Date started: 2021-03-30; completed: 2021-04-DD <br/>
 
 
 == Conclusion and outlook ==
-I cried.
+* I cried.
+* For Cytoscape commands, no space is allowed before <code>=</code>, or otherwise Cytoscape will report error: <code>Error handling command "Failed to find command namespace:</code>
+
 == References == 
 Reimand, J., Isserlin, R., Voisin, V. et al. Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap. Nat Protoc 14, 482–517 (2019). https://doi.org/10.1038/s41596-018-0103-9
 
