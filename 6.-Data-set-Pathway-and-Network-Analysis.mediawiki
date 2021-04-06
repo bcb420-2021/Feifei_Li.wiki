@@ -221,22 +221,53 @@ Reimand, J., Isserlin, R., Voisin, V. et al. Pathway enrichment analysis and vis
 
 = 6.5 Visualize GSEA Result in Cytoscape =
 
-Time estimated: 3 h; taken 7sofar h;<br/>  
-Date started: 2021-03-30; completed: 2021-04-DD <br/>
+Time estimated: 3 h; taken 10 h;<br/>  
+Date started: 2021-03-30; completed: 2021-04-05 <br/>
 
 == Objective ==
-: Create a network from the GSEA result, and produce an annotated enrichment map.
+: Create a network from the GSEA result, and produce an annotated enrichment map via Cytoscape automation.
 
 == Progress == 
 
 === Produce a Initial Network  === 
-* Wrote helper functions to retrieve a screenshot of the network from Cytoscape
+* Wrote helper functions to map docker project directory to the local host working directory for Windows and MacOS/Linux respectively
+* Wrote helper functions to take a screenshot of a network created in Cytoscape
+* Create a Cytoscape command to build an enrichment map from R via CyREST:
+```r
+cur_network_name <- paste(analysis_name,
+                          pvalue_gsea_threshold,
+                          qvalue_gsea_threshold,
+                          sep = "_")
+em_command <- paste('enrichmentmap build',
+                    'analysisType=',        '"gsea"',
+                    'networkName=',         paste0('"', cur_network_name, '"'),
+                    'gmtFile=',             gmt_file_path,
+                    'pvalue=',              pvalue_gsea_threshold, 
+                    'qvalue=',              qvalue_gsea_threshold,
+                    'similaritycutoff=',    similarity_coe_cutoff,
+                    'coefficients=',        similarity_coe_type,
+                    'ranksDataset1=',       gsea_rnk_file,
+                    'enrichmentsDataset1=', gsea_results_fname, 
+                    'filterByExpressions=', 'false',
+                    sep = " ")
+em_response <- RCy3::commandsGET(em_command)
+```
 === Collapse Network to A Theme ===
-: ... 
+* Collapse the network in to a theme network using AutoAnnotation:
+```r
+aa_command <- paste("autoannotate",             "annotate-clusterBoosted",
+                    "network=",                 cur_suid,
+                    "clusterAlgorithm=",        "MCL",
+                    "edgeWeightColumn=",        "EnrichmentMap::similarity_coefficient",
+                    "labelColumn=",             "EnrichmentMap::GS_DESCR",
+                    "maxWords=",                "3",
+                    "useClusterMaker=",         "true",
+                    "createSingletonClusters=", "false")
+aa_response <- RCy3::commandsRun(aa_command)
+```
 
 
 == Conclusion and outlook ==
-* I cried.
 * For Cytoscape commands, no space is allowed before <code>=</code>, or otherwise Cytoscape will report error: <code>Error handling command "Failed to find command namespace:</code>
 
 == References == 
@@ -244,8 +275,8 @@ Reimand, J., Isserlin, R., Voisin, V. et al. Pathway enrichment analysis and vis
 
 = 6.6 Post Analysis =
 
-Time estimated: XXX h; taken XXX h;<br/>  
-Date started: 2021-04-DD; completed: 2021-04-DD <br/>
+Time estimated: 5 h; taken 6 h;<br/>  
+Date started: 2021-04-05; completed: 2021-04-06 <br/>
 
 == Objective ==
 : ... 
@@ -261,24 +292,6 @@ Date started: 2021-04-DD; completed: 2021-04-DD <br/>
 == Conclusion and outlook ==
 ... 
 == References == 
+Tremblay ME, Madore C, Bordeleau M, Tian L, Verkhratsky A. Neuropathobiology of COVID-19: The Role for Glia. Front Cell Neurosci. 2020 Nov 11;14:592214. doi: 10.3389/fncel.2020.592214. PMID: 33304243; PMCID: PMC7693550.<br>
+Jeffrey R Strich, Marcos J Ramos-Benitez, Davide Randazzo, Sydney R Stein, Ashley Babyak, Richard T Davey, Anthony F Suffredini, Richard W Childs, Daniel S Chertow, Fostamatinib Inhibits Neutrophils Extracellular Traps Induced by COVID-19 Patient Plasma: A Potential Therapeutic, The Journal of Infectious Diseases, Volume 223, Issue 6, 15 March 2021, Pages 981–984, https://doi.org/10.1093/infdis/jiaa789
 
-
-= 6.7 =
-
-Time estimated: XXX h; taken XXX h;<br/>  
-Date started: 2021-MM-DD; completed: 2021-MM-DD <br/>
-
-== Objective ==
-: ... 
-
-== Progress == 
-
-=== Activity 1 === 
-: ... 
-=== Activity 2 ===
-: ... 
-
-
-== Conclusion and outlook ==
-... 
-== References == 
