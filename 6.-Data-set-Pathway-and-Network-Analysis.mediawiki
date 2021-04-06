@@ -328,7 +328,8 @@ aa_response <- RCy3::commandsRun(aa_command)
 
 == References == 
 Reimand, J., Isserlin, R., Voisin, V. et al. Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap. Nat Protoc 14, 482–517 (2019). https://doi.org/10.1038/s41596-018-0103-9<br>
-Gustavsen JA, Pai S, Isserlin R et al. RCy3: Network biology using Cytoscape from within R [version 3; peer review: 3 approved]. F1000Research 2019, 8:1774 (https://doi.org/10.12688/f1000research.20887.3)
+Gustavsen JA, Pai S, Isserlin R et al. RCy3: Network biology using Cytoscape from within R [version 3; peer review: 3 approved]. F1000Research 2019, 8:1774 (https://doi.org/10.12688/f1000research.20887.3)<br>
+Tremblay ME, Madore C, Bordeleau M, Tian L, Verkhratsky A. Neuropathobiology of COVID-19: The Role for Glia. Front Cell Neurosci. 2020 Nov 11;14:592214. doi: 10.3389/fncel.2020.592214. PMID: 33304243; PMCID: PMC7693550.
 
 = 6.6 Post Analysis =
 
@@ -336,19 +337,41 @@ Time estimated: 5 h; taken 6 h;<br/>
 Date started: 2021-04-05; completed: 2021-04-06 <br/>
 
 == Objective ==
-: ... 
+: Perform a post analysis using DrugBank gene set data from Bader Lab.
 
 == Progress == 
 
-=== Activity 1 === 
-: ... 
-=== Activity 2 ===
-: ... 
-
+=== Peginterferon alfa-2a === 
+* Add peginterferon alfa-2a gene set data as a signature gene set
+** A drug repurposed by the original paper.
+* Parameter used:
+{| class="wikitable" style="font-weight:bold; text-align:center;"
+|-
+! Drug
+! Test
+! test statistics
+|- style="font-weight:normal;"
+| Peginterferon alfa-2a
+| Mann–Whitney (One-sided Less)
+| 0.0775
+|}
+=== Examine Top Drug ===
+{| class="wikitable" style="font-weight:bold; text-align:center;"
+|-
+! Drug
+! Test
+! test statistics
+|- style="font-weight:normal;"
+| Fostamatinib
+| Mann–Whitney (One-sided Less)
+| 1.1223e-5
+|}
 
 == Conclusion and outlook ==
-... 
+* Fostamatinib turned up as a top drug in the left-tail Mann-Whitney test
+* Pathways of peginterferon alfa-2a did not reveal novel pathways that explain variability of type I interferon activity in COVID-19 patients.
+* Analysis on pathways of positive regulation of astrocyte chemotaxis GO:2000464 appears to be a better idea than drug target analysis, but I don't have enough time to try the second post analysis. I bet on the wrong horse.
+
 == References == 
-Tremblay ME, Madore C, Bordeleau M, Tian L, Verkhratsky A. Neuropathobiology of COVID-19: The Role for Glia. Front Cell Neurosci. 2020 Nov 11;14:592214. doi: 10.3389/fncel.2020.592214. PMID: 33304243; PMCID: PMC7693550.<br>
 Jeffrey R Strich, Marcos J Ramos-Benitez, Davide Randazzo, Sydney R Stein, Ashley Babyak, Richard T Davey, Anthony F Suffredini, Richard W Childs, Daniel S Chertow, Fostamatinib Inhibits Neutrophils Extracellular Traps Induced by COVID-19 Patient Plasma: A Potential Therapeutic, The Journal of Infectious Diseases, Volume 223, Issue 6, 15 March 2021, Pages 981–984, https://doi.org/10.1093/infdis/jiaa789
 
