@@ -395,4 +395,3 @@ docker run --rm -t -v ${PWD}:/home/rstudio/projects --add-host "localhost:<my_lo
 
 
 == Conclusion and outlook ==
-```
