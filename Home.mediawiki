@@ -46,3 +46,7 @@ The Wiki page of this repository is dedicated to documenting activities as the c
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/6.-Data-set-Pathway-and-Network-Analysis#61-homework-assignment---practise-using-gsea Homework assignment - Practise using GSEA]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/6.-Data-set-Pathway-and-Network-Analysis#62-attempt-to-run-the-example-r-notebook-for-em-pipeline-and-cystoscape Attempt to run the example R Notebook for EM pipeline and Cystoscape]
 ## [https://github.com/bcb420-2021/Feifei_Li/wiki/6.-Data-set-Pathway-and-Network-Analysis#63-set-up-introduction Set up Introduction]
+## [https://github.com/bcb420-2021/Feifei_Li/wiki/6.-Data-set-Pathway-and-Network-Analysis#64-non-thresholded-gsea Non-thresholded GSEA]
+## [https://github.com/bcb420-2021/Feifei_Li/wiki/6.-Data-set-Pathway-and-Network-Analysis#65-visualize-gsea-result-in-cytoscape Visualize GSEA Result in Cytoscape]
+## [https://github.com/bcb420-2021/Feifei_Li/wiki/6.-Data-set-Pathway-and-Network-Analysis#66-post-analysis Post Analysis]
+## [https://github.com/bcb420-2021/Feifei_Li/wiki/6.-Data-set-Pathway-and-Network-Analysis#67-compiling-notebook Compiling Notebook]
