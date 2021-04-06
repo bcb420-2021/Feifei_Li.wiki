@@ -375,7 +375,6 @@ Date started: 2021-04-05; completed: 2021-04-06 <br/>
 == References == 
 Jeffrey R Strich, Marcos J Ramos-Benitez, Davide Randazzo, Sydney R Stein, Ashley Babyak, Richard T Davey, Anthony F Suffredini, Richard W Childs, Daniel S Chertow, Fostamatinib Inhibits Neutrophils Extracellular Traps Induced by COVID-19 Patient Plasma: A Potential Therapeutic, The Journal of Infectious Diseases, Volume 223, Issue 6, 15 March 2021, Pages 981–984, https://doi.org/10.1093/infdis/jiaa789
 
-```
 = 6.7 Compiling Notebook =
 
 Time estimated: 1 h; taken XXX h;<br/>  
