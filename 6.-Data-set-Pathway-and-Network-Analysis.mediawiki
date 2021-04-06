@@ -375,3 +375,25 @@ Date started: 2021-04-05; completed: 2021-04-06 <br/>
 == References == 
 Jeffrey R Strich, Marcos J Ramos-Benitez, Davide Randazzo, Sydney R Stein, Ashley Babyak, Richard T Davey, Anthony F Suffredini, Richard W Childs, Daniel S Chertow, Fostamatinib Inhibits Neutrophils Extracellular Traps Induced by COVID-19 Patient Plasma: A Potential Therapeutic, The Journal of Infectious Diseases, Volume 223, Issue 6, 15 March 2021, Pages 981–984, https://doi.org/10.1093/infdis/jiaa789
 
+```
+= 6.7 Compiling Notebook =
+
+Time estimated: 1 h; taken XXX h;<br/>  
+Date started: 2021-04-06; completed: 2021-04- <br/>
+
+== Objective ==
+: Successfully compile <code>A3_Feifei_Li.Rmd</code> in my Github local repository.
+
+== Progress == 
+
+=== Compile === 
+: Execute the following command in PowerShell to compile the notebook in docker:
+```powershell
+docker run --rm -t -v ${PWD}:/home/rstudio/projects --add-host "localhost:<my_local_ip>" --user rstudio risserlin/em_base_image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A3_Feifei_Li.Rmd', output_file='/home/rstudio/projects/A3_Feifei_Li.html')"
+``` 
+=== Activity 2 ===
+: ... 
+
+
+== Conclusion and outlook ==
+```
