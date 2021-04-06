@@ -266,9 +266,65 @@ aa_command <- paste("autoannotate",             "annotate-clusterBoosted",
 aa_response <- RCy3::commandsRun(aa_command)
 ```
 
+=== Parameters Used to Collapse a Theme Network ===
+
+{| class="wikitable" style="font-weight:bold; text-align:center;"
+|-
+! Parameter
+! Value
+|-
+| Cluster Source
+| style="font-weight:normal; text-align:left;" | clusterMaker2
+|-
+| ClusterMaker Algorithm
+| style="font-weight:normal; text-align:left;" | MCL Cluster
+|-
+| Edge Attribute
+| style="font-weight:normal; text-align:left;" | EnrichmentMap::similarity_coefficient
+|-
+| Label Maker
+| style="font-weight:normal; text-align:left;" | WordCloud: Adjacent Words (default)
+|-
+| Max Words Per Label
+| style="font-weight:normal; text-align:left;" | 3
+|-
+| Word Adjacent Bonus
+| style="font-weight:normal; text-align:left;" | 8
+|-
+| Normalization Factor
+| style="font-weight:normal; text-align:left;" | 0.5
+|-
+| Attribute Names
+| style="font-weight:normal; text-align:left;" | EnrichmentMap::GS_DESCR
+|-
+| Display Style
+| style="font-weight:normal; text-align:left;" | Clustered-Standard
+|-
+| Max Words per Cloud
+| style="font-weight:normal; text-align:left;" | 250
+|-
+| Cluster Cutoff
+| style="font-weight:normal; text-align:left;" | 1.0
+|-
+| Min Word Occurrence
+| style="font-weight:normal; text-align:left;" | 1
+|}
+
+=== Munally Annotate the Theme Network ===
+* Group biological themes according to boarder categories, since there are 164 themes in total.
 
 == Conclusion and outlook ==
 * For Cytoscape commands, no space is allowed before <code>=</code>, or otherwise Cytoscape will report error: <code>Error handling command "Failed to find command namespace:</code>
+* There are eight major categories of biological themes in the enrichment map:
+# Host immune response
+# Lipid
+# Ion transport
+# Structural protein regulation
+# Apotosis and proteolysis
+# Nervous system
+# DNA replication
+# Cancer
+* The enrichment map allows us to examine the weak signals that were missed in a thresholded ORA.
 
 == References == 
 Reimand, J., Isserlin, R., Voisin, V. et al. Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap. Nat Protoc 14, 482–517 (2019). https://doi.org/10.1038/s41596-018-0103-9<br>
