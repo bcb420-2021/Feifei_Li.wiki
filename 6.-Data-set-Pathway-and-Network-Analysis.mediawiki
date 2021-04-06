@@ -377,8 +377,8 @@ Jeffrey R Strich, Marcos J Ramos-Benitez, Davide Randazzo, Sydney R Stein, Ashle
 
 = 6.7 Compiling Notebook =
 
-Time estimated: 1 h; taken XXX h;<br/>  
-Date started: 2021-04-06; completed: 2021-04- <br/>
+Time estimated: 1 h; taken 2 h;<br/>  
+Date started: 2021-04-06; completed: 2021-04-06 <br/>
 
 == Objective ==
 : Successfully compile <code>A3_Feifei_Li.Rmd</code> in my Github local repository.
@@ -391,8 +391,6 @@ Date started: 2021-04-06; completed: 2021-04- <br/>
 docker run --rm -t -v ${PWD}:/home/rstudio/projects --add-host "localhost:<my_local_ip>" --user rstudio risserlin/em_base_image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A3_Feifei_Li.Rmd', output_file='/home/rstudio/projects/A3_Feifei_Li.html')"
 </code>
 * wait...
-=== Activity 2 ===
-: ... 
-
 
 == Conclusion and outlook ==
+* Tried 3 times to successfully compile the notebook. Make sure to have at least 6G free ram before compiling the notebook...
