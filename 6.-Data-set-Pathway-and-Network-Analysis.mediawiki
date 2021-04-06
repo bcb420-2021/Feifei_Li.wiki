@@ -386,10 +386,10 @@ Date started: 2021-04-06; completed: 2021-04- <br/>
 == Progress == 
 
 === Compile === 
-: Execute the following command in PowerShell to compile the notebook in docker:
-```powershell
+: Execute the following command in PowerShell to compile the notebook in docker
+<code>
 docker run --rm -t -v ${PWD}:/home/rstudio/projects --add-host "localhost:<my_local_ip>" --user rstudio risserlin/em_base_image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A3_Feifei_Li.Rmd', output_file='/home/rstudio/projects/A3_Feifei_Li.html')"
-``` 
+</code>
 === Activity 2 ===
 : ... 
 
