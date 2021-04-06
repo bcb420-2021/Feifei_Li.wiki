@@ -271,7 +271,8 @@ aa_response <- RCy3::commandsRun(aa_command)
 * For Cytoscape commands, no space is allowed before <code>=</code>, or otherwise Cytoscape will report error: <code>Error handling command "Failed to find command namespace:</code>
 
 == References == 
-Reimand, J., Isserlin, R., Voisin, V. et al. Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap. Nat Protoc 14, 482–517 (2019). https://doi.org/10.1038/s41596-018-0103-9
+Reimand, J., Isserlin, R., Voisin, V. et al. Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap. Nat Protoc 14, 482–517 (2019). https://doi.org/10.1038/s41596-018-0103-9<br>
+Gustavsen JA, Pai S, Isserlin R et al. RCy3: Network biology using Cytoscape from within R [version 3; peer review: 3 approved]. F1000Research 2019, 8:1774 (https://doi.org/10.12688/f1000research.20887.3)
 
 = 6.6 Post Analysis =
 
